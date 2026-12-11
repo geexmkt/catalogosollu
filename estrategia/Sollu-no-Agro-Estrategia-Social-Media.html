@@ -1,0 +1,1172 @@
+<title>Sollu no Agro</title>
+<meta name="description" content="Plano e estratégia de social media da Sollu Calçados para o segmento agro, com foco masculino (75/25)." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" />
+
+<style>
+  /* ============ TOKENS ============ */
+  :root{
+    --ink:#1b1b32;          /* Sollu "Confiança" navy */
+    --teal:#1cb4b5;         /* Sollu "Bem-estar" */
+    --deep-teal:#04413f;    /* Sollu "Excelência" */
+    --clay:#906c47;         /* couro / solo */
+    --ember:#e2753b;        /* Sollu "Energia" — acento raro */
+    --sand:#efe8dd;         /* papel quente */
+
+    --bg:#f7f3ec;
+    --bg-band:#efe8dd;
+    --surface:#ffffff;
+    --surface-2:#fbf7f0;
+    --text:#22222f;
+    --text-soft:#5b5b6b;
+    --text-faint:#83838f;
+    --line:#e2d8c8;
+    --line-strong:#cdbfa8;
+    --accent:var(--teal);
+    --accent-ink:#0c6f70;
+    --shadow:0 1px 2px rgba(27,27,50,.06), 0 12px 32px -12px rgba(27,27,50,.14);
+    --radius:14px;
+    --maxw:1120px;
+  }
+  @media (prefers-color-scheme:dark){
+    :root:not([data-theme="light"]){
+      --ink:#e9e9f2;
+      --teal:#33cccd;
+      --deep-teal:#8fd6d2;
+      --clay:#c8a074;
+      --ember:#f0894f;
+      --sand:#20202f;
+      --bg:#101019;
+      --bg-band:#15151f;
+      --surface:#191922;
+      --surface-2:#1e1e29;
+      --text:#e8e8f0;
+      --text-soft:#a6a6b6;
+      --text-faint:#7f7f90;
+      --line:#2b2b39;
+      --line-strong:#3b3b4c;
+      --accent:#33cccd;
+      --accent-ink:#8fe3e2;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 18px 40px -16px rgba(0,0,0,.6);
+    }
+  }
+  :root[data-theme="dark"]{
+    --ink:#e9e9f2;
+    --teal:#33cccd;
+    --deep-teal:#8fd6d2;
+    --clay:#c8a074;
+    --ember:#f0894f;
+    --sand:#20202f;
+    --bg:#101019;
+    --bg-band:#15151f;
+    --surface:#191922;
+    --surface-2:#1e1e29;
+    --text:#e8e8f0;
+    --text-soft:#a6a6b6;
+    --text-faint:#7f7f90;
+    --line:#2b2b39;
+    --line-strong:#3b3b4c;
+    --accent:#33cccd;
+    --accent-ink:#8fe3e2;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 18px 40px -16px rgba(0,0,0,.6);
+  }
+
+  /* ============ BASE ============ */
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{
+    margin:0;background:var(--bg);color:var(--text);
+    font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    font-size:16px;line-height:1.62;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  h1,h2,h3,h4{font-family:Archivo,sans-serif;color:var(--ink);text-wrap:balance;margin:0}
+  p{margin:0}
+  a{color:var(--accent-ink)}
+  strong{color:var(--ink);font-weight:700}
+  .eyebrow{
+    font-family:Archivo,sans-serif;font-weight:700;font-size:.72rem;
+    letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink);
+  }
+  .hand{font-family:Caveat,cursive;font-weight:700;color:var(--clay);}
+
+  /* ============ HERO ============ */
+  header.hero{
+    background:
+      radial-gradient(120% 80% at 88% -10%, color-mix(in srgb, var(--teal) 26%, transparent), transparent 60%),
+      linear-gradient(180deg, var(--ink), color-mix(in srgb,var(--ink) 82%, var(--deep-teal)));
+    color:#f4f2ef;padding:64px 0 52px;border-bottom:3px solid var(--teal);
+  }
+  header.hero .wrap{display:grid;gap:26px}
+  .brandline{display:flex;align-items:center;gap:14px;font-family:Archivo;font-weight:800;
+    letter-spacing:.02em;font-size:1.02rem;color:#fff}
+  .brandline .dot{width:30px;height:30px;border-radius:50%;
+    background:conic-gradient(from 210deg,var(--teal),#bfeae8 55%,var(--teal));
+    box-shadow:0 0 0 4px color-mix(in srgb,var(--teal) 22%, transparent)}
+  .brandline span.sep{color:color-mix(in srgb,#fff 40%,transparent);font-weight:600}
+  header.hero h1{
+    color:#fff;font-weight:900;font-size:clamp(2.3rem,6vw,4rem);line-height:1.02;
+    letter-spacing:-.02em;text-transform:uppercase;
+  }
+  header.hero h1 em{font-style:normal;color:var(--teal)}
+  header.hero .lede{max-width:60ch;font-size:1.08rem;color:#dcdae6}
+  header.hero .lede strong{color:#fff;font-weight:700}
+  .metastrip{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+  .metastrip b{
+    font:600 .8rem/1 Inter;letter-spacing:.02em;color:#eef;
+    background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);
+    padding:8px 12px;border-radius:999px
+  }
+
+  /* ============ LAYOUT w/ RAIL ============ */
+  .shell{max-width:var(--maxw);margin:0 auto;padding:0 24px;
+    display:grid;grid-template-columns:210px 1fr;gap:44px;align-items:start}
+  nav.rail{position:sticky;top:22px;display:grid;gap:3px;padding-top:40px}
+  nav.rail a{
+    display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:baseline;
+    text-decoration:none;color:var(--text-soft);font-size:.86rem;font-weight:500;
+    padding:8px 10px;border-radius:9px;border-left:2px solid transparent;transition:.15s
+  }
+  nav.rail a .n{font:700 .74rem/1 Archivo;color:var(--text-faint)}
+  nav.rail a:hover{background:var(--surface-2);color:var(--text)}
+  nav.rail a.active{background:var(--surface);color:var(--ink);border-left-color:var(--teal);box-shadow:var(--shadow)}
+  nav.rail a.active .n{color:var(--accent-ink)}
+
+  main{min-width:0;padding:40px 0 20px}
+  section.chapter{padding:26px 0 46px;scroll-margin-top:20px;border-top:1px solid var(--line)}
+  section.chapter:first-of-type{border-top:0}
+  .chead{display:grid;gap:10px;margin-bottom:24px}
+  .chead .num{font:800 .8rem/1 Archivo;letter-spacing:.16em;color:var(--accent-ink)}
+  .chead h2{font-size:clamp(1.5rem,3.4vw,2.05rem);font-weight:800;letter-spacing:-.01em}
+  .chead p.intro{color:var(--text-soft);max-width:64ch}
+
+  /* ============ PRIMITIVES ============ */
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:20px 22px;box-shadow:var(--shadow)}
+  .grid{display:grid;gap:16px}
+  @media(min-width:720px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}}
+  .note{font-size:.85rem;color:var(--text-faint)}
+  .kicker{font:700 .7rem/1.1 Archivo;letter-spacing:.14em;text-transform:uppercase;color:var(--clay)}
+
+  /* split % bar */
+  .splitbar{display:flex;height:44px;border-radius:10px;overflow:hidden;border:1px solid var(--line-strong);
+    box-shadow:var(--shadow);font:800 .82rem/44px Archivo;letter-spacing:.04em}
+  .splitbar .m{background:var(--ink);color:#fff;flex:0 0 75%;padding-left:16px}
+  .splitbar .f{background:var(--clay);color:#fff;flex:1;padding-left:14px}
+
+  /* table */
+  .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+  table{border-collapse:collapse;width:100%;min-width:760px;background:var(--surface);font-size:.9rem}
+  th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  thead th{background:var(--ink);color:#fff;font:700 .78rem/1.2 Archivo;letter-spacing:.04em;
+    text-transform:uppercase;position:sticky;top:0}
+  tbody tr:last-child td{border-bottom:0}
+  tbody th{font:800 .92rem/1.3 Archivo;color:var(--ink);background:var(--surface-2);
+    position:sticky;left:0;white-space:nowrap}
+  td .h{font-family:Inter;font-weight:400}
+  .num-cell{font-variant-numeric:tabular-nums;font-weight:600;color:var(--ink)}
+  .warn{color:var(--ember);font-weight:700}
+  .best{color:var(--accent-ink);font-weight:700}
+
+  /* spec grid */
+  .specs{display:grid;gap:12px}
+  @media(min-width:720px){.specs{grid-template-columns:1fr 1fr}}
+  .spec{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--clay);
+    border-radius:11px;padding:14px 16px;box-shadow:var(--shadow)}
+  .spec h4{font-size:.98rem;margin-bottom:3px}
+  .spec p{font-size:.88rem;color:var(--text-soft)}
+  .techrow{display:grid;gap:8px;margin-top:4px}
+  .techrow .t{display:grid;grid-template-columns:120px 1fr;gap:12px;font-size:.9rem;
+    padding:9px 0;border-bottom:1px dashed var(--line)}
+  .techrow .t:last-child{border-bottom:0}
+  .techrow .t b{font-family:Archivo;color:var(--ink);letter-spacing:.02em}
+
+  /* insights list */
+  ol.insights{list-style:none;counter-reset:i;margin:0;padding:0;display:grid;gap:12px}
+  ol.insights li{counter-increment:i;display:grid;grid-template-columns:38px 1fr;gap:14px;
+    background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--teal);
+    border-radius:12px;padding:15px 18px;box-shadow:var(--shadow)}
+  ol.insights li::before{content:counter(i,decimal-leading-zero);font:800 .95rem/1.6 Archivo;
+    color:var(--accent-ink)}
+  ol.insights li b{color:var(--ink)}
+
+  /* persona */
+  .persona{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+  .persona .top{padding:16px 18px;background:linear-gradient(180deg,var(--surface-2),var(--surface));
+    border-bottom:1px solid var(--line)}
+  .persona .tag{font:700 .68rem/1 Archivo;letter-spacing:.12em;text-transform:uppercase;color:#fff;
+    background:var(--ink);padding:5px 9px;border-radius:6px;display:inline-block;margin-bottom:9px}
+  .persona h3{font-size:1.12rem;font-weight:800}
+  .persona .who{font-size:.86rem;color:var(--text-soft);margin-top:4px}
+  .persona dl{margin:0;padding:14px 18px 18px;display:grid;gap:10px}
+  .persona dt{font:700 .68rem/1.2 Archivo;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-ink)}
+  .persona dd{margin:2px 0 0;font-size:.9rem;color:var(--text)}
+  .persona .terr{margin-top:auto;padding:12px 18px;background:var(--surface-2);border-top:1px solid var(--line);
+    font-size:.82rem;color:var(--text-soft)}
+  .persona .terr b{color:var(--ink)}
+  .persona.fem .tag{background:var(--clay)}
+
+  /* pillar rows */
+  .pillars{display:grid;gap:10px}
+  .pillar{display:grid;grid-template-columns:150px 1fr;gap:0;background:var(--surface);
+    border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
+  .pillar .lab{padding:16px 16px;color:#fff;display:flex;flex-direction:column;gap:4px}
+  .pillar .lab .pn{font:800 .72rem/1 Archivo;letter-spacing:.1em;opacity:.85}
+  .pillar .lab .pt{font:800 1.02rem/1.1 Archivo;letter-spacing:.01em}
+  .pillar .body{padding:14px 18px;display:grid;gap:8px}
+  .pillar .body .obj{font-size:.86rem;color:var(--text-soft)}
+  .pillar .body .row{font-size:.88rem}
+  .pillar .body .row b{color:var(--ink)}
+  .pillar .body .hook{font-family:Caveat,cursive;font-weight:700;font-size:1.15rem;color:var(--clay);
+    line-height:1.25}
+  .p1 .lab{background:var(--ink)} .p2 .lab{background:var(--clay)}
+  .p3 .lab{background:var(--deep-teal)} .p4 .lab{background:var(--ember)}
+  .p5 .lab{background:#7a2f8f}
+  .pillar.transversal{border-color:var(--line-strong);border-style:dashed}
+  .p6 .lab{background:linear-gradient(135deg,#1b1b32,#0c6f70)}
+  @media(max-width:560px){.pillar{grid-template-columns:1fr}}
+
+  /* week schedule + roteiro */
+  .roteiro{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);overflow:hidden;margin-top:14px}
+  .roteiro .rhead{padding:14px 18px;background:var(--ink);color:#fff;display:flex;flex-wrap:wrap;
+    gap:6px 16px;align-items:baseline}
+  .roteiro .rhead b{font-family:Archivo;font-size:1rem;letter-spacing:.02em}
+  .roteiro .rhead span{font-size:.8rem;color:#c9c9d6}
+  .roteiro table{min-width:640px}
+  .roteiro td:first-child{font:800 .82rem/1.5 Archivo;color:var(--accent-ink);width:34px}
+  .roteiro .ost{font-family:Caveat,cursive;font-weight:700;color:var(--clay);font-size:1.02rem}
+  .legenda{padding:14px 18px;background:var(--surface-2);border-top:1px solid var(--line);
+    font-size:.88rem;white-space:pre-line}
+  .legenda .kicker{margin-bottom:6px}
+  .checklist{columns:2;column-gap:26px;font-size:.9rem;margin:10px 0 0;padding:0;list-style:none}
+  .checklist li{break-inside:avoid;padding:5px 0 5px 24px;position:relative}
+  .checklist li::before{content:"";position:absolute;left:0;top:8px;width:12px;height:12px;
+    border:2px solid var(--clay);border-radius:3px}
+  @media(max-width:620px){.checklist{columns:1}}
+
+  /* voz do ator */
+  .split{display:grid;gap:16px}
+  @media(min-width:760px){.split{grid-template-columns:1.1fr .9fr}}
+  ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+  ul.clean li{padding-left:22px;position:relative;font-size:.92rem}
+  ul.clean li::before{content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;
+    border-radius:2px;background:var(--teal);transform:rotate(45deg)}
+  ul.dont li::before{background:var(--ember);border-radius:50%;transform:none}
+  .steps{counter-reset:s;display:grid;gap:8px;margin:0;padding:0;list-style:none}
+  .steps li{counter-increment:s;display:grid;grid-template-columns:30px 1fr;gap:12px;font-size:.9rem}
+  .steps li::before{content:counter(s);font:800 .95rem/1.4 Archivo;color:#fff;background:var(--ink);
+    width:26px;height:26px;border-radius:50%;display:grid;place-items:center}
+  .quotes{display:grid;gap:8px}
+  .quotes .q{font-family:Caveat,cursive;font-weight:700;font-size:1.22rem;color:var(--clay);
+    padding:10px 14px;background:var(--surface-2);border-left:3px solid var(--clay);border-radius:8px}
+
+  /* stories week grid */
+  .week{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+  .week table{min-width:820px}
+  .week td .v{display:inline-block;margin-top:6px;font:600 .74rem/1 Inter;color:#fff;background:var(--deep-teal);
+    padding:5px 8px;border-radius:6px}
+  .week td .x{color:var(--text-faint);font-size:.8rem;margin-top:6px;display:inline-block}
+  .week td .fem{background:var(--clay)}
+  .kit{display:grid;gap:10px}
+  .kit .k{display:grid;grid-template-columns:30px 1fr auto;gap:12px;align-items:start;
+    background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:13px 16px;box-shadow:var(--shadow)}
+  .kit .k .kn{font:800 .9rem/1.5 Archivo;color:var(--accent-ink)}
+  .kit .k .kt b{color:var(--ink)}
+  .kit .k .ref{font-size:.76rem;color:var(--text-faint);max-width:190px;text-align:right;border-left:1px solid var(--line);padding-left:12px}
+  @media(max-width:640px){.kit .k{grid-template-columns:30px 1fr}.kit .k .ref{grid-column:2;text-align:left;border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:8px}}
+  .seq{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px}
+  .seq span{font:600 .82rem/1 Inter;background:var(--surface-2);border:1px solid var(--line);
+    padding:9px 12px;border-radius:8px;color:var(--text)}
+  .seq i{color:var(--clay);font-style:normal;font-weight:800}
+
+  /* callout */
+  .callout{background:linear-gradient(180deg,color-mix(in srgb,var(--teal) 12%,var(--surface)),var(--surface));
+    border:1px solid var(--line-strong);border-left:4px solid var(--teal);border-radius:12px;padding:18px 20px}
+  .callout.clayed{border-left-color:var(--clay);
+    background:linear-gradient(180deg,color-mix(in srgb,var(--clay) 12%,var(--surface)),var(--surface))}
+  .callout .kicker{color:var(--accent-ink)}
+  .callout.clayed .kicker{color:var(--clay)}
+  .callout p{margin-top:6px}
+
+  footer{border-top:1px solid var(--line);margin-top:20px;padding:26px 0 50px;color:var(--text-faint);font-size:.82rem}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+  /* theme toggle */
+  .toggle{position:fixed;right:16px;bottom:16px;z-index:20;background:var(--surface);color:var(--text);
+    border:1px solid var(--line-strong);border-radius:999px;padding:9px 14px;font:600 .8rem/1 Inter;
+    cursor:pointer;box-shadow:var(--shadow)}
+  .toggle:focus-visible,nav.rail a:focus-visible,a:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+
+  @media(max-width:900px){
+    .shell{grid-template-columns:1fr;gap:0}
+    nav.rail{position:static;display:flex;flex-wrap:wrap;gap:6px;padding:18px 0 0;
+      border-bottom:1px solid var(--line);margin-bottom:8px}
+    nav.rail a{border-left:0;border-bottom:2px solid transparent;padding:7px 10px}
+    nav.rail a.active{border-left:0;border-bottom-color:var(--teal)}
+    main{padding-top:14px}
+  }
+</style>
+
+<button class="toggle" id="tg" aria-label="Alternar tema">Tema</button>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brandline">
+      <span class="dot" aria-hidden="true"></span>
+      SOLLU <span class="sep">·</span> ESTRATÉGIA DE SOCIAL MEDIA
+    </div>
+    <h1>Sollu no <em>Agro</em></h1>
+    <p class="lede">Como a marca de conforto que faz calçado em Franca desde 1988 entra no
+      segmento agro no Instagram — produto, mercado, personas, tom de voz, direção do ator dos
+      Reels e uma rotina de stories que vende. Foco masculino: <strong>75% do conteúdo homem,
+      25% mulher</strong>. Campanha ancorada nos <strong>10 modelos mais vendidos</strong>, com o
+      <strong>Overland</strong> como herói.</p>
+    <div class="metastrip">
+      <b>Base: 6 concorrentes analisados</b>
+      <b>~150 posts recentes lidos</b>
+      <b>Top 10 de vendas mapeado</b>
+      <b>Set / 2026</b>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+  <nav class="rail" aria-label="Seções">
+    <a href="#produto"><span class="n">01</span><span>Produto &amp; top 10 de vendas</span></a>
+    <a href="#mercado"><span class="n">02</span><span>Mercado</span></a>
+    <a href="#leituras"><span class="n">03</span><span>O que o mercado ensina</span></a>
+    <a href="#personas"><span class="n">04</span><span>Personas &amp; split 75/25</span></a>
+    <a href="#voz"><span class="n">05</span><span>Tom de voz &amp; pilares</span></a>
+    <a href="#ator"><span class="n">06</span><span>Voz do ator (Reels)</span></a>
+    <a href="#stories"><span class="n">07</span><span>Estratégia de stories</span></a>
+    <a href="#semana"><span class="n">08</span><span>Semana 1 — roteiros</span></a>
+    <a href="#proximos"><span class="n">09</span><span>Próximos passos</span></a>
+  </nav>
+
+  <main>
+
+    <!-- 00 CONTEXTO -->
+    <section class="chapter" id="contexto">
+      <div class="chead">
+        <span class="num">CONTEXTO</span>
+        <h2>O movimento</h2>
+        <p class="intro">A Sollu já fabrica botina, coturno e bota masculina em couro legítimo, com
+          solado costurado e a linha de tecnologia de conforto (Anti&nbsp;Shock e Xtra). O segmento
+          agro é <span class="hand">foco de comunicação e curadoria de modelos</span> — não um produto
+          novo. O que muda é para quem a marca fala e como.</p>
+      </div>
+      <div class="grid g3">
+        <div class="card">
+          <p class="kicker">O que se mantém</p>
+          <p style="margin-top:8px">A engenharia de conforto e a prova de tecnologia — o que separa
+            a Sollu de qualquer marca de bota que só fala de couro.</p>
+        </div>
+        <div class="card">
+          <p class="kicker">O que muda</p>
+          <p style="margin-top:8px">O público, a linguagem e a concorrência. Entra o peão, o produtor
+            e o jovem do agro. Sai a comunicação urbana.</p>
+        </div>
+        <div class="card">
+          <p class="kicker">Objetivo do perfil</p>
+          <p style="margin-top:8px">Autoridade em conforto no agro, desejo pela linha e conversa
+            iniciada no WhatsApp / e-commerce / PDV.</p>
+        </div>
+      </div>
+      <div style="margin-top:18px">
+        <p class="kicker" style="margin-bottom:8px">Divisão da produção de conteúdo</p>
+        <div class="splitbar" role="img" aria-label="75 por cento do conteúdo para o público masculino, 25 por cento para o feminino">
+          <div class="m">75% · HOMEM</div>
+          <div class="f">25% · MULHER</div>
+        </div>
+        <p class="note" style="margin-top:8px">3 em cada 4 posts falam com o homem do agro. 1 em cada 4
+          fala com a mulher — que compra pra si (Botas Feminina, acessórios) e <strong>compra de presente
+          para marido, pai e filho</strong> (padrão que aparece nas avaliações da loja).</p>
+      </div>
+    </section>
+
+    <!-- 01 PRODUTO -->
+    <section class="chapter" id="produto">
+      <div class="chead">
+        <span class="num">01 — MUNIÇÃO</span>
+        <h2>O produto Sollu &amp; o top 10 de vendas</h2>
+        <p class="intro">O que a comunicação tem para provar — tudo publicado em sollu.com.br — e
+          quais modelos ela vai empurrar: os 10 mais vendidos, com o Overland puxando a fila.</p>
+      </div>
+
+      <p class="kicker" style="margin-bottom:10px">Construção</p>
+      <div class="specs">
+        <div class="spec"><h4>100% couro legítimo</h4><p>Cabedal em couro — oil, óleo, napa, selaria,
+          hunter. Robusto, sem abrir mão do estilo.</p></div>
+        <div class="spec"><h4>Solado costurado</h4><p>Costurado (não colado): mais resistência,
+          tração e leveza. Nas avaliações, é o que os clientes citam como prova de durabilidade.</p></div>
+        <div class="spec"><h4>Palmilha em PU forrada em couro</h4><p>Poliuretano para amortecer,
+          couro por cima para conforto e durabilidade.</p></div>
+        <div class="spec"><h4>Alma de madeira</h4><p>Estrutura interna de madeira — construção de
+          sapato "para a vida inteira", comparada por clientes a marcas artesanais europeias.</p></div>
+      </div>
+
+      <p class="kicker" style="margin:22px 0 8px">As 4 tecnologias <span class="note">(nomes e frases reais do site)</span></p>
+      <div class="card">
+        <div class="techrow">
+          <div class="t"><b>Anti&nbsp;Shock</b><span>Absorve os impactos do dia a dia.</span></div>
+          <div class="t"><b>Xtra&nbsp;Lite</b><span>+ leveza para o seu caminhar.</span></div>
+          <div class="t"><b>Xtra&nbsp;Comfort</b><span>Conforto extraordinário todos os dias.</span></div>
+          <div class="t"><b>Xtra&nbsp;Soft</b><span>Conforto triplo a cada passo.</span></div>
+        </div>
+      </div>
+
+      <div class="grid g2" style="margin-top:20px">
+        <div class="card">
+          <p class="kicker">Linha masculina — categorias</p>
+          <p style="margin-top:8px">Casual · <strong>Botas</strong> · Ultra&nbsp;Comfort · Sneaker ·
+            Social · Mocassim · Outlet.<br>
+            <span class="note">Modelos com nome próprio: Overland, Montenegro, Absolut&nbsp;Flex /
+            New&nbsp;Absolut, Softflex, Max&nbsp;Gel, Hunt. Priorizar botina / coturno / bota em couro
+            oil para o agro.</span></p>
+        </div>
+        <div class="card">
+          <p class="kicker">Frente feminina — categorias</p>
+          <p style="margin-top:8px"><strong>Botas</strong> · Acessórios (Cintos · Carteiras ·
+            Necessaire).<br>
+            <span class="note">Cinto e carteira são presente de baixo custo e boa margem — âncora
+            natural do conteúdo dos 25%.</span></p>
+        </div>
+      </div>
+
+      <div class="grid g2" style="margin-top:16px">
+        <div class="card">
+          <p class="kicker">Política comercial <span class="note">(usar na Conversão)</span></p>
+          <ul class="clean" style="margin-top:10px">
+            <li>Faixa de preço R$&nbsp;350–470 · 6× no cartão · <strong>10% no Pix</strong>.</li>
+            <li><strong>Primeira troca gratuita</strong> — quebra a objeção de numeração.</li>
+            <li>Frete grátis acima de R$&nbsp;349,90 (Sul / Sudeste).</li>
+            <li>Atendimento e venda por WhatsApp — (16)&nbsp;2103-0100.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <p class="kicker">Prova social já publicada <span class="note">(avaliações reais)</span></p>
+          <div class="quotes" style="margin-top:10px">
+            <p class="q">"Uso 6 dias por semana há 4 anos… não troco pelo meu Sollu. Não dá cheiro."</p>
+            <p class="q">"Usei por uns 10 anos e agora comprei outro igual."</p>
+            <p class="q">"Dei de presente pro meu pai. Ele amou também."</p>
+          </div>
+        </div>
+      </div>
+      <p class="note" style="margin-top:10px">Honestidade que vira conteúdo: os modelos <strong>não são
+        impermeáveis</strong> — e o site diz isso. O ator deve dizer também. Transparência constrói a autoridade.</p>
+
+      <p class="kicker" style="margin:26px 0 10px">Os 10 mais vendidos — a fila da campanha</p>
+      <div class="tablewrap">
+        <table>
+          <thead>
+            <tr><th>#</th><th>Linha</th><th>Ref.</th><th>Cor</th><th>Vendas</th><th>Silhueta</th><th>Papel no conteúdo</th></tr>
+          </thead>
+          <tbody>
+            <tr><th>1º</th><td>Overland</td><td class="num-cell">34291</td><td>brown</td><td class="num-cell best">398</td><td>Coturno cano médio, cadarço + zíper</td><td><b>Herói.</b> Abre campanha, é o par dos Reels de produto e o "bota do dia" mais frequente.</td></tr>
+            <tr><th>2º</th><td>Cooper</td><td class="num-cell">33890</td><td>mouro</td><td class="num-cell">207</td><td>Coturno cano médio</td><td>Alternativa mais robusta ao herói — foco "campo↔cidade" para o produtor.</td></tr>
+            <tr><th>3º</th><td>Absolut&nbsp;Flex</td><td class="num-cell">32392</td><td>brown</td><td class="num-cell">193</td><td>Bota derby, solado flexível</td><td>Puxa a prova de <b>flexibilidade</b> — dobra o solado na câmera. Nome já é tecnologia.</td></tr>
+            <tr><th>4º</th><td>Siena</td><td class="num-cell">39950</td><td>brown</td><td class="num-cell">184</td><td>Bota derby (também em oliva)</td><td>Versão de estilo — entra no conteúdo do jovem do agro e no "look".</td></tr>
+            <tr><th>5º</th><td>Soft&nbsp;Flex</td><td class="num-cell">18684</td><td>brown</td><td class="num-cell">173</td><td>Botina chelsea com zíper</td><td>Calça e tira rápido — ângulo "praticidade" e conforto. Nome já é tecnologia.</td></tr>
+            <tr><th>6º</th><td>New&nbsp;Absolut</td><td class="num-cell">13802</td><td>preto</td><td class="num-cell">140</td><td>Bota</td><td>Opção preta — versatilidade cidade / reunião / igreja.</td></tr>
+            <tr><th>7º</th><td>Compass</td><td class="num-cell">33790</td><td>pinhão</td><td class="num-cell">127</td><td>Coturno</td><td>Cor pinhão — variação de paleta nos carrosséis de modelo.</td></tr>
+            <tr><th>8º</th><td>Overland</td><td class="num-cell">34203</td><td>brown</td><td class="num-cell">114</td><td>Bota derby (mesma linha do herói)</td><td>Reforça a linha Overland — "tem no formato coturno e no formato bota".</td></tr>
+            <tr><th>9º</th><td>Max&nbsp;Gel</td><td class="num-cell">13182</td><td>brown</td><td class="num-cell">112</td><td>Botina óleo</td><td>Puxa a prova de <b>amortecimento</b> (gel / Anti&nbsp;Shock) — "pisa no chão duro e sente".</td></tr>
+            <tr><th>10º</th><td>Overland</td><td class="num-cell">34291</td><td>castor</td><td class="num-cell">100</td><td>Herói em outra cor</td><td>Prova que o herói vende em mais de uma cor — conteúdo "escolhe a sua".</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid g3" style="margin-top:14px">
+        <div class="card"><p class="kicker">Herói</p><p style="margin-top:6px">O <strong>Overland</strong>
+          aparece 3× no top 10 (34291 brown, 34291 castor, 34203). É quase 2× o 2º colocado. A campanha
+          tem um rosto: toda peça-âncora usa o Overland.</p></div>
+        <div class="card"><p class="kicker">Cor âncora</p><p style="margin-top:6px"><strong>Marrom / oil</strong>
+          em 8 dos 10. É a cor da linha agro. Preto e pinhão entram como variação, não como regra.</p></div>
+        <div class="card"><p class="kicker">Silhueta</p><p style="margin-top:6px">Coturno e bota derby de
+          <strong>cano médio</strong> dominam; a chelsea (Soft&nbsp;Flex) é a exceção prática. São botas de
+          couro <em>campo↔cidade</em> — não EPI de curral. A comunicação assume isso.</p></div>
+      </div>
+      <div class="callout clayed" style="margin-top:14px">
+        <p class="kicker">Como cada modelo entra no conteúdo</p>
+        <p style="margin-top:6px">Cada modelo do top 10 tem <strong>uma prova que ele conta melhor</strong>:
+          Absolut&nbsp;Flex = flexibilidade do solado · Max&nbsp;Gel = amortecimento · Soft&nbsp;Flex =
+          praticidade da chelsea · Overland = o combo (durabilidade + caimento + as duas ocasiões).
+          O roteiro de Reels muda o argumento conforme o par na mão.</p>
+      </div>
+    </section>
+
+    <!-- 02 MERCADO -->
+    <section class="chapter" id="mercado">
+      <div class="chead">
+        <span class="num">02 — PANORAMA</span>
+        <h2>O mercado de calçado agro no Instagram</h2>
+        <p class="intro">Seis marcas que disputam o mesmo público da Sollu. Dados de perfil + amostra
+          dos posts mais recentes. Engajamento/post = (curtidas + comentários) ÷ seguidores.</p>
+      </div>
+
+      <div class="tablewrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Marca</th><th>Seguidores</th><th>Cadência</th><th>Mix de formato</th>
+              <th>Engaj./post</th><th>Bio</th><th>Tom de voz individual</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>TXC<br><span class="h note">@txcbrand</span></th>
+              <td class="num-cell">525.400</td>
+              <td>~1 post/sem<br><span class="note">no feed</span></td>
+              <td>Reels 58%<br>Carrossel 42%<br><span class="note">zero foto estática</span></td>
+              <td class="num-cell best">2,4%</td>
+              <td>"Produzindo para quem produz. A marca que veste o homem e a mulher tradicional."</td>
+              <td>Institucional e quase gospel. Fala de fé, família e trabalho <b>antes</b> do produto — o
+                post de maior engajamento é sobre "Deus é a nossa âncora" (99&nbsp;mil curtidas). Frases de sentença.</td>
+            </tr>
+            <tr>
+              <th>Botineiros<br><span class="h note">@botineiros</span></th>
+              <td class="num-cell">187.000</td>
+              <td>5,3 posts/sem</td>
+              <td>Foto 56%<br>Reels 28%<br>Carrossel 16%</td>
+              <td class="num-cell warn">0,04% ⚠︎</td>
+              <td>"Companhia Brasileira de Botinas. Feita pra terra. Couro Legítimo. Compre por WhatsApp."</td>
+              <td>"Orgulho de ser Botineiros" — família reunida no sítio, mesa farta, mulher forte, #agro
+                #fazenda. Caloroso, mas genérico. Audiência grande e <b>fria</b>: ~50 curtidas por post.</td>
+            </tr>
+            <tr>
+              <th>Realeza Country<br><span class="h note">@realezaacountry</span></th>
+              <td class="num-cell">158.300</td>
+              <td>~0,4 post/sem</td>
+              <td>Carrossel 57%<br>Reels 22%<br>Foto 22%</td>
+              <td class="num-cell best">3,1%</td>
+              <td>"AS BOTAS MAIS AMADAS DO BRASIL. Do interior de SP para todo o BR."</td>
+              <td>Emocional e feminino. Legendas curtíssimas ("essa é a realidade…" → 77&nbsp;mil curtidas),
+                estética "the country life", história da fundadora. Posta pouco, cada post é curado.</td>
+            </tr>
+            <tr>
+              <th>Bonazus<br><span class="h note">@bonazuscountry</span></th>
+              <td class="num-cell">120.300</td>
+              <td>~0,3 post/sem</td>
+              <td>Foto 50%<br>Reels 33%<br>Carrossel 17%</td>
+              <td class="num-cell">0,9%</td>
+              <td>"Nova era Pêga Boots. Bonazus Country All Time. Franca — SP."</td>
+              <td>"Bom dia moçada, com Deus na frente, sempre." Motivacional diário + temas de cor da
+                semana. Western bilíngue (#cowboy #cowgirl #boots #muladeiros). Carrossel é o que mais engaja.</td>
+            </tr>
+            <tr>
+              <th>DOJOAO<br><span class="h note">@dojoaooficial</span></th>
+              <td class="num-cell">72.800</td>
+              <td>~0,5 post/sem</td>
+              <td>Foto 50%<br>Reels 38%<br>Carrossel 12%</td>
+              <td class="num-cell">0,5%<br><span class="note best">melhor storytelling</span></td>
+              <td>"Quem nasceu no campo, pisa firme. Bootmaker @joaomarcosdemello. As únicas botas com garantia vitalícia. Fabricação própria."</td>
+              <td>Narrativo e vendedor. Legendas 2× mais longas que a média. Vox-pop em Barretos, "a bota
+                mais vendida do Barretão", produtos com nome próprio (Lonestar Pinhão). Reels puxam o resultado.</td>
+            </tr>
+            <tr>
+              <th>Calejados<br><span class="h note">@calejadosoficial</span></th>
+              <td class="num-cell">2.500</td>
+              <td>parado<br><span class="note">desde 2023</span></td>
+              <td>Foto 47%<br>Carrossel 27%<br>Reels 27%</td>
+              <td class="note">—</td>
+              <td>"Tradição que caminha com você. Envios para todo o Brasil."</td>
+              <td>Catálogo puro: "❥ Disponível nos tamanhos P e M · Valor: R$…". Sem identidade, sem rosto,
+                sem constância. Referência do <b>que não fazer</b>.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note" style="margin-top:10px">⚠︎ O engajamento do Botineiros destoa tanto do tamanho da
+        base que indica seguidores inflados ou audiência inativa — tamanho de perfil, aqui, não é
+        sinônimo de influência.</p>
+    </section>
+
+    <!-- 03 LEITURAS -->
+    <section class="chapter" id="leituras">
+      <div class="chead">
+        <span class="num">03 — DIAGNÓSTICO</span>
+        <h2>O que o mercado ensina</h2>
+        <p class="intro">Oito conclusões que guiam a estratégia da Sollu.</p>
+      </div>
+      <ol class="insights">
+        <li><span><b>Ninguém vende bota. Vendem pertencimento.</b> Os líderes de engajamento (TXC, Realeza)
+          abrem com fé, identidade e modo de vida — o produto entra depois. Post de valor supera post de vitrine.</span></li>
+        <li><span><b>Audiência grande não é audiência forte.</b> Botineiros tem 187 mil seguidores e ~50 curtidas
+          por post. Vale mais 20 mil pessoas que respondem.</span></li>
+        <li><span><b>Reels e carrossel dominam; foto de vitrine morre.</b> A TXC não publica uma única foto
+          estática. As fotos que funcionam (Realeza) são emocionais, nunca catálogo.</span></li>
+        <li><span><b>Menos e melhor.</b> A Realeza posta 1× por semana e tem o maior engajamento do setor.
+          Curadoria vence volume — a Sollu não precisa postar todo dia no feed.</span></li>
+        <li><span><b>Evento é mídia.</b> A DOJOAO transformou Barretos em conteúdo (vox-pop, "a mais vendida do
+          Barretão") e cravou seus melhores números. O calendário do agro é pauta pronta o ano todo.</span></li>
+        <li><span><b>O jovem do agro é disputado no grito — e ninguém oferece conforto.</b> Bonazus e DOJOAO
+          brigam por ele com atitude e "moçada". A brecha da Sollu: a bota que <em>aguenta o serviço e o
+          rodeio</em>, provado, não só falado.</span></li>
+        <li><span><b>Diferencial funcional dito na cara converte.</b> "Garantia vitalícia", "couro legítimo",
+          "as mais amadas". A Sollu tem munição de sobra: solado costurado, alma de madeira, Anti&nbsp;Shock, troca grátis.</span></li>
+        <li><span><b>História de origem é ativo permanente.</b> Toda marca forte fixa a história do fundador.
+          A Sollu tem 1988 e Franca, a capital do calçado — e quase ninguém no agro tem tecnologia própria de conforto.</span></li>
+        <li><span><b>A venda já tem herói.</b> O Overland é 3 dos 10 mais vendidos e quase o dobro do 2º
+          colocado. A comunicação não precisa "descobrir" o carro-chefe — precisa amplificar o que já
+          converte e usar os outros 9 como elenco de apoio.</span></li>
+      </ol>
+      <div class="callout" style="margin-top:18px">
+        <p class="kicker">Posicionamento sugerido</p>
+        <p><strong>Sollu Agro — o conforto que trabalha com você.</strong> A bota de quem entende de lida
+          <em>e</em> de tecnologia. Solado costurado, alma de madeira, feita pra durar. Não é bota pra foto:
+          é pra semana inteira — e pro fim de semana também.</p>
+      </div>
+    </section>
+
+    <!-- 04 PERSONAS -->
+    <section class="chapter" id="personas">
+      <div class="chead">
+        <span class="num">04 — PÚBLICO</span>
+        <h2>Três personas masculinas + a frente feminina</h2>
+        <p class="intro">As três personas concentram os 75% do conteúdo e cobrem os três modos de usar a
+          bota: no serviço, no trânsito campo↔cidade e na identidade country. A frente feminina responde
+          pelos 25% restantes.</p>
+      </div>
+      <div class="grid g3">
+
+        <article class="persona">
+          <div class="top">
+            <span class="tag">Persona 01 · principal</span>
+            <h3>O peão de serviço</h3>
+            <p class="who">Homem, 22–45 · trabalha na lida (pecuária, lavoura, curral, galpão) · interior
+              de SP, MG, GO, MT e Sul · renda média.</p>
+          </div>
+          <dl>
+            <div><dt>Rotina</dt><dd>8 a 12 horas em pé, no barro, no galpão, no trato. A bota é ferramenta de trabalho e é identidade.</dd></div>
+            <div><dt>Dor</dt><dd>Bota que "mata o pé" no fim do dia, solado que escorrega, couro que racha, cano que aperta. Já jogou dinheiro fora em bota ruim.</dd></div>
+            <div><dt>O que quer</dt><dd>Conforto de verdade que dura, solado que agarra, couro que aguenta sol e poeira, preço honesto.</dd></div>
+            <div><dt>Como falar</dt><dd>Direto, sem frescura. Prova na prática ("calça 12h e sente"). Mostrar o pé e o solado no fim do dia. Vocabulário da lida.</dd></div>
+            <div><dt>Gatilho de compra</dt><dd>Demonstração de resistência + conforto + troca grátis. Depoimento de quem usa no serviço há anos.</dd></div>
+            <div><dt>Modelos que puxam</dt><dd>Soft&nbsp;Flex chelsea (18684), Max&nbsp;Gel (13182), Cooper (33890).</dd></div>
+          </dl>
+          <p class="terr">Territórios: <b>Produção</b> + <b>Tecnologia</b></p>
+        </article>
+
+        <article class="persona">
+          <div class="top">
+            <span class="tag">Persona 02 · principal</span>
+            <h3>O produtor</h3>
+            <p class="who">Homem, 35–55 · dono ou gestor de fazenda / agronegócio · renda alta · vai à
+              cidade, a feiras (Agrishow, Expodireto), à cooperativa, à igreja, ao jantar.</p>
+          </div>
+          <dl>
+            <div><dt>Rotina</dt><dd>De manhã na fazenda, de tarde no banco / revenda, fim de semana na sede ou viajando a trabalho.</dd></div>
+            <div><dt>Dor</dt><dd>Sapato social desconforta, bota de trabalho não serve pra reunião. Quer transitar campo↔cidade sem trocar de calçado e sem parecer desleixado.</dd></div>
+            <div><dt>O que quer</dt><dd>Um calçado que resolva os dois mundos: respeito na cidade, pé descansado no campo. Status discreto. Durabilidade como investimento.</dd></div>
+            <div><dt>Como falar</dt><dd>Autoridade e sobriedade, engenharia do produto (solado costurado, alma de madeira), história da marca (1988). Pouco emoji.</dd></div>
+            <div><dt>Gatilho de compra</dt><dd>Tecnologia demonstrada, acabamento, bastidor da fábrica, comparação com sapato artesanal caro.</dd></div>
+            <div><dt>Modelos que puxam</dt><dd>Overland (34291), Cooper mouro (33890), New&nbsp;Absolut preto (13802), Compass pinhão (33790).</dd></div>
+          </dl>
+          <p class="terr">Territórios: <b>Autoridade</b> + <b>Tecnologia</b> + <b>Produção</b></p>
+        </article>
+
+        <article class="persona">
+          <div class="top">
+            <span class="tag">Persona 03 · principal</span>
+            <h3>O jovem do agro</h3>
+            <p class="who">Homem, 18–30 · funcionário de fazenda, filho de produtor, tratorista ou trabalha
+              no comércio da cidade do interior · vive a cultura country — rodeio, prova de laço, Barretão,
+              caminhonete, som.</p>
+          </div>
+          <dl>
+            <div><dt>Rotina</dt><dd>Semana no serviço, fim de semana no rodeio e na cidade. Segue Bonazus, DOJOAO e peões influenciadores. Posta bastante.</dd></div>
+            <div><dt>Dor</dt><dd>Bota de trabalho feia pro rodeio; bota de rodeio que não aguenta a semana. Gasta pouco, não quer errar — e quer que o pai aprove a durabilidade.</dd></div>
+            <div><dt>O que quer</dt><dd>Uma bota só que resolve a semana e o fim de semana, com pegada raiz e conforto de verdade, no preço que cabe (6× / Pix).</dd></div>
+            <div><dt>Como falar</dt><dd>Linguagem da moçada sem caricatura, serviço e rodeio no mesmo quadro, humor seco, prova de resistência. "Aguenta o trato e aguenta o Barretão."</dd></div>
+            <div><dt>Gatilho de compra</dt><dd>Prova social de peão de verdade, vídeo de resistência, "custou X, dura Y", parcelamento.</dd></div>
+            <div><dt>Modelos que puxam</dt><dd>Overland brown e castor (34291), Siena oliva (39950), Absolut&nbsp;Flex (32392).</dd></div>
+          </dl>
+          <p class="terr">Territórios: <b>Lifestyle</b> + <b>Desejo</b> + <b>Conversão</b></p>
+        </article>
+
+      </div>
+
+      <article class="persona fem" style="margin-top:16px">
+        <div class="top">
+          <span class="tag">Frente feminina · 25% do conteúdo</span>
+          <h3>A mulher do agro</h3>
+          <p class="who">Mulher, 18–40 · trabalha no agro ou no comércio do interior, filha / esposa de
+            produtor · frequenta rodeio e festa de peão · consome moda country e posta muito.</p>
+        </div>
+        <dl class="g2" style="grid-template-columns:1fr 1fr">
+          <div><dt>Compra pra si</dt><dd>Linha Botas Feminina + acessórios (cinto, carteira). Quer bota bonita que aguente o dia inteiro em pé e uma marca com estética caprichada.</dd></div>
+          <div><dt>Compra de presente</dt><dd>Para marido, pai e filho — padrão explícito nas avaliações ("dei pro meu pai, ele amou"). Cinto e carteira são o presente de entrada.</dd></div>
+          <div><dt>Como falar</dt><dd>Tom afetivo e de comunidade, mulher na frente da câmera, UGC de cliente, "a bota que ele não tira mais do pé". Datas: Dia dos Pais, Natal, aniversário.</dd></div>
+          <div><dt>Gatilho de compra</dt><dd>Prova social de outras mulheres, "presente que dura anos", troca grátis (tira o medo de errar o número do presente).</dd></div>
+          <div><dt>Modelos que puxam</dt><dd>Overland (34291) como presente pro marido/pai · Botas Feminina · cinto e carteira como presente de entrada.</dd></div>
+        </dl>
+        <p class="terr">Territórios: <b>Desejo</b> + <b>Conexão</b> + <b>Conversão</b> (sazonal de presente)</p>
+      </article>
+    </section>
+
+    <!-- 05 TOM DE VOZ -->
+    <section class="chapter" id="voz">
+      <div class="chead">
+        <span class="num">05 — LINGUAGEM</span>
+        <h2>Tom de voz &amp; os 5 pilares</h2>
+        <p class="intro">A Sollu no agro fala como <span class="hand">peão experiente que também entende de
+          tecnologia</span>. Nem coach do agro, nem catálogo. Respeita quem passa o dia em pé.</p>
+      </div>
+
+      <div class="split" style="margin-bottom:22px">
+        <div class="card">
+          <p class="kicker">Como escrever</p>
+          <ul class="clean" style="margin-top:10px">
+            <li>Direto e sem rodeio. Frase curta. Uma ideia por linha.</li>
+            <li>Vocabulário da lida (lida, estribo, curral, trato, sol a pino) — sem forçar sotaque nem caricatura.</li>
+            <li>Prova antes de promessa: "calça 12 horas e sente" &gt; "o melhor conforto do mercado".</li>
+            <li>Nomear a construção: solado costurado, alma de madeira, couro legítimo, palmilha em couro.</li>
+            <li>Contraste: "Não é bota pra foto. É bota pra semana inteira."</li>
+            <li>Fé e família aparecem com respeito e naturalidade — é o código do público, nunca marketing forçado.</li>
+            <li>Tecnologia em português de gente: "amortecimento que devolve o passo", não "sistema de absorção de impacto".</li>
+            <li>Sempre fecha com um passo: link na bio, chama no WhatsApp, marca quem precisa ver.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <p class="kicker">Evitar</p>
+          <ul class="clean dont" style="margin-top:10px">
+            <li>Inglês de marketing na legenda (engajamento, mindset, lifestyle).</li>
+            <li>Motivação vazia ("você consegue!", "acredite").</li>
+            <li>Emoji decorativo — só funcional (⚠︎, ✔).</li>
+            <li>Bloco de texto corrido.</li>
+            <li>"Promoção imperdível", "últimas unidades" gritado.</li>
+            <li>Pergunta retórica como gancho.</li>
+            <li>Caricatura de caipira. O público é sério sobre o trabalho dele.</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="kicker" style="margin-bottom:10px">Os 5 pilares aplicados a calçado</p>
+      <div class="pillars">
+
+        <div class="pillar p1">
+          <div class="lab"><span class="pn">PILAR 01</span><span class="pt">AUTORIDADE</span></div>
+          <div class="body">
+            <p class="obj">Ser referência em conforto no agro — gerar credibilidade.</p>
+            <p class="row"><b>Posta:</b> bastidor da fábrica em Franca (1988), solado costurado x colado,
+              teste de resistência, opinião ("bota barata sai caro"), cliente que usa o mesmo par há 4 anos.</p>
+            <p class="row"><b>Formatos:</b> Reels talking-head · carrossel com dados · vídeo de produção.</p>
+            <p class="hook">"Bota de R$150 vira 3 pares por ano. Faz a conta."</p>
+          </div>
+        </div>
+
+        <div class="pillar p2">
+          <div class="lab"><span class="pn">PILAR 02</span><span class="pt">CONEXÃO</span></div>
+          <div class="body">
+            <p class="obj">Criar vínculo com quem vive a lida — gerar identificação.</p>
+            <p class="row"><b>Posta:</b> história de um funcionário da fábrica, história do cliente, "por que
+              a gente entende de pé cansado", um dia real no campo. <span class="note">(Aqui entra parte dos 25%: a filha que dá a bota de presente pro pai.)</span></p>
+            <p class="row"><b>Formatos:</b> Reels story · carrossel pessoal · depoimento.</p>
+            <p class="hook">"Meu pai calçou bota a vida inteira. Foi por isso que a gente fez essa."</p>
+          </div>
+        </div>
+
+        <div class="pillar p3">
+          <div class="lab"><span class="pn">PILAR 03</span><span class="pt">ENSINO</span></div>
+          <div class="body">
+            <p class="obj">Entregar valor prático — gerar salvamento.</p>
+            <p class="row"><b>Posta:</b> como escolher o número certo, como reconhecer couro legítimo, como
+              conservar e amaciar a bota, solado costurado x colado, qual modelo pra cada piso.</p>
+            <p class="row"><b>Formatos:</b> carrossel educativo · Reels tutorial.</p>
+            <p class="hook">"3 sinais de que a sua bota está acabando com o seu joelho."</p>
+          </div>
+        </div>
+
+        <div class="pillar p4">
+          <div class="lab"><span class="pn">PILAR 04</span><span class="pt">DESEJO</span></div>
+          <div class="body">
+            <p class="obj">Despertar o querer — gerar compartilhamento.</p>
+            <p class="row"><b>Posta:</b> "ele passou o turno inteiro no curral — filmamos o pé no fim do dia",
+              prova social do peão e do jovem do rodeio, close no solado costurado e na alma de madeira, a linha em uso no serviço e no Barretão.</p>
+            <p class="row"><b>Formatos:</b> carrossel resultado · Reels comparativo · UGC.</p>
+            <p class="hook">"Semana no curral, sábado no rodeio. O mesmo par."</p>
+          </div>
+        </div>
+
+        <div class="pillar p5">
+          <div class="lab"><span class="pn">PILAR 05</span><span class="pt">CONVERSÃO</span></div>
+          <div class="body">
+            <p class="obj">Levar para a ação — gerar venda.</p>
+            <p class="row"><b>Posta:</b> "pra quem é / pra quem não é", quebra de objeção (preço, prazo,
+              numeração → primeira troca grátis), 10% no Pix, "chama no WhatsApp".</p>
+            <p class="row"><b>Formatos:</b> Reels talking-head de oferta · carrossel de objeção · story.</p>
+            <p class="hook">"Não é pra quem quer a mais barata. É pra quem não quer comprar de novo ano que vem. Primeira troca é por nossa conta."</p>
+          </div>
+        </div>
+
+        <div class="pillar p6 transversal">
+          <div class="lab"><span class="pn">TRANSVERSAL</span><span class="pt">VALOR DE MARCA</span></div>
+          <div class="body">
+            <p class="obj">Fixar a marca e o calçado na memória — estética e aspiração, sem argumento de venda.</p>
+            <p class="row"><b>Posta:</b> Reels curto (12–20s), o herói é a <b>marca + a beleza da bota</b>.
+              Plano de beleza do couro, macro da costura, bota na terra ao entardecer, logo e tagline no fim.
+              Pouca ou nenhuma fala; trilha instrumental (viola, percussão seca).</p>
+            <p class="row"><b>Formatos:</b> Reels cinematográfico sem talking head · foto de produto no feed.</p>
+            <p class="hook">"Couro legítimo. Solado costurado. Feita em Franca desde 1988."</p>
+          </div>
+        </div>
+
+      </div>
+      <div class="callout" style="margin-top:16px">
+        <p class="kicker">Ciclo</p>
+        <p>Os 5 pilares giram na ordem, nunca dois iguais seguidos. <strong>Valor de Marca</strong> é
+          transversal: entra 1× por semana (a Sexta), no lugar de um pilar. Grade fixa do cliente:
+          <strong>Seg Reels · Qua carrossel (foto de produto) · Sex Reels curto de marca</strong>.
+          3 posts/semana; a constância vai para os stories. A cada 4 posts, 1 fala com a mulher do agro.</p>
+      </div>
+    </section>
+
+    <!-- 06 ATOR -->
+    <section class="chapter" id="ator">
+      <div class="chead">
+        <span class="num">06 — DIREÇÃO</span>
+        <h2>A voz do ator nos Reels de produto</h2>
+        <p class="intro">O apresentador é o <strong>Guri</strong> — precisa passar
+          <span class="hand">credibilidade de campo</span>, nunca cara de modelo publicitário. Roupa de
+          trabalho de verdade. Cenário real: galpão, curral, estrada de terra, fábrica em Franca,
+          caminhonete — nunca fundo de estúdio.</p>
+      </div>
+
+      <div class="split">
+        <div class="card">
+          <p class="kicker">Como o Guri fala</p>
+          <ul class="clean" style="margin-top:10px">
+            <li>Ritmo de quem para pra te explicar uma coisa — não locução, não propaganda.</li>
+            <li>Olho na câmera o tempo todo (talking head). Prop na mão: o coturno <b>Overland 34291</b> (herói), o solado cortado ao meio, a palmilha de couro — e, conforme a pauta, Absolut&nbsp;Flex, Max&nbsp;Gel ou a chelsea Soft&nbsp;Flex.</li>
+            <li>Abre com uma frase que trava o scroll — nunca com "Fala, galera".</li>
+            <li>Frase curta, pausa, mostra na bota, continua.</li>
+            <li>Traduz a tecnologia na hora: "Isso é o Anti&nbsp;Shock. Na prática: teu calcanhar não sente o chão duro."</li>
+            <li>Fala o que a bota <b>não</b> é: "não é impermeável — se for pra água o dia todo, não é essa." Isso constrói confiança.</li>
+            <li>Fecha com UM passo: "Link na bio" ou "Chama no WhatsApp que a gente te ajuda no número".</li>
+          </ul>
+          <p class="kicker" style="margin-top:18px">O que ele não faz</p>
+          <ul class="clean dont" style="margin-top:10px">
+            <li>Gritar, falar rápido demais, "arrasta pra cima".</li>
+            <li>Dancinha ou trend genérica sem relação com bota.</li>
+            <li>Jargão técnico sem tradução.</li>
+            <li>Ler script decorado com cara de script decorado.</li>
+          </ul>
+        </div>
+
+        <div class="grid" style="gap:16px">
+          <div class="card">
+            <p class="kicker">Estrutura fixa — todo Reels de produto</p>
+            <ol class="steps" style="margin-top:12px">
+              <li><span><b>Gancho (0–3s)</b> — frase de impacto olhando pra câmera + close no detalhe (o ponto costurado do solado).</span></li>
+              <li><span><b>Desenvolvimento (3–25s)</b> — 2 ou 3 pontos, um por vez, sempre mostrando na bota. Problema → o que a Sollu fez → como se sente no pé.</span></li>
+              <li><span><b>Prova (25–35s)</b> — dobra, torce, bate, calça e anda. Mostrar, não falar.</span></li>
+              <li><span><b>Encerramento (35–45s)</b> — pra quem é / pra quem não é + CTA único.</span></li>
+            </ol>
+          </div>
+          <div class="card">
+            <p class="kicker">Marcas de voz da Sollu Agro <span class="note">(usar com parcimônia)</span></p>
+            <div class="quotes" style="margin-top:10px">
+              <p class="q">"Bota pra semana inteira, não pra foto."</p>
+              <p class="q">"Solado costurado. Alma de madeira. Feita pra durar."</p>
+              <p class="q">"Tecnologia por dentro. Raiz por fora."</p>
+              <p class="q">"Feita em Franca desde 1988. Feita pra terra."</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 STORIES -->
+    <section class="chapter" id="stories">
+      <div class="chead">
+        <span class="num">07 — ROTINA</span>
+        <h2>Estratégia de stories</h2>
+        <p class="intro">Todo dia tem Sollu no story: <strong>1 estática por dia = foto de um modelo +
+          1 destaque de promoção do site</strong> (parcelamento, frete, prazo, Pix, troca) — gira o
+          benefício a cada dia. Em cima disso, <strong>1 vídeo curto em dias alternados</strong>: o Guri
+          apresentando um modelo em close-up rápido, ou só um detalhe da bota (às vezes a bota inteira
+          parada na estante). Tudo gravável no celular em até 10&nbsp;minutos. Mesma régua 75/25 do feed.</p>
+      </div>
+
+      <p class="kicker" style="margin-bottom:10px">Grade semanal (exemplo)</p>
+      <div class="week">
+        <table>
+          <thead>
+            <tr><th>Dia</th><th>Estática — foto do modelo + promo do site</th><th>Vídeo curto — dia sim / dia não</th></tr>
+          </thead>
+          <tbody>
+            <tr><th>Seg</th><td>Overland 34291 + <b>"6× sem juros no cartão"</b> + link</td>
+              <td>Guri apresenta o modelo: close-up rápido de 12s sobre o Overland<span class="v">vídeo</span></td></tr>
+            <tr><th>Ter</th><td>Absolut&nbsp;Flex 32392 + <b>"10% de desconto no Pix"</b></td><td><span class="x">sem vídeo</span></td></tr>
+            <tr><th>Qua</th><td>Soft&nbsp;Flex 18684 + <b>"Frete grátis acima de R$349,90 — Sul/Sudeste"</b></td>
+              <td>Detalhe da bota: macro de 10s na costura / no couro — ou só a bota parada na estante<span class="v">vídeo</span></td></tr>
+            <tr><th>Qui</th><td>Cooper 33890 + <b>"Primeira troca gratuita"</b></td><td><span class="x">sem vídeo</span></td></tr>
+            <tr><th>Sex</th><td>Max&nbsp;Gel 13182 + <b>"Envio em até X dias úteis"</b></td>
+              <td>Guri talking-head: responde 1 objeção (numeração → troca grátis, prazo, preço)<span class="v">vídeo</span></td></tr>
+            <tr><th>Sáb</th><td><b>Frente feminina:</b> Botas Feminina / cinto + <b>"troca grátis tira o medo de errar o número do presente"</b><span class="x fem" style="color:#fff;padding:5px 8px;border-radius:6px;margin-top:6px;display:inline-block">25%</span></td>
+              <td>"Semana no curral, sábado no rodeio": 3 clipes de 5s do mesmo par<span class="v">vídeo</span></td></tr>
+            <tr><th>Dom</th><td>Frase de fé / família + bota discreta <span class="x">(sem promo, sem CTA de venda)</span></td><td><span class="x">sem vídeo</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card" style="margin-top:12px">
+        <p class="kicker">Banco de promoções pra girar na estática diária <span class="note">(1 por dia, rodízio)</span></p>
+        <ul class="clean" style="margin-top:10px">
+          <li>6× sem juros no cartão</li>
+          <li>10% de desconto no Pix</li>
+          <li>Frete grátis acima de R$&nbsp;349,90 (Sul / Sudeste)</li>
+          <li>Primeira troca gratuita</li>
+          <li>Prazo de entrega / envio rápido</li>
+          <li>Compra e atendimento por WhatsApp — (16)&nbsp;2103-0100</li>
+          <li>Parcelou, chegou: "experimenta em casa, se não servir a 1ª troca é por nossa conta"</li>
+        </ul>
+      </div>
+
+      <p class="kicker" style="margin:22px 0 10px">14 tipos de story fáceis de gravar e com alto poder de venda</p>
+      <div class="kit">
+        <div class="k"><span class="kn">01</span><span class="kt"><b>Bota do dia + link.</b> Presença diária, 1 foto boa e o sticker de link. Rotaciona pelos 10 mais vendidos, com o Overland aparecendo ~2× mais que os outros.</span><span class="ref">Realeza cura o feed; no story dá pra ser diário</span></div>
+        <div class="k"><span class="kn">02</span><span class="kt"><b>Enquete "trabalho, cidade ou rodeio".</b> Engajamento + dado pra segmentar as 3 personas.</span><span class="ref">Bonazus usa temas recorrentes ("quarta é dia de rosa")</span></div>
+        <div class="k"><span class="kn">03</span><span class="kt"><b>Caixa de perguntas "pergunta sobre a bota".</b> Vira pauta de Reels e de post.</span><span class="ref">DOJOAO responde muito comentário</span></div>
+        <div class="k"><span class="kn">04</span><span class="kt"><b>Print de cliente / foto marcada.</b> Prova social barata e diária.</span><span class="ref">DOJOAO reposta UGC de Barretos</span></div>
+        <div class="k"><span class="kn">05</span><span class="kt"><b>Vox-pop de 15s.</b> "Usa há quanto tempo? O que achou?" no PDV, na feira ou no rodeio.</span><span class="ref">DOJOAO — "encontrei a galera usando em Barretos"</span></div>
+        <div class="k"><span class="kn">06</span><span class="kt"><b>Bastidor de 20s da produção.</b> Uma etapa: corte, costura do solado, montagem, alma de madeira.</span><span class="ref">TXC e o premium (Red Wing) valorizam fábrica</span></div>
+        <div class="k"><span class="kn">07</span><span class="kt"><b>"Antes / depois de um dia".</b> Foto do pé ou da bota de manhã e à noite depois do turno.</span><span class="ref">Ninguém faz bem — é o espaço da Sollu, marca de conforto</span></div>
+        <div class="k"><span class="kn">08</span><span class="kt"><b>Card de tecnologia em 1 frase.</b> Anti&nbsp;Shock / Xtra traduzido pro campo.</span><span class="ref">TXC nomeia tecnologias (X4 15oz); a Sollu já tem a linha Xtra batizada</span></div>
+        <div class="k"><span class="kn">09</span><span class="kt"><b>Objeção do dia (talking-head 20s).</b> Preço, numeração (→ primeira troca grátis), prazo, Pix.</span><span class="ref">DOJOAO quebra objeção direto — "a mais vendida"</span></div>
+        <div class="k"><span class="kn">10</span><span class="kt"><b>Close de construção.</b> Zoom no ponto costurado do solado e na alma de madeira — 8s, sem narração.</span><span class="ref">Avaliações citam "solado costurado" como prova de durabilidade</span></div>
+        <div class="k"><span class="kn">11</span><span class="kt"><b>Lifestyle no contexto.</b> A bota no curral, na caminhonete, na estrada de terra, no rodeio.</span><span class="ref">Realeza "the country life"; Bonazus western</span></div>
+        <div class="k"><span class="kn">12</span><span class="kt"><b>Presente que dura</b> <span class="note">(frente feminina).</span> "Dá pro pai, dá pro marido" + cinto / carteira como entrada. Sazonal: Dia dos Pais, Natal.</span><span class="ref">Avaliação real: "dei de presente pro meu pai, ele amou"</span></div>
+        <div class="k"><span class="kn">13</span><span class="kt"><b>Guri apresenta o modelo.</b> Close-up rápido (10–15s): o Guri gira a bota na mão e fala 1–2 frases sobre aquele modelo. Formato fixo pra girar os 10 mais vendidos, um por dia de vídeo.</span><span class="ref">Rápido, sem produção — a cara do perfil</span></div>
+        <div class="k"><span class="kn">14</span><span class="kt"><b>Detalhe da bota / bota na estante.</b> Vídeo curto sem fala: macro na costura, no couro, no zíper — ou só a bota inteira parada na estante, luz boa. 8–12s, trilha.</span><span class="ref">Estética de marca; enche o dia de vídeo sem depender do Guri</span></div>
+      </div>
+
+      <div class="callout" style="margin-top:20px">
+        <p class="kicker">Sequência de venda em story <span class="note">(1–2× por semana, 4–5 cards)</span></p>
+        <div class="seq">
+          <span>Gancho — "essa é a dúvida que mais chega aqui"</span><i>→</i>
+          <span>Problema — bota que machuca no fim do dia</span><i>→</i>
+          <span>Solução — Anti&nbsp;Shock + solado costurado (mostrar)</span><i>→</i>
+          <span>Prova — cliente / close no pé e no ponto do solado</span><i>→</i>
+          <span>CTA — enquete "quer o link?" → direct / link</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 SEMANA 1 -->
+    <section class="chapter" id="semana">
+      <div class="chead">
+        <span class="num">08 — EXECUÇÃO</span>
+        <h2>Semana 1 — a Semana do Overland</h2>
+        <p class="intro">Uma diária de gravação de 2–3h, 1 ator, 1 celular, 2 pares (Overland marrom
+          34291 + castor). Sai dela a semana inteira: 3 posts + 6–8 stories. Modelo herói em todos os
+          posts; os outros do top 10 aparecem nos stories.</p>
+      </div>
+
+      <div class="tablewrap">
+        <table>
+          <thead>
+            <tr><th>Dia</th><th>Formato</th><th>Pilar</th><th>Modelo</th><th>Objetivo</th></tr>
+          </thead>
+          <tbody>
+            <tr><th>Seg</th><td>Reels talking-head <span class="note">(40–45s)</span></td><td>Autoridade</td>
+              <td>Overland 34291 marrom</td><td>Provar por que a bota dura: solado costurado, palmilha de couro, Anti&nbsp;Shock.</td></tr>
+            <tr><th>Qua</th><td>Carrossel — foto de produto <span class="note">(7 slides)</span></td><td>Desejo</td>
+              <td>Overland 34291 marrom + castor</td><td>Mostrar a beleza do calçado e o caimento. Fechar com preço + Pix + troca grátis.</td></tr>
+            <tr><th>Sex</th><td>Reels curto sem fala <span class="note">(12–18s)</span></td><td>Valor de Marca</td>
+              <td>Overland 34291</td><td>Estética e memória de marca: couro, costura, terra ao entardecer, logo + tagline.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- ROTEIRO SEG -->
+      <div class="roteiro">
+        <div class="rhead"><b>SEGUNDA · Reels · Autoridade</b><span>Overland 34291 · 40–45s · talking head, o Guri olhando pra câmera</span></div>
+        <div class="tablewrap" style="border:0;border-radius:0;box-shadow:none">
+          <table>
+            <thead><tr><th>#</th><th>Plano</th><th>Fala do Guri</th><th>Texto na tela</th><th>Tempo</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>Close no Guri com a bota na mão → corta pro close no solado</td><td>"Essa é a parte da bota que ninguém te mostra na hora de comprar."</td><td class="ost">ninguém olha aqui</td><td>0–3s</td></tr>
+              <tr><td>2</td><td>Vira a bota, passa o dedo na costura do solado</td><td>"Solado costurado. Não é colado — é costura, ponto por ponto."</td><td class="ost">solado COSTURADO</td><td>3–11s</td></tr>
+              <tr><td>3</td><td>Dobra a bota na mão e solta</td><td>"Por isso ele dobra e volta. E não descola no segundo ano de uso."</td><td class="ost">—</td><td>11–19s</td></tr>
+              <tr><td>4</td><td>Close na palmilha / na boca da bota</td><td>"Por dentro, palmilha de PU forrada em couro. Amortece e não esquenta o pé."</td><td class="ost">couro por cima do PU</td><td>19–27s</td></tr>
+              <tr><td>5</td><td>Ator calça e pisa firme no concreto (pega o som)</td><td>"Calça o dia inteiro e o calcanhar não sente o chão duro. Isso é o Anti Shock."</td><td class="ost">ANTI SHOCK</td><td>27–36s</td></tr>
+              <tr><td>6</td><td>Ator de volta pra câmera, bota na mão</td><td>"Não é a mais barata. É a que você não troca ano que vem. E a primeira troca é por nossa conta. Link na bio."</td><td class="ost">1ª troca grátis · link na bio</td><td>36–45s</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="legenda">
+          <p class="kicker">Legenda</p>
+Bota de R$150 vira 3 pares por ano. Faz a conta.
+→ Solado costurado, ponto por ponto
+→ Palmilha de couro sobre PU
+→ Anti Shock: o calcanhar não sente o chão duro
+Overland, em marrom. Feita em Franca desde 1988.
+Primeira troca por nossa conta. Link na bio.
+        </div>
+      </div>
+
+      <!-- ROTEIRO SEX -->
+      <div class="roteiro">
+        <div class="rhead"><b>SEXTA · Reels curto · Valor de Marca</b><span>Overland 34291 · 12–18s · sem talking head, sem fala · trilha instrumental (viola / percussão seca)</span></div>
+        <div class="tablewrap" style="border:0;border-radius:0;box-shadow:none">
+          <table>
+            <thead><tr><th>#</th><th>Plano</th><th>Ação</th><th>Texto na tela</th><th>Tempo</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>Macro no couro, luz raspante</td><td>Bota gira devagar sobre tábua de madeira</td><td class="ost">—</td><td>0–3s</td></tr>
+              <tr><td>2</td><td>Macro na costura do solado</td><td>Movimento lateral suave passando pela costura</td><td class="ost">—</td><td>3–6s</td></tr>
+              <tr><td>3</td><td>Bota pousa no chão de terra</td><td>Câmera lenta no toque — poeira sobe</td><td class="ost">—</td><td>6–9s</td></tr>
+              <tr><td>4</td><td>Das canelas pra baixo, ator andando na estrada de terra ao entardecer</td><td>Passada firme, contraluz dourado</td><td class="ost">—</td><td>9–14s</td></tr>
+              <tr><td>5</td><td>Bota parada + logo Sollu surge</td><td>Fecha com a marca</td><td class="ost">SOLLU · desde 1988 — "Feita pra terra."</td><td>14–18s</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="legenda">
+          <p class="kicker">Legenda</p>
+Couro legítimo. Solado costurado. Feita em Franca desde 1988.
+Overland. #Sollu #FeitaPraTerra
+        </div>
+      </div>
+
+      <!-- CARROSSEL QUA -->
+      <div class="roteiro">
+        <div class="rhead"><b>QUARTA · Carrossel · Desejo</b><span>Overland 34291 marrom + castor · 7 slides · foto de celular, luz de janela / sombra aberta</span></div>
+        <div class="tablewrap" style="border:0;border-radius:0;box-shadow:none">
+          <table>
+            <thead><tr><th>#</th><th>Imagem</th><th>Texto no slide</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>Bota em ¾ sobre madeira / fardo de feno — foto de capa forte</td><td class="ost">"O par que mais sai da Sollu. Vamos te mostrar por quê."</td></tr>
+              <tr><td>2</td><td>Macro do couro oil</td><td class="ost">"Couro legítimo oil. Envelhece bonito."</td></tr>
+              <tr><td>3</td><td>Macro do solado costurado</td><td class="ost">"Solado costurado, não colado. É o que faz durar."</td></tr>
+              <tr><td>4</td><td>Detalhe do zíper + cadarço</td><td class="ost">"Cadarço pra ajustar, zíper pra pressa."</td></tr>
+              <tr><td>5</td><td>Caimento no pé — ator em pé na terra, calça jeans</td><td class="ost">"Cano médio: firma o tornozelo sem apertar a canela."</td></tr>
+              <tr><td>6</td><td>As duas cores lado a lado (marrom + castor)</td><td class="ost">"Marrom ou castor. Qual é a sua?"</td></tr>
+              <tr><td>7</td><td>Bota sozinha, fundo liso</td><td class="ost">"Overland — R$429,90 em 6× ou 10% no Pix. Primeira troca por nossa conta. Chama no WhatsApp."</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="legenda">
+          <p class="kicker">Legenda</p>
+É o par que mais sai daqui — e não é por acaso.
+Solado costurado. Couro oil que envelhece bonito. Cano médio que firma sem apertar.
+Marrom ou castor.
+10% no Pix e a primeira troca é por nossa conta. Link na bio.
+        </div>
+      </div>
+
+      <!-- CAPTAÇÃO -->
+      <div class="grid g2" style="margin-top:22px">
+        <div class="card">
+          <p class="kicker">Captação do dia — vídeo (b-roll)</p>
+          <p class="note" style="margin:6px 0 4px">5s cada, 2 takes. Um movimento por plano, devagar.</p>
+          <ul class="checklist">
+            <li>Bota girando 360° na madeira</li>
+            <li>Dobrar o solado na mão</li>
+            <li>Dedo correndo na costura do solado</li>
+            <li>Bota pousando na terra (poeira)</li>
+            <li>Ator calçando na caçamba da caminhonete</li>
+            <li>Canelas pra baixo na estrada de terra (2 direções)</li>
+            <li>Pisar firme no concreto (com som)</li>
+            <li>Palmilha / boca da bota em detalhe</li>
+            <li>Bota parada na estante, luz boa (story detalhe)</li>
+            <li>Guri pra câmera — blocos do Roteiro de Segunda, em pedaços curtos</li>
+            <li>Guri girando a bota na mão, 12s — "apresenta o modelo" (grava 1 pra cada par do dia)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <p class="kicker">Captação do dia — foto</p>
+          <p class="note" style="margin:6px 0 4px">10–12 fotos. Luz de janela ou sombra aberta.</p>
+          <ul class="checklist">
+            <li>Bota ¾ sobre madeira / feno (capa)</li>
+            <li>Macro do couro</li>
+            <li>Macro do solado costurado</li>
+            <li>Detalhe zíper + cadarço</li>
+            <li>Caimento no pé — corpo inteiro</li>
+            <li>Caimento no pé — meia perna</li>
+            <li>As 2 cores lado a lado</li>
+            <li>Bota sozinha, fundo liso (slide CTA)</li>
+            <li>3–4 fotos "sobra" pra stories</li>
+          </ul>
+        </div>
+      </div>
+      <p class="note" style="margin-top:8px">Sai dessa diária: <strong>1 Reels (Seg) + 1 carrossel (Qua) +
+        1 Reels de marca (Sex) + 6–8 stories</strong> da semana.</p>
+
+      <!-- REFERÊNCIAS -->
+      <div class="card" style="margin-top:16px">
+        <p class="kicker">Referências de gravação — simples e eficaz</p>
+        <ul class="clean" style="margin-top:10px">
+          <li><b>Luz:</b> de dia, perto de uma porta / janela grande ou na sombra aberta (debaixo do telhado). Nunca sol batendo na cara.</li>
+          <li><b>Fundo:</b> real e simples — tábua de madeira, chão de terra, caçamba, curral desfocado ao fundo. Nada de parede branca.</li>
+          <li><b>Câmera:</b> celular na vertical (9:16) pro Reels; tripé ou apoiado em algo firme; altura do peito pro talking head.</li>
+          <li><b>Áudio:</b> microfone de lapela no ator, ou celular a no máximo 1 metro. Longe de vento e de motor ligado.</li>
+          <li><b>Talking head:</b> grava frase por frase, não decora o texto todo. Erra, respira, repete. 3 planos por bloco: rosto / bota na mão / detalhe.</li>
+          <li><b>Movimento:</b> um movimento por plano (só girar, ou só aproximar). Devagar. Sem zoom digital.</li>
+          <li><b>Edição:</b> corte seco no ritmo da fala, legenda queimada na tela (muita gente assiste sem som), uma trilha só.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 09 PRÓXIMOS -->
+    <section class="chapter" id="proximos">
+      <div class="chead">
+        <span class="num">09 — DEPOIS DA SEMANA 1</span>
+        <h2>Próximos passos</h2>
+      </div>
+      <ol class="steps" style="gap:12px">
+        <li><span>Fechar o <b>elenco de produtos</b>: Overland (34291) como herói + os outros 9 do top 10 como apoio, cada um com a prova que conta melhor. Diferencial-âncora da comunicação: solado costurado + alma de madeira + troca grátis.</span></li>
+        <li><span>Escolher e preparar o <b>ator dos Reels</b> — homem com pegada de campo, teste de câmera com o roteiro-padrão desta apresentação e o Overland na mão.</span></li>
+        <li><span>Montar o <b>banco de pautas dos 5 pilares</b> para o 1º mês: 12 posts de feed (9 masculinos, 3 femininos), cada um amarrado a um modelo do top 10, + a grade de stories.</span></li>
+        <li><span>Marcar <b>1 dia de gravação na fábrica</b> (Franca) + 1 dia em campo (parceiro produtor / haras).</span></li>
+        <li><span>Fixar o <b>calendário do agro</b> como pauta recorrente: Barretos, Agrishow, Expointer, Expodireto, festas de peão, rodeios regionais — e Dia dos Pais / Natal para a frente feminina.</span></li>
+        <li><span>Definir a <b>métrica que importa</b>: salvamento e compartilhamento (não curtida), cliques no link e conversas iniciadas no WhatsApp.</span></li>
+      </ol>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>Sollu no Agro · Estratégia de social media · Foco masculino 75/25 · Setembro 2026</span>
+    <span>Base: sollu.com.br + @txcbrand · @botineiros · @realezaacountry · @bonazuscountry · @dojoaooficial · @calejadosoficial</span>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var tg=document.getElementById('tg');
+    var root=document.documentElement;
+    function cur(){
+      var s=root.getAttribute('data-theme');
+      if(s) return s;
+      return matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';
+    }
+    try{var saved=localStorage.getItem('sollu-theme');if(saved)root.setAttribute('data-theme',saved);}catch(e){}
+    function label(){tg.textContent=cur()==='dark'?'☀︎ Claro':'☾ Escuro';}
+    label();
+    tg.addEventListener('click',function(){
+      var next=cur()==='dark'?'light':'dark';
+      root.setAttribute('data-theme',next);
+      try{localStorage.setItem('sollu-theme',next);}catch(e){}
+      label();
+    });
+
+    var links=[].slice.call(document.querySelectorAll('nav.rail a'));
+    var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a;});
+    var secs=[].slice.call(document.querySelectorAll('section.chapter'));
+    if('IntersectionObserver' in window){
+      var io=new IntersectionObserver(function(ents){
+        ents.forEach(function(en){
+          if(en.isIntersecting){
+            links.forEach(function(l){l.classList.remove('active');});
+            var id=en.target.id; if(map[id])map[id].classList.add('active');
+          }
+        });
+      },{rootMargin:'-20% 0px -70% 0px'});
+      secs.forEach(function(s){io.observe(s);});
+    }
+  })();
+</script>

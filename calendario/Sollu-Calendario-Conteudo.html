@@ -1,0 +1,999 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body><title>Calendário Sollu Nov–Dez</title>
+<meta name="description" content="Calendário de conteúdo da Sollu de 16/11 a 31/12: 2 Reels e 1 carrossel por semana, com pilares definidos, modelo a gravar, roteiro, referências e status de cada post." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" />
+<style>
+  :root{
+    --bg:#f7f3ec; --surface:#ffffff; --surface-2:#faf6ee; --text:#22222f; --soft:#4f4f60; --faint:#74748a;
+    --line:#e2d8c8; --line-strong:#cdbfa8; --head:#1b1b32; --teal-ink:#0c6f70; --clay:#906c47;
+    --shadow:0 1px 2px rgba(27,27,50,.06),0 10px 26px -14px rgba(27,27,50,.16);
+    --aut:#1b1b32; --con:#906c47; --ens:#1cb4b5; --des:#e2753b; --cnv:#7a2f8f; --vm:#0c6f70;
+    --on-ens:#10112a; --ok:#0c6f70; --input-bg:#ffffff; --maxw:1120px;
+    --s0:#74748a; --s1:#e2753b; --s2:#7a2f8f; --s3:#b07d00; --s4:#0c6f70;
+  }
+  @media (prefers-color-scheme:dark){
+    :root:not([data-theme="light"]){
+      --bg:#101019; --surface:#191922; --surface-2:#1f1f2b; --text:#e8e8f0; --soft:#b3b3c4; --faint:#8d8da0;
+      --line:#2c2c3b; --line-strong:#40405a; --head:#f0f0f7; --teal-ink:#8fe3e2; --clay:#c8a074;
+      --shadow:0 1px 2px rgba(0,0,0,.4),0 14px 30px -16px rgba(0,0,0,.7);
+      --aut:#36366a; --con:#8d6a45; --des:#d96a2f; --cnv:#8d3fa3; --vm:#127f80;
+      --ok:#33cccd; --input-bg:#12121b;
+      --s0:#8d8da0; --s1:#e2753b; --s2:#b06ccb; --s3:#e0a82e; --s4:#33cccd;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#101019; --surface:#191922; --surface-2:#1f1f2b; --text:#e8e8f0; --soft:#b3b3c4; --faint:#8d8da0;
+    --line:#2c2c3b; --line-strong:#40405a; --head:#f0f0f7; --teal-ink:#8fe3e2; --clay:#c8a074;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 14px 30px -16px rgba(0,0,0,.7);
+    --aut:#36366a; --con:#8d6a45; --des:#d96a2f; --cnv:#8d3fa3; --vm:#127f80;
+    --ok:#33cccd; --input-bg:#12121b;
+    --s0:#8d8da0; --s1:#e2753b; --s2:#b06ccb; --s3:#e0a82e; --s4:#33cccd;
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none!important}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,-apple-system,"Segoe UI",sans-serif;
+    font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,p{margin:0}
+  h1,h2{font-family:Archivo,sans-serif;color:var(--head);text-wrap:balance}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+
+  header.top{background:linear-gradient(180deg,#1b1b32,#16283a);color:#fff;padding:38px 0 30px;
+    border-bottom:3px solid #1cb4b5}
+  header.top .kick{font:700 .72rem/1 Archivo;letter-spacing:.16em;text-transform:uppercase;color:#8fe3e2}
+  header.top h1{color:#fff;font-weight:900;font-size:clamp(1.8rem,4.6vw,2.9rem);line-height:1.04;
+    text-transform:uppercase;letter-spacing:-.012em;margin-top:12px;max-width:20ch}
+  header.top h1 em{font-style:normal;color:#33cccd}
+  header.top .lead{color:#d6d5e2;max-width:62ch;margin-top:14px;font-size:1.02rem}
+
+  .bar{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line)}
+  .bar .wrap{display:flex;align-items:center;gap:18px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+  .prog{display:flex;align-items:center;gap:12px;flex:1 1 280px;min-width:0}
+  .prog strong{font:800 .86rem/1 Archivo;color:var(--head);white-space:nowrap}
+  .track{flex:1;height:8px;border-radius:99px;background:var(--line);overflow:hidden;min-width:60px}
+  .track i{display:block;height:100%;width:0;background:var(--ok);border-radius:99px;transition:width .25s}
+  .sync{font-size:.82rem;color:var(--faint)}
+  .sync.ok{color:var(--teal-ink)}
+  .sync.warn{color:#b4531d}
+
+  main{padding:30px 0 56px}
+  .intro{display:grid;gap:22px;margin-bottom:34px}
+  .rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+  .rule{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .rule b{display:block;font:800 .72rem/1 Archivo;letter-spacing:.12em;text-transform:uppercase;color:var(--clay);margin-bottom:6px}
+  .rule p{font-size:.9rem;color:var(--text)}
+  .rule span{display:block;margin-top:5px;font-size:.82rem;color:var(--soft)}
+  .pcs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+  .pc{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;background:var(--surface);
+    border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+  .pc i{width:12px;height:12px;border-radius:50%;background:var(--c)}
+  .pc b{display:block;font:800 .84rem/1.15 Archivo;color:var(--head)}
+  .pc span{display:block;font-size:.76rem;color:var(--faint)}
+  .pc em{font:800 1.25rem/1 Archivo;font-style:normal;color:var(--head);font-variant-numeric:tabular-nums}
+  .aut{--c:var(--aut)} .con{--c:var(--con)} .ens{--c:var(--ens)} .des{--c:var(--des)} .cnv{--c:var(--cnv)} .vm{--c:var(--vm)}
+  .meta-line{font-size:.86rem;color:var(--soft)}
+  .meta-line b{color:var(--head)}
+
+  .week{margin-bottom:34px}
+  .whead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;
+    border-bottom:2px solid var(--line-strong);padding-bottom:8px;margin-bottom:14px}
+  .whead h2{font-size:1.35rem;font-weight:800;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .whead h2 small{font:600 .9rem/1 Inter;color:var(--faint)}
+  .wtema{font:800 .72rem/1 Archivo;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-ink)}
+  .wnote{font-size:.86rem;color:var(--soft);margin:-4px 0 14px;max-width:78ch}
+  .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+    display:flex;flex-direction:column;box-shadow:var(--shadow)}
+  .cmeta{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:11px 14px 9px;
+    font:800 .74rem/1 Archivo;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+  .cfmt{padding:5px 10px;border-radius:99px;background:var(--surface-2);border:1px solid var(--line);color:var(--head);
+    letter-spacing:.04em;white-space:nowrap}
+  .cfmt.fmt-c{background:transparent;border-color:var(--line-strong)}
+  .band{padding:11px 14px;background:var(--c);color:#fff;font:900 1.55rem/1 Archivo;letter-spacing:.02em;text-transform:uppercase}
+  .band.ens{color:var(--on-ens)}
+  .cbody{padding:13px 14px 15px;display:flex;flex-direction:column;gap:11px;flex:1}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .chip{font:700 .68rem/1 Archivo;letter-spacing:.08em;text-transform:uppercase;padding:5px 9px;border-radius:99px;
+    border:1px solid var(--line-strong);color:var(--head);background:var(--surface-2)}
+  .direc{font-size:.92rem;color:var(--text)}
+  .why{margin-top:auto;border-left:4px solid var(--c);background:var(--surface-2);padding:9px 11px;border-radius:0 8px 8px 0}
+  .why b{display:block;font:800 .68rem/1 Archivo;letter-spacing:.11em;text-transform:uppercase;color:var(--head);margin-bottom:5px}
+  .why p{font-size:.84rem;color:var(--soft);line-height:1.5}
+  .field{display:block;margin-top:2px}
+  .field span{display:block;font:800 .68rem/1 Archivo;letter-spacing:.11em;text-transform:uppercase;color:var(--clay);margin-bottom:5px}
+  input.modelo{width:100%;font:600 .95rem/1.2 Inter,sans-serif;padding:11px 12px;border-radius:9px;
+    border:1.5px dashed var(--line-strong);background:var(--input-bg);color:var(--text)}
+  input.modelo::placeholder{color:var(--faint);font-weight:400}
+  input.modelo:focus-visible{outline:2px solid #1cb4b5;outline-offset:1px;border-style:solid;border-color:#1cb4b5}
+  input.modelo.filled{border-style:solid;border-color:var(--ok)}
+  input.modelo[readonly]{opacity:.85}
+
+
+  .stwrap{display:grid;gap:8px}
+  .stlabel{font:800 .72rem/1 Archivo;letter-spacing:.12em;text-transform:uppercase;color:var(--clay)}
+  .stlabel span{font:500 .82rem/1.3 Inter;letter-spacing:0;text-transform:none;color:var(--soft);margin-left:8px}
+  .stbar{display:flex;flex-wrap:wrap;gap:8px}
+  .stc{display:inline-flex;align-items:center;gap:8px;padding:9px 13px;border-radius:99px;cursor:pointer;
+    border:1.5px solid var(--line-strong);background:var(--surface);color:var(--head);font:700 .8rem/1 Archivo}
+  .stc i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+  .stc em{font-style:normal;font-weight:900;font-variant-numeric:tabular-nums}
+  .stc[aria-pressed="true"]{background:var(--head);color:var(--bg)}
+  .stc:focus-visible,.stsel:focus-visible,details.ext summary:focus-visible{outline:2px solid #1cb4b5;outline-offset:2px}
+  .stc[data-s="0"]{--c:var(--s0)} .stc[data-s="1"]{--c:var(--s1)} .stc[data-s="2"]{--c:var(--s2)}
+  .stc[data-s="3"]{--c:var(--s3)} .stc[data-s="4"]{--c:var(--s4)}
+  .card{--sc:var(--s0)}
+  .card[data-s="1"]{--sc:var(--s1)} .card[data-s="2"]{--sc:var(--s2)} .card[data-s="3"]{--sc:var(--s3)} .card[data-s="4"]{--sc:var(--s4)}
+  .stsel{width:100%;appearance:none;-webkit-appearance:none;cursor:pointer;font:800 .78rem/1 Archivo;letter-spacing:.05em;
+    text-transform:uppercase;padding:11px 34px 11px 12px;border-radius:9px;color:var(--head);background-color:var(--surface-2);
+    border:1.5px solid var(--sc);border-left-width:7px;
+    background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);
+    background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+  .stsel:disabled{opacity:.8;cursor:default}
+  details.ext{border:1px solid var(--line);border-radius:9px;background:var(--surface-2)}
+  details.ext summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;padding:10px 12px;
+    font:800 .68rem/1 Archivo;letter-spacing:.11em;text-transform:uppercase;color:var(--clay)}
+  details.ext summary::-webkit-details-marker{display:none}
+  details.ext summary span{flex:1}
+  details.ext summary::after{content:"+";font:700 1.1rem/1 Inter;color:var(--faint)}
+  details.ext[open] summary::after{content:"–"}
+  .tick{display:none;font:700 .68rem/1 Inter;font-style:normal;letter-spacing:0;text-transform:none;color:var(--ok)}
+  details.ext.has .tick{display:inline}
+  .ebody{padding:0 10px 10px}
+  textarea.txt{width:100%;display:block;min-height:96px;resize:vertical;font:500 .9rem/1.5 Inter,sans-serif;
+    padding:10px 12px;border-radius:9px;border:1.5px dashed var(--line-strong);background:var(--input-bg);color:var(--text)}
+  textarea.txt::placeholder{color:var(--faint);font-weight:400}
+  textarea.txt:focus-visible{outline:2px solid #1cb4b5;outline-offset:1px;border-style:solid;border-color:#1cb4b5}
+  textarea.txt.filled{border-style:solid;border-color:var(--ok)}
+  textarea.txt[readonly]{opacity:.85}
+
+  .barlink{font:800 .8rem/1 Archivo;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;color:#fff;
+    background:var(--teal-ink);padding:9px 14px;border-radius:99px;white-space:nowrap}
+  .barlink:hover{filter:brightness(1.1)}
+  .sair{font-size:.8rem;color:var(--faint);text-decoration:underline;white-space:nowrap}
+  .sair:hover{color:var(--head)}
+  .barlink:focus-visible,.btn:focus-visible{outline:2px solid #1cb4b5;outline-offset:2px}
+  .send{background:var(--surface);border:1px solid var(--line-strong);border-radius:14px;padding:22px 22px 20px;
+    margin-bottom:34px;box-shadow:var(--shadow)}
+  .send h2{font-size:1.35rem;font-weight:800;margin-bottom:6px}
+  .send > p{font-size:.92rem;color:var(--soft);max-width:70ch}
+  .srow{margin-top:14px;max-width:420px}
+  .sf span{display:block;font:800 .68rem/1 Archivo;letter-spacing:.11em;text-transform:uppercase;color:var(--clay);margin-bottom:5px}
+  .sf input{width:100%;font:600 .95rem/1.2 Inter,sans-serif;padding:11px 12px;border-radius:9px;
+    border:1.5px solid var(--line-strong);background:var(--input-bg);color:var(--text)}
+  .sf input:focus-visible{outline:2px solid #1cb4b5;outline-offset:1px;border-color:#1cb4b5}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+  .sbtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+  .btn{font:800 .86rem/1 Archivo;letter-spacing:.03em;padding:13px 18px;border-radius:10px;cursor:pointer;
+    border:1.5px solid var(--line-strong);background:transparent;color:var(--head)}
+  .btn:hover{background:var(--surface-2)}
+  .btn.primary{background:var(--teal-ink);border-color:var(--teal-ink);color:#fff}
+  .btn.primary:hover{filter:brightness(1.1);background:var(--teal-ink)}
+  .btn[disabled]{opacity:.6;cursor:default}
+  .smsg{margin-top:12px;font-size:.88rem;color:var(--soft);min-height:1.3em}
+  .smsg.ok{color:var(--teal-ink);font-weight:600}
+  .smsg.warn{color:#b4531d;font-weight:600}
+  footer{border-top:1px solid var(--line);padding:20px 0 40px;color:var(--faint);font-size:.8rem}
+
+  @media (max-width:900px){
+    .grid{grid-template-columns:1fr}
+    .rules{grid-template-columns:1fr}
+    .pcs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+
+  @media print{
+    @page{size:A4 landscape;margin:10mm}
+    :root:root:root{--bg:#fff;--surface:#fff;--surface-2:#f6f2ea;--text:#22222f;--soft:#4f4f60;--faint:#74748a;
+      --line:#ddd3c2;--line-strong:#b9ad98;--head:#1b1b32;--teal-ink:#0c6f70;--clay:#906c47;--shadow:none;
+      --aut:#1b1b32;--con:#906c47;--ens:#1cb4b5;--des:#e2753b;--cnv:#7a2f8f;--vm:#0c6f70;--input-bg:#fff;--ok:#0c6f70}
+    body{font-size:11px}
+    .grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:10px!important}
+    .rules{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+    .pcs{grid-template-columns:repeat(6,minmax(0,1fr))!important}
+    .intro{gap:12px;margin-bottom:16px}
+    .pc{padding:7px 9px}
+    .bar,.send,.stbar,.stlabel{display:none}
+    header.top,.band,.pc i,.track i{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    header.top{padding:18px 0 14px}
+    .week{break-inside:avoid;margin-bottom:14px}
+    .card{box-shadow:none}
+    .band{font-size:1.1rem;padding:8px 12px}
+    .cbody{gap:7px;padding:9px 12px 11px}
+    .direc{font-size:.8rem} .why p{font-size:.74rem}
+    input.modelo::placeholder,textarea.txt::placeholder{color:transparent}
+    textarea.txt{border:1px solid #888;border-style:solid;min-height:60px}
+    .stsel{background-image:none;padding-right:12px}
+    input.modelo{border:1px solid #888;border-style:solid}
+  }
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <p class="kick">Sollu · @sollucalcados</p>
+    <h1>Calendário de conteúdo <em>16/11 a 31/12</em></h1>
+    <p class="lead">21 posts em 7 semanas: 2 Reels e 1 carrossel por semana. Os pilares já estão distribuídos. Em cada post ficam em aberto o <strong style="color:#fff">modelo a gravar</strong>, o <strong style="color:#fff">roteiro</strong>, as <strong style="color:#fff">referências</strong> e o <strong style="color:#fff">status</strong>.</p>
+  </div>
+</header>
+
+<div class="bar" role="region" aria-label="Progresso">
+  <div class="wrap">
+    <div class="prog"><strong id="count">0 de 21 modelos preenchidos</strong><div class="track"><i id="barfill"></i></div></div>
+    <span class="sync" id="sync" role="status" aria-live="polite"></span>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="intro">
+    <div class="rules">
+      <div class="rule"><b>Segunda · Reels</b><p>Em geral com o Guri de frente pra câmera: unboxing, produto no sofá, mistério de lançamento ou Natal.</p><span>Pilares: Autoridade, Desejo ou Conversão.</span></div>
+      <div class="rule"><b>Quarta · Reels curto ou com o Guri</b><p>Caixa chegando, Arrume-se comigo, processo de produção dentro da Sollu ou história da marca.</p><span>Pilares: Valor de Marca, Conexão ou Desejo.</span></div>
+      <div class="rule"><b>Sábado · Carrossel</b><p>Tipos de solado, Anti Shock, um produto, um modelo feminino ou o feedback dos clientes.</p><span>Formato que as pessoas salvam e consultam depois.</span></div>
+    </div>
+    <div class="pcs" aria-label="Posts por pilar"><div class="pc aut"><i></i><div><b>Autoridade</b><span>credibilidade</span></div><em>5</em></div><div class="pc ens"><i></i><div><b>Ensino</b><span>salvamento</span></div><em>3</em></div><div class="pc des"><i></i><div><b>Desejo</b><span>compartilhamento</span></div><em>5</em></div><div class="pc con"><i></i><div><b>Conexão</b><span>vínculo</span></div><em>3</em></div><div class="pc cnv"><i></i><div><b>Conversão</b><span>ação</span></div><em>2</em></div><div class="pc vm"><i></i><div><b>Valor de Marca</b><span>memória</span></div><em>3</em></div></div>
+    <div class="stwrap"><p class="stlabel">Status dos conteúdos<span id="stnote"></span></p><div class="stbar" role="group" aria-label="Filtrar por status"><button type="button" class="stc" data-s="0" aria-pressed="false"><i></i><b>Aguardando modelo</b><em>0</em></button><button type="button" class="stc" data-s="1" aria-pressed="false"><i></i><b>Aguardando gravação</b><em>0</em></button><button type="button" class="stc" data-s="2" aria-pressed="false"><i></i><b>Aguardando edição</b><em>0</em></button><button type="button" class="stc" data-s="3" aria-pressed="false"><i></i><b>Aguardando aprovação</b><em>0</em></button><button type="button" class="stc" data-s="4" aria-pressed="false"><i></i><b>Postado</b><em>0</em></button></div></div>
+    <p class="meta-line"><b>14 Reels e 7 carrosséis.</b> Nenhum pilar se repete em sequência. Dias: segunda, quarta e sábado. As semanas 6 e 7 são sugestão, ainda sem definição. Os Stories seguem a rotina diária, fora deste calendário.</p>
+  </div>
+
+  <section class="week" aria-labelledby="w-1">
+      <div class="whead"><h2 id="w-1">Semana 1<small>16 a 21/11</small></h2><span class="wtema">Retomada</span></div>
+      
+      <div class="grid">
+        <article class="card" data-p="aut" data-id="p01" data-s="0">
+          <div class="cmeta"><span class="cdate">Seg · 16/11</span><span class="cfmt fmt-r">Reels com o Guri</span></div>
+          <div class="band aut"><span>Autoridade</span></div>
+          <div class="cbody">
+            <label class="field" for="s-p01"><span>Status</span>
+              <select class="stsel" id="s-p01" data-f="status" aria-label="Status do post de 16/11"><option value="Aguardando modelo">Aguardando modelo</option><option value="Aguardando gravação">Aguardando gravação</option><option value="Aguardando edição">Aguardando edição</option><option value="Aguardando aprovação">Aguardando aprovação</option><option value="Postado">Postado</option></select>
+            </label>
+            
+            <p class="direc">Guri de frente pra câmera falando sobre um determinado produto: o que ele tem de diferente e por quê.</p>
+            <div class="why aut"><b>Por que autoridade agora</b><p>Abre a semana com Autoridade: o Guri explica o diferencial olhando pra câmera. Em outubro, Autoridade rendeu cerca de 50 interações por post e sustenta o “tecnologia por dentro”.</p></div>
+            <label class="field" for="m-p01"><span>Modelo a gravar</span>
+              <input class="modelo" id="m-p01" data-f="modelo" type="text" maxlength="120" autocomplete="off"
+                     placeholder="Digite o modelo" aria-label="Modelo a gravar em 16/11">
+            </label>
+            <details class="ext"><summary><span>Roteiro</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="r-p01" data-f="roteiro" rows="7" maxlength="4000"
+                placeholder="Escreva ou cole o roteiro em texto" aria-label="Roteiro do post de 16/11"></textarea></div>
+            </details>
+            <details class="ext"><summary><span>Referência</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="rf-p01" data-f="referencia" rows="4" maxlength="1500"
+                placeholder="Links, perfis e vídeos de outros lugares" aria-label="Referência do post de 16/11"></textarea></div>
+            </details>
+          </div>
+        </article><article class="card" data-p="des" data-id="p02" data-s="0">
+          <div class="cmeta"><span class="cdate">Qua · 18/11</span><span class="cfmt fmt-r">Reels viral e curto</span></div>
+          <div class="band des"><span>Desejo</span></div>
+          <div class="cbody">
+            <label class="field" for="s-p02"><span>Status</span>
+              <select class="stsel" id="s-p02" data-f="status" aria-label="Status do post de 18/11"><option value="Aguardando modelo">Aguardando modelo</option><option value="Aguardando gravação">Aguardando gravação</option><option value="Aguardando edição">Aguardando edição</option><option value="Aguardando aprovação">Aguardando aprovação</option><option value="Postado">Postado</option></select>
+            </label>
+            
+            <p class="direc">Vídeo curto e rápido, no estilo de comparação (“escolha o seu”) ou de detalhe do produto. Poucos segundos, pouca ou nenhuma fala, feito pra ser compartilhado.</p>
+            <div class="why des"><b>Por que desejo agora</b><p>Desejo foi um dos pilares com mais interações por post em outubro. Um vídeo curto e rápido é o formato com mais chance de ser compartilhado.</p></div>
+            <label class="field" for="m-p02"><span>Modelo a gravar</span>
+              <input class="modelo" id="m-p02" data-f="modelo" type="text" maxlength="120" autocomplete="off"
+                     placeholder="Digite o modelo" aria-label="Modelo a gravar em 18/11">
+            </label>
+            <details class="ext"><summary><span>Roteiro</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="r-p02" data-f="roteiro" rows="7" maxlength="4000"
+                placeholder="Escreva ou cole o roteiro em texto" aria-label="Roteiro do post de 18/11"></textarea></div>
+            </details>
+            <details class="ext"><summary><span>Referência</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="rf-p02" data-f="referencia" rows="4" maxlength="1500"
+                placeholder="Links, perfis e vídeos de outros lugares" aria-label="Referência do post de 18/11"></textarea></div>
+            </details>
+          </div>
+        </article><article class="card" data-p="ens" data-id="p03" data-s="0">
+          <div class="cmeta"><span class="cdate">Sáb · 21/11</span><span class="cfmt fmt-c">Carrossel</span></div>
+          <div class="band ens"><span>Ensino</span></div>
+          <div class="cbody">
+            <label class="field" for="s-p03"><span>Status</span>
+              <select class="stsel" id="s-p03" data-f="status" aria-label="Status do post de 21/11"><option value="Aguardando modelo">Aguardando modelo</option><option value="Aguardando gravação">Aguardando gravação</option><option value="Aguardando edição">Aguardando edição</option><option value="Aguardando aprovação">Aguardando aprovação</option><option value="Postado">Postado</option></select>
+            </label>
+            
+            <p class="direc">Tipos de solado: borracha, borracha gel e PU, e o que significa ser costurado. Cada um com imagem de detalhe.</p>
+            <div class="why ens"><b>Por que ensino agora</b><p>Ensino gera salvamento e foi o pilar com menos interações em outubro. Um tema concreto como o solado dá motivo pra guardar o carrossel, e o solado costurado aparece nas avaliações da loja como prova de durabilidade.</p></div>
+            <label class="field" for="m-p03"><span>Modelo a gravar</span>
+              <input class="modelo" id="m-p03" data-f="modelo" type="text" maxlength="120" autocomplete="off"
+                     placeholder="Digite o modelo" aria-label="Modelo a gravar em 21/11">
+            </label>
+            <details class="ext"><summary><span>Roteiro</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="r-p03" data-f="roteiro" rows="7" maxlength="4000"
+                placeholder="Escreva ou cole o roteiro em texto" aria-label="Roteiro do post de 21/11"></textarea></div>
+            </details>
+            <details class="ext"><summary><span>Referência</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="rf-p03" data-f="referencia" rows="4" maxlength="1500"
+                placeholder="Links, perfis e vídeos de outros lugares" aria-label="Referência do post de 21/11"></textarea></div>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section><section class="week" aria-labelledby="w-2">
+      <div class="whead"><h2 id="w-2">Semana 2<small>23 a 28/11</small></h2><span class="wtema">Do site até a casa do Guri</span></div>
+      <p class="wnote">Se houver ação de preço na Black Friday (27/11), ela entra nos Stories. Nos Reels e carrosséis o preço segue de fora.</p>
+      <div class="grid">
+        <article class="card" data-p="des" data-id="p04" data-s="0">
+          <div class="cmeta"><span class="cdate">Seg · 23/11</span><span class="cfmt fmt-r">Reels com o Guri</span></div>
+          <div class="band des"><span>Desejo</span></div>
+          <div class="cbody">
+            <label class="field" for="s-p04"><span>Status</span>
+              <select class="stsel" id="s-p04" data-f="status" aria-label="Status do post de 23/11"><option value="Aguardando modelo">Aguardando modelo</option><option value="Aguardando gravação">Aguardando gravação</option><option value="Aguardando edição">Aguardando edição</option><option value="Aguardando aprovação">Aguardando aprovação</option><option value="Postado">Postado</option></select>
+            </label>
+            
+            <p class="direc">Guri escolhe o produto no site da Sollu e o vídeo segue até o pedido chegar na casa dele. No fim, o unboxing: abre a caixa e mostra o calçado. Guri de frente pra câmera. Sem preço.</p>
+            <div class="why des"><b>Por que desejo agora</b><p>Mostra a jornada inteira, do clique até a caixa na porta, e tira a dúvida de quem nunca comprou online. O unboxing dá a vontade de ter e leva ao site. Desejo foi um dos pilares com mais interações por post em outubro.</p></div>
+            <label class="field" for="m-p04"><span>Modelo a gravar</span>
+              <input class="modelo" id="m-p04" data-f="modelo" type="text" maxlength="120" autocomplete="off"
+                     placeholder="Digite o modelo" aria-label="Modelo a gravar em 23/11">
+            </label>
+            <details class="ext"><summary><span>Roteiro</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="r-p04" data-f="roteiro" rows="7" maxlength="4000"
+                placeholder="Escreva ou cole o roteiro em texto" aria-label="Roteiro do post de 23/11"></textarea></div>
+            </details>
+            <details class="ext"><summary><span>Referência</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="rf-p04" data-f="referencia" rows="4" maxlength="1500"
+                placeholder="Links, perfis e vídeos de outros lugares" aria-label="Referência do post de 23/11"></textarea></div>
+            </details>
+          </div>
+        </article><article class="card" data-p="vm" data-id="p05" data-s="0">
+          <div class="cmeta"><span class="cdate">Qua · 25/11</span><span class="cfmt fmt-r">Reels curto</span></div>
+          <div class="band vm"><span>Valor de Marca</span></div>
+          <div class="cbody">
+            <label class="field" for="s-p05"><span>Status</span>
+              <select class="stsel" id="s-p05" data-f="status" aria-label="Status do post de 25/11"><option value="Aguardando modelo">Aguardando modelo</option><option value="Aguardando gravação">Aguardando gravação</option><option value="Aguardando edição">Aguardando edição</option><option value="Aguardando aprovação">Aguardando aprovação</option><option value="Postado">Postado</option></select>
+            </label>
+            
+            <p class="direc">Vídeo curto: o Guri recebe a caixa e, em seguida, o calçado aparece. Foco na embalagem e no primeiro olhar pro produto, de 12 a 20 segundos.</p>
+            <div class="why vm"><b>Por que valor de marca agora</b><p>Na semana da Black Friday todo mundo grita oferta. Um vídeo curto e limpo, só da caixa e do calçado, se destaca no feed e mostra o cuidado da marca com a apresentação.</p></div>
+            <label class="field" for="m-p05"><span>Modelo a gravar</span>
+              <input class="modelo" id="m-p05" data-f="modelo" type="text" maxlength="120" autocomplete="off"
+                     placeholder="Digite o modelo" aria-label="Modelo a gravar em 25/11">
+            </label>
+            <details class="ext"><summary><span>Roteiro</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="r-p05" data-f="roteiro" rows="7" maxlength="4000"
+                placeholder="Escreva ou cole o roteiro em texto" aria-label="Roteiro do post de 25/11"></textarea></div>
+            </details>
+            <details class="ext"><summary><span>Referência</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="rf-p05" data-f="referencia" rows="4" maxlength="1500"
+                placeholder="Links, perfis e vídeos de outros lugares" aria-label="Referência do post de 25/11"></textarea></div>
+            </details>
+          </div>
+        </article><article class="card" data-p="aut" data-id="p06" data-s="0">
+          <div class="cmeta"><span class="cdate">Sáb · 28/11</span><span class="cfmt fmt-c">Carrossel</span></div>
+          <div class="band aut"><span>Autoridade</span></div>
+          <div class="cbody">
+            <label class="field" for="s-p06"><span>Status</span>
+              <select class="stsel" id="s-p06" data-f="status" aria-label="Status do post de 28/11"><option value="Aguardando modelo">Aguardando modelo</option><option value="Aguardando gravação">Aguardando gravação</option><option value="Aguardando edição">Aguardando edição</option><option value="Aguardando aprovação">Aguardando aprovação</option><option value="Postado">Postado</option></select>
+            </label>
+            
+            <p class="direc">Carrossel explicando o Anti Shock: como a tecnologia funciona e o que muda no dia a dia de quem passa horas em pé ou andando.</p>
+            <div class="why aut"><b>Por que autoridade agora</b><p>Anti Shock é um dos diferenciais técnicos da Sollu. Explicar em carrossel dá autoridade na tecnologia e fica salvo pra quem compara marcas.</p></div>
+            <label class="field" for="m-p06"><span>Modelo a gravar</span>
+              <input class="modelo" id="m-p06" data-f="modelo" type="text" maxlength="120" autocomplete="off"
+                     placeholder="Digite o modelo" aria-label="Modelo a gravar em 28/11">
+            </label>
+            <details class="ext"><summary><span>Roteiro</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="r-p06" data-f="roteiro" rows="7" maxlength="4000"
+                placeholder="Escreva ou cole o roteiro em texto" aria-label="Roteiro do post de 28/11"></textarea></div>
+            </details>
+            <details class="ext"><summary><span>Referência</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="rf-p06" data-f="referencia" rows="4" maxlength="1500"
+                placeholder="Links, perfis e vídeos de outros lugares" aria-label="Referência do post de 28/11"></textarea></div>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section><section class="week" aria-labelledby="w-3">
+      <div class="whead"><h2 id="w-3">Semana 3<small>30/11 a 05/12</small></h2><span class="wtema">Depois da Black Friday</span></div>
+      
+      <div class="grid">
+        <article class="card" data-p="cnv" data-id="p07" data-s="0">
+          <div class="cmeta"><span class="cdate">Seg · 30/11</span><span class="cfmt fmt-r">Reels com o Guri</span></div>
+          <div class="band cnv"><span>Conversão</span></div>
+          <div class="cbody">
+            <label class="field" for="s-p07"><span>Status</span>
+              <select class="stsel" id="s-p07" data-f="status" aria-label="Status do post de 30/11"><option value="Aguardando modelo">Aguardando modelo</option><option value="Aguardando gravação">Aguardando gravação</option><option value="Aguardando edição">Aguardando edição</option><option value="Aguardando aprovação">Aguardando aprovação</option><option value="Postado">Postado</option></select>
+            </label>
+            
+            <p class="direc">Guri sentado no sofá, de frente pra câmera, falando de um determinado produto: pra quem é, pra quem não é e convite pra ver no site. Sem preço no vídeo.</p>
+            <div class="why cnv"><b>Por que conversão agora</b><p>Depois da Black Friday ainda tem gente comparando e decidindo. Conversão dá um motivo claro pra escolher a Sollu e leva ao site.</p></div>
+            <label class="field" for="m-p07"><span>Modelo a gravar</span>
+              <input class="modelo" id="m-p07" data-f="modelo" type="text" maxlength="120" autocomplete="off"
+                     placeholder="Digite o modelo" aria-label="Modelo a gravar em 30/11">
+            </label>
+            <details class="ext"><summary><span>Roteiro</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="r-p07" data-f="roteiro" rows="7" maxlength="4000"
+                placeholder="Escreva ou cole o roteiro em texto" aria-label="Roteiro do post de 30/11"></textarea></div>
+            </details>
+            <details class="ext"><summary><span>Referência</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="rf-p07" data-f="referencia" rows="4" maxlength="1500"
+                placeholder="Links, perfis e vídeos de outros lugares" aria-label="Referência do post de 30/11"></textarea></div>
+            </details>
+          </div>
+        </article><article class="card" data-p="con" data-id="p08" data-s="0">
+          <div class="cmeta"><span class="cdate">Qua · 02/12</span><span class="cfmt fmt-r">Reels com o Guri</span></div>
+          <div class="band con"><span>Conexão</span></div>
+          <div class="cbody">
+            <label class="field" for="s-p08"><span>Status</span>
+              <select class="stsel" id="s-p08" data-f="status" aria-label="Status do post de 02/12"><option value="Aguardando modelo">Aguardando modelo</option><option value="Aguardando gravação">Aguardando gravação</option><option value="Aguardando edição">Aguardando edição</option><option value="Aguardando aprovação">Aguardando aprovação</option><option value="Postado">Postado</option></select>
+            </label>
+            
+            <p class="direc">Arrume-se comigo: Guri de frente pra câmera, conversando enquanto se arruma pro dia. Pode terminar calçando um modelo. Conversa leve, sem venda direta.</p>
+            <div class="why con"><b>Por que conexão agora</b><p>Conexão teve 1 post nos 12 analisados, com a maior média de interações por post (84). Ver o Guri na rotina cria vínculo e mostra o calçado em uso sem parecer anúncio.</p></div>
+            <label class="field" for="m-p08"><span>Modelo a gravar</span>
+              <input class="modelo" id="m-p08" data-f="modelo" type="text" maxlength="120" autocomplete="off"
+                     placeholder="Digite o modelo" aria-label="Modelo a gravar em 02/12">
+            </label>
+            <details class="ext"><summary><span>Roteiro</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="r-p08" data-f="roteiro" rows="7" maxlength="4000"
+                placeholder="Escreva ou cole o roteiro em texto" aria-label="Roteiro do post de 02/12"></textarea></div>
+            </details>
+            <details class="ext"><summary><span>Referência</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="rf-p08" data-f="referencia" rows="4" maxlength="1500"
+                placeholder="Links, perfis e vídeos de outros lugares" aria-label="Referência do post de 02/12"></textarea></div>
+            </details>
+          </div>
+        </article><article class="card" data-p="ens" data-id="p09" data-s="0">
+          <div class="cmeta"><span class="cdate">Sáb · 05/12</span><span class="cfmt fmt-c">Carrossel</span></div>
+          <div class="band ens"><span>Ensino</span></div>
+          <div class="cbody">
+            <label class="field" for="s-p09"><span>Status</span>
+              <select class="stsel" id="s-p09" data-f="status" aria-label="Status do post de 05/12"><option value="Aguardando modelo">Aguardando modelo</option><option value="Aguardando gravação">Aguardando gravação</option><option value="Aguardando edição">Aguardando edição</option><option value="Aguardando aprovação">Aguardando aprovação</option><option value="Postado">Postado</option></select>
+            </label>
+            
+            <p class="direc">Carrossel sobre um produto: o que ele tem, como é feito e pra quem serve, em passos.</p>
+            <div class="why ens"><b>Por que ensino agora</b><p>Ensino gera salvamento e foi o pilar com menos interações em outubro. Um produto específico dá algo concreto pra guardar e consultar na hora da compra.</p></div>
+            <label class="field" for="m-p09"><span>Modelo a gravar</span>
+              <input class="modelo" id="m-p09" data-f="modelo" type="text" maxlength="120" autocomplete="off"
+                     placeholder="Digite o modelo" aria-label="Modelo a gravar em 05/12">
+            </label>
+            <details class="ext"><summary><span>Roteiro</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="r-p09" data-f="roteiro" rows="7" maxlength="4000"
+                placeholder="Escreva ou cole o roteiro em texto" aria-label="Roteiro do post de 05/12"></textarea></div>
+            </details>
+            <details class="ext"><summary><span>Referência</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="rf-p09" data-f="referencia" rows="4" maxlength="1500"
+                placeholder="Links, perfis e vídeos de outros lugares" aria-label="Referência do post de 05/12"></textarea></div>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section><section class="week" aria-labelledby="w-4">
+      <div class="whead"><h2 id="w-4">Semana 4<small>07 a 12/12</small></h2><span class="wtema">O Natal se aproxima</span></div>
+      
+      <div class="grid">
+        <article class="card" data-p="des" data-id="p10" data-s="0">
+          <div class="cmeta"><span class="cdate">Seg · 07/12</span><span class="cfmt fmt-r">Reels de lançamento</span></div>
+          <div class="band des"><span>Desejo</span></div>
+          <div class="cbody">
+            <label class="field" for="s-p10"><span>Status</span>
+              <select class="stsel" id="s-p10" data-f="status" aria-label="Status do post de 07/12"><option value="Aguardando modelo">Aguardando modelo</option><option value="Aguardando gravação">Aguardando gravação</option><option value="Aguardando edição">Aguardando edição</option><option value="Aguardando aprovação">Aguardando aprovação</option><option value="Postado">Postado</option></select>
+            </label>
+            
+            <p class="direc">Lançamento em formato de mistério: gera curiosidade sem mostrar o produto (pistas, caixa fechada, silhueta). Sem preço.</p>
+            <div class="why des"><b>Por que desejo agora</b><p>Lançamento é pauta de Desejo. O mistério, sem mostrar o produto, desperta curiosidade e faz o público voltar pra ver a revelação.</p></div>
+            <label class="field" for="m-p10"><span>Modelo a gravar</span>
+              <input class="modelo" id="m-p10" data-f="modelo" type="text" maxlength="120" autocomplete="off"
+                     placeholder="Digite o modelo" aria-label="Modelo a gravar em 07/12">
+            </label>
+            <details class="ext"><summary><span>Roteiro</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="r-p10" data-f="roteiro" rows="7" maxlength="4000"
+                placeholder="Escreva ou cole o roteiro em texto" aria-label="Roteiro do post de 07/12"></textarea></div>
+            </details>
+            <details class="ext"><summary><span>Referência</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="rf-p10" data-f="referencia" rows="4" maxlength="1500"
+                placeholder="Links, perfis e vídeos de outros lugares" aria-label="Referência do post de 07/12"></textarea></div>
+            </details>
+          </div>
+        </article><article class="card" data-p="vm" data-id="p11" data-s="0">
+          <div class="cmeta"><span class="cdate">Qua · 09/12</span><span class="cfmt fmt-r">Reels com o Guri</span></div>
+          <div class="band vm"><span>Valor de Marca</span></div>
+          <div class="cbody">
+            <label class="field" for="s-p11"><span>Status</span>
+              <select class="stsel" id="s-p11" data-f="status" aria-label="Status do post de 09/12"><option value="Aguardando modelo">Aguardando modelo</option><option value="Aguardando gravação">Aguardando gravação</option><option value="Aguardando edição">Aguardando edição</option><option value="Aguardando aprovação">Aguardando aprovação</option><option value="Postado">Postado</option></select>
+            </label>
+            
+            <p class="direc">Guri apresenta, de frente pra câmera e dentro da Sollu, o processo de produção do calçado, da matéria-prima ao acabamento. Trechos podem ir em preto e branco, como nos Stories.</p>
+            <div class="why vm"><b>Por que valor de marca agora</b><p>Mostra como a Sollu faz, em Franca, e fixa a marca pela qualidade do processo. Valor de Marca ainda não apareceu no feed nos 12 posts analisados.</p></div>
+            <label class="field" for="m-p11"><span>Modelo a gravar</span>
+              <input class="modelo" id="m-p11" data-f="modelo" type="text" maxlength="120" autocomplete="off"
+                     placeholder="Digite o modelo" aria-label="Modelo a gravar em 09/12">
+            </label>
+            <details class="ext"><summary><span>Roteiro</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="r-p11" data-f="roteiro" rows="7" maxlength="4000"
+                placeholder="Escreva ou cole o roteiro em texto" aria-label="Roteiro do post de 09/12"></textarea></div>
+            </details>
+            <details class="ext"><summary><span>Referência</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="rf-p11" data-f="referencia" rows="4" maxlength="1500"
+                placeholder="Links, perfis e vídeos de outros lugares" aria-label="Referência do post de 09/12"></textarea></div>
+            </details>
+          </div>
+        </article><article class="card" data-p="aut" data-id="p12" data-s="0">
+          <div class="cmeta"><span class="cdate">Sáb · 12/12</span><span class="cfmt fmt-c">Carrossel</span></div>
+          <div class="band aut"><span>Autoridade</span></div>
+          <div class="cbody">
+            <label class="field" for="s-p12"><span>Status</span>
+              <select class="stsel" id="s-p12" data-f="status" aria-label="Status do post de 12/12"><option value="Aguardando modelo">Aguardando modelo</option><option value="Aguardando gravação">Aguardando gravação</option><option value="Aguardando edição">Aguardando edição</option><option value="Aguardando aprovação">Aguardando aprovação</option><option value="Postado">Postado</option></select>
+            </label>
+            
+            <p class="direc">Carrossel de um modelo feminino específico: construção, materiais e tecnologia.</p>
+            <div class="why aut"><b>Por que autoridade agora</b><p>Autoridade mostra, em carrossel, o que está por trás do modelo e dá argumento a quem vai comprar ou presentear.</p></div>
+            <label class="field" for="m-p12"><span>Modelo a gravar</span>
+              <input class="modelo" id="m-p12" data-f="modelo" type="text" maxlength="120" autocomplete="off"
+                     placeholder="Digite o modelo" aria-label="Modelo a gravar em 12/12">
+            </label>
+            <details class="ext"><summary><span>Roteiro</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="r-p12" data-f="roteiro" rows="7" maxlength="4000"
+                placeholder="Escreva ou cole o roteiro em texto" aria-label="Roteiro do post de 12/12"></textarea></div>
+            </details>
+            <details class="ext"><summary><span>Referência</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="rf-p12" data-f="referencia" rows="4" maxlength="1500"
+                placeholder="Links, perfis e vídeos de outros lugares" aria-label="Referência do post de 12/12"></textarea></div>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section><section class="week" aria-labelledby="w-5">
+      <div class="whead"><h2 id="w-5">Semana 5<small>14 a 19/12</small></h2><span class="wtema">Natal</span></div>
+      
+      <div class="grid">
+        <article class="card" data-p="des" data-id="p13" data-s="0">
+          <div class="cmeta"><span class="cdate">Seg · 14/12</span><span class="cfmt fmt-r">Reels com o Guri</span></div>
+          <div class="band des"><span>Desejo</span></div>
+          <div class="cbody">
+            <label class="field" for="s-p13"><span>Status</span>
+              <select class="stsel" id="s-p13" data-f="status" aria-label="Status do post de 14/12"><option value="Aguardando modelo">Aguardando modelo</option><option value="Aguardando gravação">Aguardando gravação</option><option value="Aguardando edição">Aguardando edição</option><option value="Aguardando aprovação">Aguardando aprovação</option><option value="Postado">Postado</option></select>
+            </label>
+            <div class="chips"><span class="chip">Natal</span></div>
+            <p class="direc">Guri de frente pra câmera falando do Natal e levando o público a comprar o presente no site da Sollu.</p>
+            <div class="why des"><b>Por que desejo agora</b><p>Faltando 11 dias pro Natal, quem busca presente está decidindo. Desejo em cena de Natal junta emoção e produto, e o convite pro site leva à compra.</p></div>
+            <label class="field" for="m-p13"><span>Modelo a gravar</span>
+              <input class="modelo" id="m-p13" data-f="modelo" type="text" maxlength="120" autocomplete="off"
+                     placeholder="Digite o modelo" aria-label="Modelo a gravar em 14/12">
+            </label>
+            <details class="ext"><summary><span>Roteiro</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="r-p13" data-f="roteiro" rows="7" maxlength="4000"
+                placeholder="Escreva ou cole o roteiro em texto" aria-label="Roteiro do post de 14/12"></textarea></div>
+            </details>
+            <details class="ext"><summary><span>Referência</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="rf-p13" data-f="referencia" rows="4" maxlength="1500"
+                placeholder="Links, perfis e vídeos de outros lugares" aria-label="Referência do post de 14/12"></textarea></div>
+            </details>
+          </div>
+        </article><article class="card" data-p="con" data-id="p14" data-s="0">
+          <div class="cmeta"><span class="cdate">Qua · 16/12</span><span class="cfmt fmt-r">Reels curto</span></div>
+          <div class="band con"><span>Conexão</span></div>
+          <div class="cbody">
+            <label class="field" for="s-p14"><span>Status</span>
+              <select class="stsel" id="s-p14" data-f="status" aria-label="Status do post de 16/12"><option value="Aguardando modelo">Aguardando modelo</option><option value="Aguardando gravação">Aguardando gravação</option><option value="Aguardando edição">Aguardando edição</option><option value="Aguardando aprovação">Aguardando aprovação</option><option value="Postado">Postado</option></select>
+            </label>
+            
+            <p class="direc">Vídeo curto sobre a história da Sollu: Franca, desde 1988, quem faz o calçado.</p>
+            <div class="why con"><b>Por que conexão agora</b><p>A história de origem é conteúdo difícil de copiar. Conexão teve 1 post nos 12 analisados, com a maior média de interações por post (84).</p></div>
+            <label class="field" for="m-p14"><span>Modelo a gravar</span>
+              <input class="modelo" id="m-p14" data-f="modelo" type="text" maxlength="120" autocomplete="off"
+                     placeholder="Digite o modelo" aria-label="Modelo a gravar em 16/12">
+            </label>
+            <details class="ext"><summary><span>Roteiro</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="r-p14" data-f="roteiro" rows="7" maxlength="4000"
+                placeholder="Escreva ou cole o roteiro em texto" aria-label="Roteiro do post de 16/12"></textarea></div>
+            </details>
+            <details class="ext"><summary><span>Referência</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="rf-p14" data-f="referencia" rows="4" maxlength="1500"
+                placeholder="Links, perfis e vídeos de outros lugares" aria-label="Referência do post de 16/12"></textarea></div>
+            </details>
+          </div>
+        </article><article class="card" data-p="cnv" data-id="p15" data-s="0">
+          <div class="cmeta"><span class="cdate">Sáb · 19/12</span><span class="cfmt fmt-c">Carrossel</span></div>
+          <div class="band cnv"><span>Conversão</span></div>
+          <div class="cbody">
+            <label class="field" for="s-p15"><span>Status</span>
+              <select class="stsel" id="s-p15" data-f="status" aria-label="Status do post de 19/12"><option value="Aguardando modelo">Aguardando modelo</option><option value="Aguardando gravação">Aguardando gravação</option><option value="Aguardando edição">Aguardando edição</option><option value="Aguardando aprovação">Aguardando aprovação</option><option value="Postado">Postado</option></select>
+            </label>
+            <div class="chips"><span class="chip">Natal</span></div>
+            <p class="direc">Carrossel com feedback de clientes: depoimentos reais da loja sobre o uso do produto.</p>
+            <div class="why cnv"><b>Por que conversão agora</b><p>Prova social é o argumento que mais pesa pra quem está decidindo. A loja já tem depoimentos reais de uso por anos. Conversão com a voz do cliente leva ao site sem falar de preço.</p></div>
+            <label class="field" for="m-p15"><span>Modelo a gravar</span>
+              <input class="modelo" id="m-p15" data-f="modelo" type="text" maxlength="120" autocomplete="off"
+                     placeholder="Digite o modelo" aria-label="Modelo a gravar em 19/12">
+            </label>
+            <details class="ext"><summary><span>Roteiro</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="r-p15" data-f="roteiro" rows="7" maxlength="4000"
+                placeholder="Escreva ou cole o roteiro em texto" aria-label="Roteiro do post de 19/12"></textarea></div>
+            </details>
+            <details class="ext"><summary><span>Referência</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="rf-p15" data-f="referencia" rows="4" maxlength="1500"
+                placeholder="Links, perfis e vídeos de outros lugares" aria-label="Referência do post de 19/12"></textarea></div>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section><section class="week" aria-labelledby="w-6">
+      <div class="whead"><h2 id="w-6">Semana 6<small>21 a 26/12</small></h2><span class="wtema">Semana do Natal</span></div>
+      <p class="wnote">Semanas 6 e 7: sugestão, ainda sem definição do cliente.</p>
+      <div class="grid">
+        <article class="card" data-p="aut" data-id="p16" data-s="0">
+          <div class="cmeta"><span class="cdate">Seg · 21/12</span><span class="cfmt fmt-r">Reels com o Guri</span></div>
+          <div class="band aut"><span>Autoridade</span></div>
+          <div class="cbody">
+            <label class="field" for="s-p16"><span>Status</span>
+              <select class="stsel" id="s-p16" data-f="status" aria-label="Status do post de 21/12"><option value="Aguardando modelo">Aguardando modelo</option><option value="Aguardando gravação">Aguardando gravação</option><option value="Aguardando edição">Aguardando edição</option><option value="Aguardando aprovação">Aguardando aprovação</option><option value="Postado">Postado</option></select>
+            </label>
+            <div class="chips"><span class="chip">Sugestão</span></div>
+            <p class="direc">Guri explica uma tecnologia do modelo, de frente pra câmera, pra quem ainda vai comprar ou presentear.</p>
+            <div class="why aut"><b>Por que autoridade agora</b><p>Na semana do Natal, quem ainda decide precisa de um resumo rápido do diferencial.</p></div>
+            <label class="field" for="m-p16"><span>Modelo a gravar</span>
+              <input class="modelo" id="m-p16" data-f="modelo" type="text" maxlength="120" autocomplete="off"
+                     placeholder="Digite o modelo" aria-label="Modelo a gravar em 21/12">
+            </label>
+            <details class="ext"><summary><span>Roteiro</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="r-p16" data-f="roteiro" rows="7" maxlength="4000"
+                placeholder="Escreva ou cole o roteiro em texto" aria-label="Roteiro do post de 21/12"></textarea></div>
+            </details>
+            <details class="ext"><summary><span>Referência</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="rf-p16" data-f="referencia" rows="4" maxlength="1500"
+                placeholder="Links, perfis e vídeos de outros lugares" aria-label="Referência do post de 21/12"></textarea></div>
+            </details>
+          </div>
+        </article><article class="card" data-p="con" data-id="p17" data-s="0">
+          <div class="cmeta"><span class="cdate">Qua · 23/12</span><span class="cfmt fmt-r">Reels curto</span></div>
+          <div class="band con"><span>Conexão</span></div>
+          <div class="cbody">
+            <label class="field" for="s-p17"><span>Status</span>
+              <select class="stsel" id="s-p17" data-f="status" aria-label="Status do post de 23/12"><option value="Aguardando modelo">Aguardando modelo</option><option value="Aguardando gravação">Aguardando gravação</option><option value="Aguardando edição">Aguardando edição</option><option value="Aguardando aprovação">Aguardando aprovação</option><option value="Postado">Postado</option></select>
+            </label>
+            <div class="chips"><span class="chip">Natal</span><span class="chip">Sugestão</span></div>
+            <p class="direc">Mensagem de Natal: família, mesa, o Guri em casa. Sem produto em destaque e sem venda.</p>
+            <div class="why con"><b>Por que conexão agora</b><p>Natal é data de vínculo. Conexão mostra a Sollu como marca de gente, sem pedir nada em troca.</p></div>
+            <label class="field" for="m-p17"><span>Modelo a gravar</span>
+              <input class="modelo" id="m-p17" data-f="modelo" type="text" maxlength="120" autocomplete="off"
+                     placeholder="Digite o modelo" aria-label="Modelo a gravar em 23/12">
+            </label>
+            <details class="ext"><summary><span>Roteiro</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="r-p17" data-f="roteiro" rows="7" maxlength="4000"
+                placeholder="Escreva ou cole o roteiro em texto" aria-label="Roteiro do post de 23/12"></textarea></div>
+            </details>
+            <details class="ext"><summary><span>Referência</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="rf-p17" data-f="referencia" rows="4" maxlength="1500"
+                placeholder="Links, perfis e vídeos de outros lugares" aria-label="Referência do post de 23/12"></textarea></div>
+            </details>
+          </div>
+        </article><article class="card" data-p="ens" data-id="p18" data-s="0">
+          <div class="cmeta"><span class="cdate">Sáb · 26/12</span><span class="cfmt fmt-c">Carrossel</span></div>
+          <div class="band ens"><span>Ensino</span></div>
+          <div class="cbody">
+            <label class="field" for="s-p18"><span>Status</span>
+              <select class="stsel" id="s-p18" data-f="status" aria-label="Status do post de 26/12"><option value="Aguardando modelo">Aguardando modelo</option><option value="Aguardando gravação">Aguardando gravação</option><option value="Aguardando edição">Aguardando edição</option><option value="Aguardando aprovação">Aguardando aprovação</option><option value="Postado">Postado</option></select>
+            </label>
+            <div class="chips"><span class="chip">Sugestão</span></div>
+            <p class="direc">Como cuidar da bota pra durar: limpar, hidratar e guardar.</p>
+            <div class="why ens"><b>Por que ensino agora</b><p>Depois do Natal, quem ganhou uma bota procura como cuidar dela. Ensino de cuidado é salvo e reforça a durabilidade do couro legítimo.</p></div>
+            <label class="field" for="m-p18"><span>Modelo a gravar</span>
+              <input class="modelo" id="m-p18" data-f="modelo" type="text" maxlength="120" autocomplete="off"
+                     placeholder="Digite o modelo" aria-label="Modelo a gravar em 26/12">
+            </label>
+            <details class="ext"><summary><span>Roteiro</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="r-p18" data-f="roteiro" rows="7" maxlength="4000"
+                placeholder="Escreva ou cole o roteiro em texto" aria-label="Roteiro do post de 26/12"></textarea></div>
+            </details>
+            <details class="ext"><summary><span>Referência</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="rf-p18" data-f="referencia" rows="4" maxlength="1500"
+                placeholder="Links, perfis e vídeos de outros lugares" aria-label="Referência do post de 26/12"></textarea></div>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section><section class="week" aria-labelledby="w-7">
+      <div class="whead"><h2 id="w-7">Semana 7<small>28 a 31/12</small></h2><span class="wtema">Virada do ano</span></div>
+      <p class="wnote">Sábado 02/01 fica fora do período, então o carrossel desta semana vai na quinta, 31/12. Sugestão, ainda sem definição do cliente.</p>
+      <div class="grid">
+        <article class="card" data-p="aut" data-id="p19" data-s="0">
+          <div class="cmeta"><span class="cdate">Seg · 28/12</span><span class="cfmt fmt-r">Reels com o Guri</span></div>
+          <div class="band aut"><span>Autoridade</span></div>
+          <div class="cbody">
+            <label class="field" for="s-p19"><span>Status</span>
+              <select class="stsel" id="s-p19" data-f="status" aria-label="Status do post de 28/12"><option value="Aguardando modelo">Aguardando modelo</option><option value="Aguardando gravação">Aguardando gravação</option><option value="Aguardando edição">Aguardando edição</option><option value="Aguardando aprovação">Aguardando aprovação</option><option value="Postado">Postado</option></select>
+            </label>
+            <div class="chips"><span class="chip">Sugestão</span></div>
+            <p class="direc">Guri apresenta o modelo que mais saiu em 2026 e explica por que ele aguenta o ritmo.</p>
+            <div class="why aut"><b>Por que autoridade agora</b><p>Fecha o ano com a prova de que o diferencial vende. Confirmar com o cliente qual foi o modelo mais vendido do ano.</p></div>
+            <label class="field" for="m-p19"><span>Modelo a gravar</span>
+              <input class="modelo" id="m-p19" data-f="modelo" type="text" maxlength="120" autocomplete="off"
+                     placeholder="Digite o modelo" aria-label="Modelo a gravar em 28/12">
+            </label>
+            <details class="ext"><summary><span>Roteiro</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="r-p19" data-f="roteiro" rows="7" maxlength="4000"
+                placeholder="Escreva ou cole o roteiro em texto" aria-label="Roteiro do post de 28/12"></textarea></div>
+            </details>
+            <details class="ext"><summary><span>Referência</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="rf-p19" data-f="referencia" rows="4" maxlength="1500"
+                placeholder="Links, perfis e vídeos de outros lugares" aria-label="Referência do post de 28/12"></textarea></div>
+            </details>
+          </div>
+        </article><article class="card" data-p="des" data-id="p20" data-s="0">
+          <div class="cmeta"><span class="cdate">Qua · 30/12</span><span class="cfmt fmt-r">Reels viral e curto</span></div>
+          <div class="band des"><span>Desejo</span></div>
+          <div class="cbody">
+            <label class="field" for="s-p20"><span>Status</span>
+              <select class="stsel" id="s-p20" data-f="status" aria-label="Status do post de 30/12"><option value="Aguardando modelo">Aguardando modelo</option><option value="Aguardando gravação">Aguardando gravação</option><option value="Aguardando edição">Aguardando edição</option><option value="Aguardando aprovação">Aguardando aprovação</option><option value="Postado">Postado</option></select>
+            </label>
+            <div class="chips"><span class="chip">Sugestão</span></div>
+            <p class="direc">Vídeo curto e rápido de retrospectiva: os modelos do ano em cortes rápidos.</p>
+            <div class="why des"><b>Por que desejo agora</b><p>Desejo pra fechar o ano: vários modelos em poucos segundos, fácil de compartilhar.</p></div>
+            <label class="field" for="m-p20"><span>Modelo a gravar</span>
+              <input class="modelo" id="m-p20" data-f="modelo" type="text" maxlength="120" autocomplete="off"
+                     placeholder="Digite o modelo" aria-label="Modelo a gravar em 30/12">
+            </label>
+            <details class="ext"><summary><span>Roteiro</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="r-p20" data-f="roteiro" rows="7" maxlength="4000"
+                placeholder="Escreva ou cole o roteiro em texto" aria-label="Roteiro do post de 30/12"></textarea></div>
+            </details>
+            <details class="ext"><summary><span>Referência</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="rf-p20" data-f="referencia" rows="4" maxlength="1500"
+                placeholder="Links, perfis e vídeos de outros lugares" aria-label="Referência do post de 30/12"></textarea></div>
+            </details>
+          </div>
+        </article><article class="card" data-p="vm" data-id="p21" data-s="0">
+          <div class="cmeta"><span class="cdate">Qui · 31/12</span><span class="cfmt fmt-c">Carrossel</span></div>
+          <div class="band vm"><span>Valor de Marca</span></div>
+          <div class="cbody">
+            <label class="field" for="s-p21"><span>Status</span>
+              <select class="stsel" id="s-p21" data-f="status" aria-label="Status do post de 31/12"><option value="Aguardando modelo">Aguardando modelo</option><option value="Aguardando gravação">Aguardando gravação</option><option value="Aguardando edição">Aguardando edição</option><option value="Aguardando aprovação">Aguardando aprovação</option><option value="Postado">Postado</option></select>
+            </label>
+            <div class="chips"><span class="chip">Réveillon</span><span class="chip">Sugestão</span></div>
+            <p class="direc">Carrossel de agradecimento: o ano da Sollu em imagens e uma mensagem pros clientes.</p>
+            <div class="why vm"><b>Por que valor de marca agora</b><p>Valor de Marca fecha o ano com a marca em primeiro plano, sem venda.</p></div>
+            <label class="field" for="m-p21"><span>Modelo a gravar</span>
+              <input class="modelo" id="m-p21" data-f="modelo" type="text" maxlength="120" autocomplete="off"
+                     placeholder="Digite o modelo" aria-label="Modelo a gravar em 31/12">
+            </label>
+            <details class="ext"><summary><span>Roteiro</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="r-p21" data-f="roteiro" rows="7" maxlength="4000"
+                placeholder="Escreva ou cole o roteiro em texto" aria-label="Roteiro do post de 31/12"></textarea></div>
+            </details>
+            <details class="ext"><summary><span>Referência</span><em class="tick">preenchido</em></summary>
+              <div class="ebody"><textarea class="txt" id="rf-p21" data-f="referencia" rows="4" maxlength="1500"
+                placeholder="Links, perfis e vídeos de outros lugares" aria-label="Referência do post de 31/12"></textarea></div>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section>
+</main>
+
+
+
+<footer><div class="wrap">Sollu · Calendário de conteúdo · 16/11 a 31/12/2026. Para imprimir ou salvar em PDF, use Ctrl+P: o campo do modelo sai em branco, pronto pra escrever à mão.</div></footer>
+
+<script>
+(function(){
+  var KEY='sollu-calendario-nov-dez-2026';
+  var STATUS=['Aguardando modelo','Aguardando gravação','Aguardando edição','Aguardando aprovação','Postado'];
+  var FIELDS=['modelo','roteiro','referencia'];
+  var cards=[].slice.call(document.querySelectorAll('article.card'));
+  var E={}, ids=[];
+  cards.forEach(function(c){
+    var id=c.dataset.id; ids.push(id);
+    E[id]={card:c,status:c.querySelector('[data-f="status"]')};
+    FIELDS.forEach(function(f){E[id][f]=c.querySelector('[data-f="'+f+'"]');});
+  });
+  var total=ids.length;
+  var statusEl=document.getElementById('sync');
+  var countEl=document.getElementById('count');
+  var barEl=document.getElementById('barfill');
+  var stcs=[].slice.call(document.querySelectorAll('.stc'));
+  var noteEl=document.getElementById('stnote');
+  var dbRef=null, readOnly=false, timers={}, chain={}, filter=null;
+
+  function setStatus(t,c){statusEl.textContent=t;statusEl.className='sync'+(c?' '+c:'');}
+  function getState(id){
+    var o=E[id];
+    return {modelo:o.modelo.value.trim(),roteiro:o.roteiro.value.trim(),referencia:o.referencia.value.trim(),status:o.status.value};
+  }
+  function isEmpty(s){return !s.modelo&&!s.roteiro&&!s.referencia&&s.status===STATUS[0];}
+  function applyFilter(){
+    cards.forEach(function(c){c.hidden=(filter!==null&&+c.dataset.s!==filter);});
+    [].forEach.call(document.querySelectorAll('section.week'),function(w){
+      w.hidden=!w.querySelector('article.card:not([hidden])');
+    });
+    stcs.forEach(function(b,i){b.setAttribute('aria-pressed',filter===i?'true':'false');});
+    noteEl.textContent=filter===null?'':'Mostrando só “'+STATUS[filter]+'”. Clique de novo pra ver todos.';
+  }
+  function refresh(){
+    var n=0, counts=[0,0,0,0,0];
+    ids.forEach(function(id){
+      var o=E[id];
+      FIELDS.forEach(function(f){o[f].classList.toggle('filled',o[f].value.trim()!=='');});
+      if(o.modelo.value.trim()!=='')n++;
+      var si=Math.max(0,STATUS.indexOf(o.status.value));
+      o.card.dataset.s=si; counts[si]++;
+      [].forEach.call(o.card.querySelectorAll('details.ext'),function(d){
+        d.classList.toggle('has',d.querySelector('textarea').value.trim()!=='');
+      });
+    });
+    countEl.textContent=n+' de '+total+' modelos preenchidos';
+    barEl.style.width=(n/total*100)+'%';
+    stcs.forEach(function(b,i){b.querySelector('em').textContent=counts[i];});
+    applyFilter();
+  }
+  function openFilled(){
+    [].forEach.call(document.querySelectorAll('details.ext'),function(d){
+      if(d.querySelector('textarea').value.trim()!=='')d.open=true;
+    });
+  }
+  function localGet(){try{return JSON.parse(localStorage.getItem(KEY)||'{}');}catch(e){return {};}}
+  function localSet(id,st){
+    try{var o=localGet(); if(isEmpty(st))delete o[id]; else o[id]=st; localStorage.setItem(KEY,JSON.stringify(o));}catch(e){}
+  }
+  function applyState(id,d){
+    var o=E[id]; d=d||{};
+    FIELDS.forEach(function(f){
+      var v=(typeof d[f]==='string')?d[f]:'';
+      if(document.activeElement!==o[f]&&o[f].value!==v)o[f].value=v;
+    });
+    if(STATUS.indexOf(d.status)>=0&&document.activeElement!==o.status)o.status.value=d.status;
+  }
+  function lockReadOnly(msg){
+    readOnly=true;
+    ids.forEach(function(id){
+      FIELDS.forEach(function(f){E[id][f].readOnly=true;});
+      E[id].status.disabled=true;
+    });
+    setStatus(msg||'Somente leitura: peça acesso de Colaborador pra editar.','warn');
+  }
+  function save(id){
+    var st=getState(id);
+    localSet(id,st);
+    if(!dbRef){setStatus('Salvo só neste navegador','warn');return;}
+    setStatus('Salvando…','');
+    var prev=chain[id]||Promise.resolve();
+    chain[id]=prev.then(function(){
+      return dbRef.doc('modelos/'+id).set(st);
+    }).then(function(){
+      setStatus('Salvo pra todos','ok');
+    }).catch(function(err){
+      if(err&&err.code==='invalid_argument'){lockReadOnly();}
+      else{setStatus('Não foi possível salvar agora. Tente de novo.','warn');}
+    });
+  }
+  function queue(id,delay){
+    clearTimeout(timers[id]);
+    timers[id]=setTimeout(function(){timers[id]=null;save(id);},delay);
+  }
+  ids.forEach(function(id){
+    var o=E[id];
+    FIELDS.forEach(function(f){
+      o[f].addEventListener('input',function(){refresh(); if(!readOnly)queue(id,700);});
+      o[f].addEventListener('blur',function(){
+        if(readOnly)return;
+        if(timers[id]){clearTimeout(timers[id]);timers[id]=null;save(id);}
+      });
+    });
+    o.status.addEventListener('change',function(){refresh(); if(!readOnly)queue(id,0);});
+  });
+  stcs.forEach(function(b,i){
+    b.addEventListener('click',function(){filter=(filter===i)?null:i;applyFilter();});
+  });
+
+  var ENVIO_URL='';
+  var NOME_KEY=KEY+'-nome';
+  function weekOf(c){
+    var w=c.closest('.week'), h=w&&w.querySelector('h2');
+    if(!h)return '';
+    var sm=h.querySelector('small');
+    return h.firstChild.textContent.trim()+(sm?' ('+sm.textContent.trim()+')':'');
+  }
+  function collect(){
+    return cards.map(function(c){
+      var id=c.dataset.id, st=getState(id);
+      return {id:id,semana:weekOf(c),dia:c.querySelector('.cdate').textContent.trim(),
+        formato:c.querySelector('.cfmt').textContent.trim(),pilar:c.querySelector('.band span').textContent.trim(),
+        status:st.status,modelo:st.modelo,roteiro:st.roteiro,referencia:st.referencia};
+    });
+  }
+  function nomeVal(){var n=document.getElementById('sendnome');return n?n.value.trim():'';}
+  function ind(t){return String(t).replace(/\n/g,'\n      ');}
+  function summary(){
+    var nome=nomeVal();
+    var out=['Calendário Sollu 16/11 a 31/12'+(nome?' · preenchido por '+nome:''),''],last='';
+    collect().forEach(function(x){
+      if(x.semana!==last){if(last)out.push('');out.push(x.semana);last=x.semana;}
+      out.push('• '+x.dia+' · '+x.formato+' · '+x.pilar+' · ['+x.status+']: '+(x.modelo||'(em aberto)'));
+      if(x.roteiro)out.push('    Roteiro: '+ind(x.roteiro));
+      if(x.referencia)out.push('    Referência: '+ind(x.referencia));
+    });
+    return out.join('\n');
+  }
+  function csvText(){
+    var rows=[['Semana','Dia','Formato','Pilar','Status','Modelo','Roteiro','Referência']];
+    collect().forEach(function(x){rows.push([x.semana,x.dia,x.formato,x.pilar,x.status,x.modelo,x.roteiro,x.referencia]);});
+    return '﻿'+rows.map(function(r){
+      return r.map(function(c){return '"'+String(c).replace(/"/g,'""')+'"';}).join(';');
+    }).join('\r\n');
+  }
+  function setupSend(){
+    var btnSend=document.getElementById('btnsend');
+    if(!btnSend)return;
+    var smsg=document.getElementById('smsg');
+    var nome=document.getElementById('sendnome');
+    function msg(t,c){smsg.textContent=t;smsg.className='smsg'+(c?' '+c:'');}
+    try{nome.value=localStorage.getItem(NOME_KEY)||'';}catch(e){}
+    nome.addEventListener('input',function(){try{localStorage.setItem(NOME_KEY,nome.value.trim());}catch(e){}});
+    btnSend.addEventListener('click',function(){
+      var itens=collect();
+      if(!itens.some(function(x){return x.modelo||x.roteiro||x.referencia;})){msg('Preencha pelo menos um modelo, roteiro ou referência antes de enviar.','warn');return;}
+      btnSend.disabled=true;msg('Enviando…','');
+      fetch(ENVIO_URL,{method:'POST',headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({nome:nomeVal(),website:document.getElementById('sendhp').value,itens:itens})})
+      .then(function(r){return r.json().then(function(j){return r.ok&&j&&j.ok;},function(){return false;});})
+      .then(function(ok){
+        if(ok)msg('Enviado. Obrigado! Se mudar algo, edite e envie de novo.','ok');
+        else msg('Não foi possível enviar agora. Use “Copiar resumo” ou “Baixar planilha” e mande pra gente.','warn');
+      })
+      .catch(function(){msg('Não foi possível enviar agora. Use “Copiar resumo” ou “Baixar planilha” e mande pra gente.','warn');})
+      .then(function(){btnSend.disabled=false;});
+    });
+    document.getElementById('btncopy').addEventListener('click',function(){
+      var t=summary();
+      function fallback(){
+        var ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';
+        document.body.appendChild(ta);ta.select();
+        var ok=false;try{ok=document.execCommand('copy');}catch(e){}
+        document.body.removeChild(ta);
+        msg(ok?'Resumo copiado. Cole no WhatsApp ou no e-mail.':'Não consegui copiar. Selecione e copie os modelos manualmente.',ok?'ok':'warn');
+      }
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(t).then(function(){msg('Resumo copiado. Cole no WhatsApp ou no e-mail.','ok');},fallback);
+      }else fallback();
+    });
+    document.getElementById('btncsv').addEventListener('click',function(){
+      var blob=new Blob([csvText()],{type:'text/csv;charset=utf-8'});
+      var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='calendario-sollu-preenchido.csv';
+      document.body.appendChild(a);a.click();document.body.removeChild(a);
+      setTimeout(function(){URL.revokeObjectURL(a.href);},1000);
+      msg('Planilha baixada. Envie o arquivo pra gente.','ok');
+    });
+  }
+  setupSend();
+
+  // 1) começa com o que estiver salvo neste navegador (aceita o formato antigo: só o texto do modelo)
+  var loc=localGet();
+  Object.keys(loc).forEach(function(id){
+    if(!E[id])return;
+    var v=loc[id];
+    applyState(id,(typeof v==='string')?{modelo:v}:v);
+  });
+  openFilled();
+  refresh();
+  setStatus(ENVIO_URL?'Salvo neste navegador. Quando terminar, envie.':'Salvo só neste navegador','warn');
+
+  // 2) se o viewer liberar o banco, passa a compartilhar com todo mundo
+  if(!(window.claude&&window.claude.use))return;
+  window.claude.use('db').then(function(db){
+    if(!db)return;
+    dbRef=db;
+    var sawServer=false;
+    var t=setTimeout(function(){
+      if(!sawServer)setStatus('Sem conexão com o servidor. Mostrando o que está salvo neste navegador.','warn');
+    },10000);
+    setStatus('Conectando…','');
+    db.collection('modelos').onSnapshot(function(snap){
+      if(!snap.metadata.fromCache){sawServer=true;clearTimeout(t);}
+      snap.docs.forEach(function(d){
+        if(!E[d.id]||timers[d.id])return;
+        applyState(d.id,d.data());
+      });
+      openFilled();
+      refresh();
+      if(sawServer&&!readOnly&&statusEl.textContent!=='Salvando…')setStatus('Salvo pra todos','ok');
+    },function(){
+      setStatus('Sem acesso ao servidor. Alterações ficam só neste navegador.','warn');
+    });
+    window.claude.use('user').then(function(u){
+      if(u&&typeof u.can==='function'&&u.can('data.write')===false){lockReadOnly();}
+    }).catch(function(){});
+  }).catch(function(){});
+})();
+</script>
+</body></html>

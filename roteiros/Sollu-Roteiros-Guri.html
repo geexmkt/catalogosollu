@@ -1,0 +1,663 @@
+<title>Roteiros — Guri</title>
+<meta name="description" content="Banco de roteiros de Reels do Guri para a Sollu — validados linha a linha, prontos pra gravar." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" />
+
+<style>
+  :root{
+    --ink:#1b1b32; --teal:#1cb4b5; --deep-teal:#04413f; --clay:#906c47; --ember:#e2753b;
+    --bg:#f7f3ec; --surface:#ffffff; --surface-2:#fbf7f0; --text:#22222f; --text-soft:#5b5b6b;
+    --text-faint:#83838f; --line:#e2d8c8; --line-strong:#cdbfa8; --accent-ink:#0c6f70;
+    --shadow:0 1px 2px rgba(27,27,50,.06), 0 12px 32px -12px rgba(27,27,50,.14);
+    --radius:14px; --maxw:900px;
+  }
+  @media (prefers-color-scheme:dark){
+    :root:not([data-theme="light"]){
+      --ink:#e9e9f2; --teal:#33cccd; --deep-teal:#8fd6d2; --clay:#c8a074; --ember:#f0894f;
+      --bg:#101019; --surface:#191922; --surface-2:#1e1e29; --text:#e8e8f0; --text-soft:#a6a6b6;
+      --text-faint:#7f7f90; --line:#2b2b39; --line-strong:#3b3b4c; --accent-ink:#8fe3e2;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 18px 40px -16px rgba(0,0,0,.6);
+    }
+  }
+  :root[data-theme="dark"]{
+    --ink:#e9e9f2; --teal:#33cccd; --deep-teal:#8fd6d2; --clay:#c8a074; --ember:#f0894f;
+    --bg:#101019; --surface:#191922; --surface-2:#1e1e29; --text:#e8e8f0; --text-soft:#a6a6b6;
+    --text-faint:#7f7f90; --line:#2b2b39; --line-strong:#3b3b4c; --accent-ink:#8fe3e2;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 18px 40px -16px rgba(0,0,0,.6);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,-apple-system,"Segoe UI",sans-serif;
+    font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  h1,h2,h3,h4{font-family:Archivo,sans-serif;color:var(--ink);text-wrap:balance;margin:0}
+  p{margin:0} strong{color:var(--ink);font-weight:700}
+  .hand{font-family:Caveat,cursive;font-weight:700;color:var(--clay)}
+
+  header{background:linear-gradient(180deg,var(--ink),color-mix(in srgb,var(--ink) 82%,var(--deep-teal)));
+    color:#f4f2ef;padding:44px 0 34px;border-bottom:3px solid var(--teal)}
+  header .kick{font:700 .72rem/1 Archivo;letter-spacing:.16em;text-transform:uppercase;color:#bfeae8}
+  header h1{color:#fff;font-weight:900;font-size:clamp(1.9rem,5vw,2.8rem);text-transform:uppercase;
+    letter-spacing:-.01em;margin-top:10px}
+  header p{color:#dcdae6;margin-top:10px;max-width:60ch}
+
+  main{padding:36px 0 60px}
+  .kicker{font:700 .7rem/1.1 Archivo;letter-spacing:.14em;text-transform:uppercase;color:var(--clay)}
+  .status{display:inline-flex;align-items:center;gap:6px;font:700 .68rem/1 Archivo;letter-spacing:.08em;
+    text-transform:uppercase;color:#fff;background:var(--deep-teal);padding:5px 10px;border-radius:999px}
+
+  .entry{margin-bottom:44px;padding-bottom:8px}
+  .ehead{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 14px;margin-bottom:6px}
+  .ehead h2{font-size:1.35rem}
+  .emeta{color:var(--text-soft);font-size:.9rem;margin-bottom:16px}
+  .specs{display:grid;gap:8px;margin:12px 0 18px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+  .specs .s{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--teal);
+    border-radius:10px;padding:10px 12px;box-shadow:var(--shadow)}
+  .specs .s b{display:block;font-size:.72rem;color:var(--accent-ink);text-transform:uppercase;
+    letter-spacing:.06em;margin-bottom:2px}
+  .specs .s span{font-size:.88rem}
+
+  .hooks{display:grid;gap:10px;margin:14px 0 18px}
+  @media(min-width:640px){.hooks{grid-template-columns:1fr 1fr}}
+  .hook{background:var(--surface-2);border:1px solid var(--line);border-radius:11px;padding:12px 14px}
+  .hook .tag{font:700 .66rem/1 Archivo;letter-spacing:.08em;text-transform:uppercase;color:#fff;
+    background:var(--ink);padding:4px 8px;border-radius:6px;display:inline-block;margin-bottom:6px}
+  .hook.rec .tag{background:var(--teal);color:var(--ink)}
+  .hook p{font-size:.92rem}
+
+  .roteiro{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);overflow:hidden;margin-top:8px}
+  .tablewrap{overflow-x:auto}
+  table{border-collapse:collapse;width:100%;min-width:640px;background:var(--surface);font-size:.87rem}
+  th,td{text-align:left;padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}
+  thead th{background:var(--ink);color:#fff;font:700 .74rem/1.2 Archivo;letter-spacing:.03em;
+    text-transform:uppercase}
+  tbody tr:last-child td{border-bottom:0}
+  td.bloco{font:800 .74rem/1.3 Archivo;color:var(--accent-ink);letter-spacing:.04em;white-space:nowrap}
+  .ost{font-family:Caveat,cursive;font-weight:700;color:var(--clay);font-size:1rem}
+  .legenda{padding:14px 18px;background:var(--surface-2);border-top:1px solid var(--line);
+    font-size:.88rem;white-space:pre-line}
+  .porque{padding:14px 18px;border-top:1px solid var(--line);font-size:.9rem;color:var(--text-soft)}
+  .obs{padding:14px 18px;border-top:1px solid var(--line)}
+  .obs ul{margin:8px 0 0;padding-left:20px;font-size:.88rem}
+  .obs li{margin-bottom:5px}
+
+  .toggle{position:fixed;right:16px;bottom:16px;z-index:20;background:var(--surface);color:var(--text);
+    border:1px solid var(--line-strong);border-radius:999px;padding:9px 14px;font:600 .8rem/1 Inter;
+    cursor:pointer;box-shadow:var(--shadow)}
+  footer{border-top:1px solid var(--line);padding:22px 0 44px;color:var(--text-faint);font-size:.82rem}
+
+  .secdiv{margin:8px 0 26px;padding-top:22px}
+  .secdiv h2{font-size:1.6rem;text-transform:uppercase;letter-spacing:.02em}
+  .secdiv .secnote{color:var(--text-soft);font-size:.92rem;max-width:70ch;margin-top:8px}
+  .secdiv .rule{height:3px;background:var(--teal);width:56px;border-radius:2px;margin-bottom:12px}
+  .focusbox{background:var(--ink);color:#fff;border-radius:12px;padding:16px 20px;margin-top:14px}
+  .focusbox b.lab{display:block;font:700 .68rem/1 Archivo;letter-spacing:.14em;text-transform:uppercase;
+    color:#8fe3e2;margin-bottom:6px}
+  .focusbox p{font-size:.92rem;color:#e7e6ee}
+  .focusbox strong{color:#fff}
+
+  .pilbadge{display:inline-flex;align-items:center;gap:6px;font:800 .68rem/1 Archivo;letter-spacing:.1em;
+    text-transform:uppercase;color:#fff;background:var(--ink);padding:6px 11px;border-radius:999px;
+    margin-bottom:10px}
+  .pilbadge.desejo{background:var(--ember)}
+  .pilbadge.autoridade{background:var(--deep-teal)}
+  .pilbadge.marca{background:linear-gradient(135deg,#1b1b32,#0c6f70)}
+  .strategy{background:var(--surface);border:1px solid var(--line-strong);border-left:4px solid var(--teal);
+    border-radius:12px;padding:16px 18px;margin:14px 0 18px;box-shadow:var(--shadow)}
+  .strategy b.lab{display:block;font:700 .7rem/1 Archivo;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--accent-ink);margin-bottom:6px}
+  .strategy p{font-size:.92rem;color:var(--text)}
+
+  .refbox{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;background:var(--surface-2);
+    border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:0 0 14px;font-size:.86rem;
+    color:var(--text-soft)}
+  .refbox a{color:var(--accent-ink)}
+
+  .shotlist{list-style:none;counter-reset:sh;margin:10px 0 0;padding:0;display:grid;gap:9px}
+  .shotlist li{counter-increment:sh;display:grid;grid-template-columns:30px 1fr;gap:12px;
+    background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:11px 14px;
+    box-shadow:var(--shadow);font-size:.9rem}
+  .shotlist li::before{content:counter(sh);font:800 .85rem/1.5 Archivo;color:#fff;background:var(--clay);
+    width:26px;height:26px;border-radius:50%;display:grid;place-items:center;flex:none}
+  .shotlist li b{color:var(--ink)}
+  .shotmeta{display:grid;gap:8px;margin-top:14px}
+  @media(min-width:640px){.shotmeta{grid-template-columns:1fr 1fr}}
+  .shotmeta .m{background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+  .shotmeta .m b{display:block;font-size:.72rem;color:var(--accent-ink);text-transform:uppercase;
+    letter-spacing:.06em;margin-bottom:2px}
+  .shotmeta .m span{font-size:.88rem}
+
+  .toc{margin:6px 0 8px}
+  .toc table{border-collapse:collapse;width:100%;font-size:.92rem}
+  .toc td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+  .toc td a{color:var(--text);text-decoration:none;font-weight:600}
+  .toc td.n{font:800 .85rem/1 Archivo;color:var(--text-faint);width:28px}
+  .toc td.p{width:170px}
+
+  @media print{
+    body{background:#fff}
+    .toggle{display:none}
+    header{background:var(--ink)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    thead th{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .status,.pilbadge,.hook .tag,.focusbox{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .toggle,.roteiro,.card{box-shadow:none}
+
+    h2,.ehead{page-break-after:avoid;break-after:avoid}
+    tr{page-break-inside:avoid;break-inside:avoid}
+    .strategy,.hooks,.specs,.shotmeta{page-break-inside:avoid;break-inside:avoid}
+    .secdiv{page-break-before:always;break-before:page}
+    .entry{page-break-before:always;break-before:page}
+    .secdiv + .entry{page-break-before:auto;break-before:auto}
+  }
+</style>
+
+<button class="toggle" id="tg" aria-label="Alternar tema">Tema</button>
+
+<header>
+  <div class="wrap">
+    <span class="kick">Sollu · Banco de Roteiros</span>
+    <h1>Roteiros — Guri</h1>
+    <p>Roteiros de Reels e Stories validados linha a linha com o cliente, prontos pra filmar. Cada
+      peça descreve o pilar, a estratégia por trás e a ficha real do produto (confirmada em
+      sollu.com.br antes de escrever). Reels constroem marca; Stories vendem.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="toc">
+    <p class="kicker" style="margin-bottom:8px">Sumário</p>
+    <table>
+      <tbody>
+        <tr><td class="n">01</td><td><a href="#absolut-flex">Absolut Flex</a></td><td class="p">Reels · Desejo</td><td>Aprovado</td></tr>
+        <tr><td class="n">02</td><td><a href="#cooper">Cooper</a></td><td class="p">Reels · Autoridade</td><td>Aprovado</td></tr>
+        <tr><td class="n">03</td><td><a href="#tres-formas-de-calcar">Três formas de calçar</a></td><td class="p">Reels · Desejo</td><td>Conceito — confirmar modelo elástico</td></tr>
+        <tr><td class="n">04</td><td><a href="#softflex-poetico">Feita pra ser sentida</a></td><td class="p">Reels · Valor de Marca</td><td>Aprovado</td></tr>
+        <tr><td class="n">05</td><td><a href="#escolha-o-seu">Escolha o seu</a></td><td class="p">Reels · Desejo</td><td>Conceito — produto aberto</td></tr>
+        <tr><td class="n">06</td><td><a href="#perfeicao-em-cada-detalhe">Perfeição em cada detalhe</a></td><td class="p">Reels · Valor de Marca</td><td>Conceito genérico</td></tr>
+        <tr><td class="n">07</td><td><a href="#as-4-partes">As 4 partes</a></td><td class="p">Stories · Ensino</td><td>Conceito — produto aberto</td></tr>
+        <tr><td class="n">08</td><td><a href="#guri-angulos">Guri em todos os ângulos</a></td><td class="p">Stories · Desejo</td><td>Conceito — produto aberto</td></tr>
+        <tr><td class="n">09</td><td><a href="#chamada-de-venda">Chamada de venda</a></td><td class="p">Stories · Conversão</td><td>Conceito — 2 produtos</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="secdiv">
+    <div class="rule"></div>
+    <h2>Reels</h2>
+    <p class="secnote">Feed e destaque. Constroem marca e desejo — <strong>nunca falam de preço</strong>,
+      o objetivo é tráfego qualificado pro site e reputação. A venda direta fica pra baixo, nos Stories.</p>
+  </div>
+
+  <!-- ABSOLUT FLEX -->
+  <section class="entry" id="absolut-flex">
+    <div class="ehead">
+      <h2>1 · Absolut Flex</h2>
+      <span class="status">Aprovado</span>
+    </div>
+    <p class="emeta">Bota Masculina Couro Brown Absolut Flex · ref. 32392 · Showroom Sollu</p>
+
+    <div class="strategy">
+      <span class="pilbadge desejo">Pilar · Desejo</span>
+      <b class="lab">Estratégia</b>
+      <p>A Absolut Flex foi escolhida porque o próprio nome do modelo já é a prova: em vez de prometer
+        flexibilidade, o roteiro <b>mostra</b> ela dobrando na primeira cena — é isso que desperta o
+        querer, função do pilar Desejo. A dor da Conexão ("perde o molde", "cansa a perna") vem direto
+        do vocabulário real que aparece nas avaliações dos clientes, não é uma dor inventada. A Ponte
+        eleva o discurso de "essa bota é boa" pra "é assim que a Sollu pensa a coleção inteira" — por
+        isso o CTA final manda pra linha completa, não fecha só nessa bota. Prova social em percentual
+        (sem citar quantidade) porque é uma alegação mais redonda e fácil de lembrar. O preço fica de
+        fora de propósito: o objetivo deste Reels é tráfego qualificado pro site, não fechamento direto
+        no comentário.</p>
+    </div>
+
+    <div class="specs">
+      <div class="s"><b>Cabedal</b><span>Couro legítimo</span></div>
+      <div class="s"><b>Solado</b><span>Costurado, borracha Gel</span></div>
+      <div class="s"><b>Palmilha</b><span>PU forrado em couro, desenvolvida pela Sollu</span></div>
+      <div class="s"><b>Tecnologia</b><span>Flex System</span></div>
+      <div class="s"><b>Prova social</b><span>100% recomendam</span></div>
+      <div class="s"><b>Numeração</b><span>Forma maior — 1 número a menos</span></div>
+    </div>
+
+    <div class="hooks">
+      <div class="hook rec"><span class="tag">Usado</span><p>Guri dobra o solado ao meio na câmera: "Quantas botas você já viu dobrar assim?"</p></div>
+      <div class="hook"><span class="tag">Alternativa</span><p>Mesma cena: "Essa aqui faz uma coisa que a maioria das botas não faz."</p></div>
+    </div>
+
+    <div class="roteiro">
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Bloco</th><th>Tempo</th><th>Cena / Corte</th><th>Fala / Texto na tela</th><th>Câmera</th></tr></thead>
+          <tbody>
+            <tr><td class="bloco">GANCHO</td><td>0–3s</td><td>Guri no showroom, dobra o solado da bota ao meio, bem na frente da lente</td>
+              <td><b>Fala:</b> "Quantas botas você já viu dobrar assim?"<br><span class="ost">Flex System</span></td><td>Close na mão dobrando o solado</td></tr>
+            <tr><td class="bloco">CONEXÃO</td><td>3–12s</td><td>Guri de frente pra câmera, bota ainda na mão</td>
+              <td><b>Fala:</b> "É comum ouvir dizer sobre calçados que perdem o molde e trazem muito desconforto ao longo do dia. Isso acontece porque a sola e a palmilha usadas não foram desenvolvidas pra serem confortáveis."</td><td>Plano médio, olho no olho</td></tr>
+            <tr><td class="bloco">PONTE</td><td>12–18s</td><td>Guri segura a bota com as duas mãos, olhando firme pra câmera</td>
+              <td><b>Fala:</b> "Pensando justamente nisso, desenvolvemos uma tecnologia completa que se adapta tanto pro campo quanto pra cidade, sem abrir mão do conforto e do estilo."</td><td>Plano médio, sem cortar</td></tr>
+            <tr><td class="bloco">BENEFÍCIO 1</td><td>18–25s</td><td>Guri vira a bota, mostra o solado por fora e o couro</td>
+              <td><b>Fala:</b> "Essa é a Absolut Flex. Couro legítimo, solado costurado em borracha Gel — pra pisar firme, acompanhando seus passos aonde você for."<br><span class="ost">couro legítimo · solado Gel costurado</span></td><td>Close no solado → close no couro</td></tr>
+            <tr><td class="bloco">BENEFÍCIO 2</td><td>25–33s</td><td>Guri mostra por dentro (palmilha), segura ela com as duas mãos</td>
+              <td><b>Fala:</b> "E por dentro, a palmilha é nossa. Desenvolvida aqui, pela própria Sollu — em PU forrado em couro, pensada para um caminhar anatômico, focando no seu conforto."<br><span class="ost">palmilha desenvolvida pela Sollu · caminhar anatômico</span></td><td>Close na palmilha</td></tr>
+            <tr><td class="bloco">BENEFÍCIO FINAL</td><td>33–37s</td><td>Guri de volta pra câmera</td>
+              <td><b>Fala:</b> "100% de quem comprou recomenda essa bota."<br><span class="ost">100% recomendam</span></td><td>Plano médio</td></tr>
+            <tr><td class="bloco">CTA</td><td>37–44s</td><td>Guri caminha alguns passos no showroom, mostrando outros modelos ao fundo</td>
+              <td><b>Fala:</b> "Essa é só uma bota da coleção. Vem conhecer a linha completa no nosso site."<br><span class="ost">coleção completa · sollu.com.br</span></td><td>Plano aberto, acompanha o Guri andando, fecha olhando pra câmera</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="legenda">Tem bota bonita que não aguenta o dia inteiro.
+A sola trava, a palmilha não acompanha — e no fim, a perna cansa mais do que devia.
+→ Pensando nisso, desenvolvemos uma tecnologia que se adapta pro campo e pra cidade, sem abrir mão do conforto.
+→ Couro legítimo. Solado costurado em Gel. Palmilha desenvolvida por nós, pra um caminhar anatômico.
+100% de quem comprou recomenda.
+Essa é só uma da coleção — conhece a linha completa no nosso site. → sollu.com.br</div>
+      <div class="porque"><b>Por que funciona:</b> o gancho entrega prova visual no mesmo instante que promete. A conexão nomeia a dor (perde o molde, desconforto) antes da causa técnica. A ponte transforma isso em posicionamento de marca — campo e cidade — não só numa característica do par. Os dois blocos de benefício respondem exatamente à causa apontada na conexão, na ordem: sola → palmilha. Prova social fecha limpa, só em %. CTA sem preço desloca o objetivo pra tráfego qualificado no site.</div>
+      <div class="obs"><b>Observações de gravação:</b>
+        <ul>
+          <li>Ensaia o dobrar do solado antes de gravar valendo — é o que sustenta o gancho inteiro.</li>
+          <li>A Ponte pede um tom mais firme/institucional — Guri parado, sem gesticular, quase declarando.</li>
+          <li>7 takes curtos (gancho → conexão → ponte → benefício 1 → benefício 2 → prova social → cta).</li>
+          <li>No CTA, se der pra caminhar de fato por uma prateleira com outros modelos visíveis atrás, reforça "coleção completa" sem precisar dizer mais nada.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- COOPER -->
+  <section class="entry" id="cooper">
+    <div class="ehead">
+      <h2>2 · Cooper</h2>
+      <span class="status">Aprovado</span>
+    </div>
+    <p class="emeta">Coturno Masculino Couro Hunter Mouro Cooper · ref. 33890 · Showroom Sollu · #2 do top 10 de vendas</p>
+
+    <div class="strategy">
+      <span class="pilbadge autoridade">Pilar · Autoridade</span>
+      <b class="lab">Estratégia</b>
+      <p>A Cooper carrega o Anti-Shock, o argumento técnico mais forte da marca — amortecimento real,
+        não estético. Por isso o pilar é Autoridade, não Desejo: o objetivo não é fazer a bota parecer
+        bonita, é provar que a Sollu desenvolve engenharia própria, o que sustenta o preço e justifica
+        escolher a marca em vez de qualquer coturno de couro. O gancho mostra a solução funcionando
+        <b>antes</b> de descrever o problema — inverte a ordem clássica de anúncio, o que gera sensação
+        de descoberta em vez de propaganda. A Conexão liga o produto a uma dor física encadeada (pé →
+        calcanhar → joelho), o que aumenta a percepção de risco de continuar sem a solução. CTA fecha
+        sem preço, em "nossa linha completa" — conteúdo de autoridade constrói reputação antes de pedir
+        a venda, o pedido de compra fica pra outra peça.</p>
+    </div>
+
+    <div class="specs">
+      <div class="s"><b>Cabedal</b><span>Couro legítimo Hunter Mouro</span></div>
+      <div class="s"><b>Solado</b><span>Costurado, borracha Gel</span></div>
+      <div class="s"><b>Palmilha</b><span>PU forrado em couro + amortecedor Anti-Shock</span></div>
+      <div class="s"><b>Tecnologia</b><span>Anti-Shock no calcanhar</span></div>
+      <div class="s"><b>Prova social</b><span>100% recomendam</span></div>
+      <div class="s"><b>Numeração</b><span>Forma maior — 1 número a menos</span></div>
+    </div>
+
+    <div class="hooks">
+      <div class="hook rec"><span class="tag">Usado</span><p>Guri pressiona o calcanhar da palmilha, mostra cedendo e voltando: "O impacto que deveria ir pro seu joelho… para bem aqui."</p></div>
+    </div>
+
+    <div class="roteiro">
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Bloco</th><th>Tempo</th><th>Cena / Corte</th><th>Fala / Texto na tela</th><th>Câmera</th></tr></thead>
+          <tbody>
+            <tr><td class="bloco">GANCHO</td><td>0–3s</td><td>Guri pressiona o polegar na região do calcanhar por dentro da bota, mostra o amortecedor cedendo e voltando</td>
+              <td><b>Fala:</b> "O impacto que deveria ir pro seu joelho… para bem aqui."<br><span class="ost">ANTI-SHOCK</span></td><td>Close no polegar pressionando o calcanhar</td></tr>
+            <tr><td class="bloco">CONEXÃO</td><td>3–12s</td><td>Guri de frente pra câmera</td>
+              <td><b>Fala:</b> "Quem fica em pé o dia inteiro sabe... não é só o pé que sente. O impacto seco no chão sobe, cansa o calcanhar, e no fim do dia o joelho também reclama."</td><td>Plano médio, olho no olho</td></tr>
+            <tr><td class="bloco">PONTE</td><td>12–18s</td><td>Guri segura a bota com firmeza, olhando pra câmera</td>
+              <td><b>Fala:</b> "É por isso que a Sollu não faz só bota bonita. A gente desenvolve tecnologia própria, pensada pra absorver esse impacto antes que ele chegue em você."</td><td>Plano médio, sem cortar</td></tr>
+            <tr><td class="bloco">BENEFÍCIO 1</td><td>18–27s</td><td>Guri mostra por dentro, aponta o calcanhar da palmilha</td>
+              <td><b>Fala:</b> "Essa é a Cooper. Por dentro, além da palmilha em PU forrada em couro, ela tem um amortecedor Anti-Shock direto no calcanhar — onde o impacto é mais forte a cada passo."<br><span class="ost">Anti-Shock no calcanhar</span></td><td>Close no calcanhar da palmilha</td></tr>
+            <tr><td class="bloco">BENEFÍCIO 2</td><td>27–34s</td><td>Guri vira a bota, mostra o couro e o solado</td>
+              <td><b>Fala:</b> "Por fora, couro legítimo Hunter Mouro e solado costurado em borracha gel — resistente, com aderência pra qualquer piso."<br><span class="ost">couro Hunter Mouro · solado gel costurado</span></td><td>Close no couro → close no solado</td></tr>
+            <tr><td class="bloco">CTA</td><td>34–41s</td><td>Guri aponta pra prateleira ao fundo</td>
+              <td><b>Fala:</b> "Essa é a Cooper, um dos coturnos mais vendidos da Sollu. Vem conhecer a nossa linha completa."<br><span class="ost">nossa linha completa</span></td><td>Plano aberto, fecha olhando pra câmera</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="legenda">Todo impacto que seu pé recebe vai pra algum lugar.
+Na maioria das botas, ele sobe até o joelho. Na Cooper, ele para no calcanhar.
+→ Amortecedor Anti-Shock, tecnologia própria da Sollu.
+→ Couro legítimo Hunter Mouro. Solado costurado em borracha gel.
+Um dos coturnos mais vendidos da Sollu. Conhece a nossa linha completa.</div>
+      <div class="porque"><b>Por que funciona:</b> o gancho mostra o produto resolvendo o problema antes de nomear o problema — a conexão só chega depois pra explicar por que aquilo importa. A ponte usa tecnologia própria como razão de existir da marca, não coadjuvante: pilar Autoridade de livro, bastidor técnico em vez de vitrine.</div>
+      <div class="obs"><b>Observações de gravação:</b>
+        <ul>
+          <li>Pratica o gesto do gancho antes: pressionar e soltar o calcanhar da palmilha precisa ficar visível e rápido.</li>
+          <li>Se der pra cortar a palmilha ao meio (peça de mostruário), o close do Benefício 1 fica mais forte — mostra o amortecedor de verdade.</li>
+          <li>Takes curtos: gancho → conexão → ponte → benefício 1 → benefício 2 → cta.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRES FORMAS DE CALCAR -->
+  <section class="entry" id="tres-formas-de-calcar">
+    <div class="ehead">
+      <h2>3 · Três formas de calçar</h2>
+      <span class="status">Conceito — 3 produtos, confirmar no catálogo</span>
+    </div>
+    <p class="emeta">Tela dividida em 3, loop · Cano zíper · Cano elástico · Cano com cadarço</p>
+
+    <div class="strategy">
+      <span class="pilbadge desejo">Pilar · Desejo</span>
+      <b class="lab">Estratégia</b>
+      <p>A Sollu tem três sistemas de fechamento na linha masculina, e quase ninguém sabe escolher —
+        mesmo problema de fundo do roteiro do Overland (Coturno×Botina), mas resolvido num formato
+        muito mais rápido de consumir: tela dividida, loop, sem fala. O <b>loop</b> é o que faz esse
+        formato funcionar no algoritmo — o vídeo não "termina", ele repete, o que aumenta tempo de
+        visualização sem o espectador perceber. Mostrar as 3 ao mesmo tempo também comunica variedade
+        de catálogo numa única peça, sem precisar de 3 Reels separados.</p>
+    </div>
+
+    <div class="card" style="background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)">
+      <b class="lab" style="display:block;font:700 .7rem/1 Archivo;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:4px">O que gravar</b>
+      <p style="font-size:.88rem;color:var(--text-faint);margin-bottom:6px">
+        Confirmado no catálogo: <b>zíper</b> → Botina SoftFlex (ref. 18684). <b>Cadarço</b> → Overland,
+        Absolut Flex ou Cooper (várias opções). <b>Elástico</b> → a confirmar qual modelo da linha tem
+        esse fechamento antes de gravar.
+      </p>
+      <ol class="shotlist">
+        <li><span>Enquadrar os 3 modelos lado a lado, cada um numa faixa vertical da tela (edição em split screen 3 colunas).</span></li>
+        <li><span>Em cada faixa, a mesma ação em loop: mão calçando/fechando a bota daquele jeito (zíper subindo, elástico esticando, cadarço amarrando).</span></li>
+        <li><span>Sincronizar o início do gesto nas 3 faixas ao mesmo tempo, pra criar ritmo — não deixar uma faixa "adiantada".</span></li>
+        <li><span>Loop sem corte perceptível: a última posição do gesto precisa encaixar com a primeira.</span></li>
+      </ol>
+      <div class="shotmeta">
+        <div class="m"><b>Texto na tela</b><span>"Zíper" · "Elástico" · "Cadarço" — uma palavra em cada faixa</span></div>
+        <div class="m"><b>Áudio</b><span>Trilha em loop, sem fala</span></div>
+        <div class="m"><b>CTA</b><span>"Qual fechamento é o seu? Coleção completa no site" — sem preço</span></div>
+        <div class="m"><b>Duração alvo</b><span>6–10s (loopado)</span></div>
+      </div>
+    </div>
+    <div class="legenda" style="border:1px solid var(--line);border-radius:var(--radius);margin-top:14px">
+      <p class="kicker">Legenda sugerida · opção A (recomendada)</p>
+Três jeitos de calçar. Um padrão só: couro legítimo.
+
+→ Cadarço: ajuste firme, do seu jeito
+→ Elástico: calça e tira sem esforço
+→ Zíper: praticidade pra correria do dia
+
+Pro campo, pra cidade, pra semana inteira. Você escolhe o fechamento. A Sollu cuida do conforto.
+
+Qual é o seu? Comenta aqui.
+→ Coleção completa no link da bio.
+    </div>
+    <div class="legenda" style="border:1px solid var(--line);border-radius:var(--radius);margin-top:10px">
+      <p class="kicker">Opção B (curta)</p>
+Cadarço, elástico ou zíper.
+Couro legítimo em todos.
+
+Qual é o seu? Comenta aqui.
+→ Coleção completa no link da bio.
+    </div>
+    <p class="note" style="margin-top:10px;font-size:.84rem;color:var(--text-faint)">Hashtags (fim da legenda ou primeiro comentário): #sollucalcados #botamasculina #courolegitimo #botasdecouro #puroconforto · Arte final: "Aqui, você escolhe o seu jeito de calçar" sobre as 3 faixas (cadarço, elástico, zíper). Sem preço, sem número de avaliações.</p>
+  </section>
+
+  <!-- SOFTFLEX POETICO -->
+  <section class="entry" id="softflex-poetico">
+    <div class="ehead">
+      <h2>4 · Feita pra ser sentida</h2>
+      <span class="status">Aprovado</span>
+    </div>
+    <p class="emeta">Botina Masculina em Couro Óleo Brown SoftFlex · ref. 18684 · Detalhe poético · máx. 30s</p>
+
+    <div class="specs">
+      <div class="s"><b>Categoria</b><span>Ultra Comfort</span></div>
+      <div class="s"><b>Cabedal</b><span>Couro óleo, padrão de exportação</span></div>
+      <div class="s"><b>Palmilha</b><span>PU de memória ativa</span></div>
+      <div class="s"><b>Prova social</b><span>100% recomendam</span></div>
+    </div>
+
+    <div class="strategy">
+      <span class="pilbadge marca">Pilar · Valor de Marca</span>
+      <b class="lab">Estratégia</b>
+      <p>A SoftFlex é a única peça do catálogo com uma descrição já escrita em tom sensorial ("couro
+        selecionado no padrão de exportação", "palmilha de memória ativa") — quase pronta pra virar
+        roteiro de vídeo sem precisar inventar nada. Por isso ela ganha o tratamento poético: sem
+        venda, sem fala roteirizada, só a textura e o acabamento carregando a mensagem. É o mesmo
+        raciocínio do pilar Valor de Marca, só que agora com produto fixo — funciona como a versão
+        "modelo" do conceito genérico (item 6), pra time de produção usar como referência de tom.</p>
+    </div>
+
+    <div class="card" style="background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)">
+      <b class="lab" style="display:block;font:700 .7rem/1 Archivo;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:4px">O que gravar</b>
+      <ol class="shotlist">
+        <li><span><b>0–6s</b> — macro do couro óleo, luz lateral baixa, a mão passa devagar por cima.</span></li>
+        <li><span><b>6–12s</b> — close na costura do zíper, subindo bem devagar até o topo do cano.</span></li>
+        <li><span><b>12–19s</b> — a botina "pousa" numa superfície de madeira escura, câmera lenta, leve desfoque de fundo.</span></li>
+        <li><span><b>19–25s</b> — corte pro pé calçando, só o movimento de acomodar o pé dentro — sem mostrar o rosto.</span></li>
+        <li><span><b>25–30s</b> — plano final parado, luz quente, logo Sollu surge por cima em fade.</span></li>
+      </ol>
+      <div class="shotmeta">
+        <div class="m"><b>Texto na tela</b><span>Só no fechamento: "Feita pra ser sentida." + logo</span></div>
+        <div class="m"><b>Áudio</b><span>Sem fala. Trilha instrumental suave, poucos instrumentos</span></div>
+        <div class="m"><b>CTA</b><span>Nenhum explícito — pilar de lembrança de marca, não de ação</span></div>
+        <div class="m"><b>Duração alvo</b><span>máx. 30s</span></div>
+      </div>
+    </div>
+    <div class="legenda" style="border-top:1px solid var(--line);border-radius:0 0 var(--radius) var(--radius)">Feita pra ser sentida.
+Couro selecionado em padrão de exportação. Palmilha de memória ativa, pensada pra acompanhar o seu dia.
+Soft Flex. Sollu.</div>
+  </section>
+
+  <!-- PICK A SIDE -->
+  <section class="entry" id="escolha-o-seu">
+    <div class="ehead">
+      <h2>5 · Escolha o seu</h2>
+      <span class="status">Conceito — produto em aberto</span>
+    </div>
+    <p class="emeta">Formato comparação rápida · Produto: a definir na gravação</p>
+    <div class="refbox">Referência: <a href="https://www.instagram.com/reel/DdFEh0kSEHF/" target="_blank" rel="noopener">"Pick a side" — @josepht.ca</a></div>
+
+    <div class="strategy">
+      <span class="pilbadge desejo">Pilar · Desejo</span>
+      <b class="lab">Estratégia</b>
+      <p>Formato rápido e nativo de rede social — não pede fala roteirizada nem venda explícita, pede
+        contraste visual. A força dele é jogar a decisão pro público ("qual é o seu?"), o que gera
+        comentário — e comentário é o sinal que mais empurra alcance no Reels, mais até que curtida.
+        Funciona como prova social <b>ativa</b>: em vez de mostrar uma nota ou um número, faz a própria
+        audiência declarar preferência publicamente. Não precisamos travar num produto agora — o
+        formato serve pra qualquer par que tenha uma variação clara de cor, corte ou linha, o que dá
+        flexibilidade pra escolher no dia, conforme o que estiver em destaque na loja.</p>
+    </div>
+
+    <div class="card" style="background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)">
+      <b class="lab" style="display:block;font:700 .7rem/1 Archivo;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:4px">O que gravar</b>
+      <p style="font-size:.88rem;color:var(--text-faint);margin-bottom:6px">Escolher 2 pares da mesma linha com variação clara (2 cores, ou 2 cortes) só no dia da gravação.</p>
+      <ol class="shotlist">
+        <li><span><b>0–2s</b> — os dois pares lado a lado numa superfície neutra (mesa, prateleira, chão de madeira), quadro parado.</span></li>
+        <li><span><b>2–5s</b> — corte rápido: mão pega o par A, ergue por 1s, corta pro par B, mesma ação. Ritmo de batida.</span></li>
+        <li><span><b>5–8s</b> — repete o corte alternado A/B mais 2 vezes, acelerando — sincroniza com a trilha se possível.</span></li>
+        <li><span><b>8–11s</b> — o Guri (ou quem estiver disponível) calça rápido um, depois o outro — ou split screen com os dois calçados ao mesmo tempo.</span></li>
+        <li><span><b>11–14s</b> — fecha com os dois pares juntos, quadro parado, texto na tela.</span></li>
+      </ol>
+      <div class="shotmeta">
+        <div class="m"><b>Texto na tela</b><span>"Time [cor/modelo A] ou Time [cor/modelo B]?" · "Comenta qual é o seu"</span></div>
+        <div class="m"><b>Áudio</b><span>Trilha com batida marcada, cortes no tempo — sem fala necessária</span></div>
+        <div class="m"><b>CTA</b><span>"Coleção completa no nosso site" — sem preço</span></div>
+        <div class="m"><b>Duração alvo</b><span>12–15s</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AMBIENTE / VALOR DE MARCA -->
+  <section class="entry" id="perfeicao-em-cada-detalhe">
+    <div class="ehead">
+      <h2>6 · Perfeição em cada detalhe <span style="font-weight:400;font-size:.7em;color:var(--text-faint)">(conceito genérico)</span></h2>
+      <span class="status">Conceito — produto em aberto</span>
+    </div>
+    <p class="emeta">Formato ambiente / sem fala · Produto: qualquer um — modelo padrão do pilar Valor de Marca, reaproveitável</p>
+    <div class="refbox">Referência: <a href="https://www.instagram.com/reel/DczFMLSp8Ji/" target="_blank" rel="noopener">"Veneto Café. Perfeição em cada detalhe." — @giannooficial</a></div>
+
+    <div class="strategy">
+      <span class="pilbadge marca">Pilar · Valor de Marca</span>
+      <b class="lab">Estratégia</b>
+      <p>Pilar de construção de marca puro: sem fala, sem venda direta, só estética e sensação. Serve
+        pra qualquer produto porque o protagonista é a textura do couro e o ambiente do showroom, não
+        a ficha técnica — por isso o produto fica em aberto, o roteiro é sobre <b>como filmar</b>, não
+        sobre o que dizer. Objetivo é parar o scroll pela qualidade visual e associar a marca a cuidado
+        e detalhe, o mesmo raciocínio do "perfeição em cada detalhe" da referência — a frase funciona
+        pra bota tanto quanto funciona pra café.</p>
+    </div>
+
+    <div class="card" style="background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)">
+      <b class="lab" style="display:block;font:700 .7rem/1 Archivo;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:4px">O que gravar</b>
+      <p style="font-size:.88rem;color:var(--text-faint);margin-bottom:6px">Qualquer par com couro e acabamento em bom estado — escolher no dia conforme a luz disponível no showroom.</p>
+      <ol class="shotlist">
+        <li><span>Macro do couro, luz lateral rasante — a textura precisa aparecer.</span></li>
+        <li><span>Detalhe da costura do solado, câmera se aproximando bem devagar.</span></li>
+        <li><span>Produto "pousando" numa superfície (madeira, couro, metal), em câmera lenta.</span></li>
+        <li><span>Mão ajustando o produto numa prateleira do showroom, fundo fora de foco.</span></li>
+        <li><span>Plano final: produto centralizado, luz baixa e quente, logo Sollu surge por cima.</span></li>
+      </ol>
+      <div class="shotmeta">
+        <div class="m"><b>Texto na tela</b><span>Mínimo — só a marca/tagline no fechamento</span></div>
+        <div class="m"><b>Áudio</b><span>Sem fala. Trilha instrumental, tom quente/aconchegante</span></div>
+        <div class="m"><b>CTA</b><span>Nenhum explícito — esse formato não pede ação, pede lembrança de marca</span></div>
+        <div class="m"><b>Duração alvo</b><span>10–15s</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="secdiv">
+    <div class="rule"></div>
+    <h2>Stories</h2>
+    <p class="secnote">Rotina diária, mais curta de gravar. Aqui a lógica se inverte.</p>
+    <div class="focusbox">
+      <b class="lab">Foco dos stories</b>
+      <p><strong>Link pro site e forçar a venda.</strong> Nos Reels a gente constrói desejo e evita
+        preço de propósito — o objetivo é tráfego e reputação. No story, o objetivo é converter quem já
+        tá quase decidido: preço aparece, sticker de link em todo card, e o tom é de vendedor mesmo,
+        não de conteúdo. São dois times jogando posições diferentes — Reels traz gente pro topo,
+        Stories fecha quem já tá perto do fundo.</p>
+    </div>
+  </div>
+
+  <!-- 4 PARTES -->
+  <section class="entry" id="as-4-partes">
+    <div class="ehead">
+      <h2>7 · As 4 partes</h2>
+      <span class="status">Conceito — produto em aberto</span>
+    </div>
+    <p class="emeta">Sequência de 4 stories · 15s no total (~4s cada) · Produto: a definir</p>
+
+    <div class="strategy">
+      <span class="pilbadge" style="background:var(--deep-teal)">Pilar · Ensino</span>
+      <b class="lab">Estratégia</b>
+      <p>Sequência rápida que ensina a olhar pra bota como quem entende — nomeando material por
+        material — e só revela o produto inteiro no último card, criando uma pequena curiosidade que
+        seguinte prende quem tá vendo até o fim (efeito reveal). É o tipo de story fácil de repetir toda
+        semana trocando só o produto, sem precisar de roteiro novo.</p>
+    </div>
+
+    <div class="card" style="background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)">
+      <ol class="shotlist">
+        <li><span><b>Card 1 (0–4s)</b> — close no couro, parado ou leve zoom. <b>Texto:</b> "COURO [tipo]".</span></li>
+        <li><span><b>Card 2 (4–8s)</b> — close no solado. <b>Texto:</b> "SOLADO [tipo]".</span></li>
+        <li><span><b>Card 3 (8–12s)</b> — close na palmilha. <b>Texto:</b> "PALMILHA [tipo]".</span></li>
+        <li><span><b>Card 4 (12–15s)</b> — a bota inteira, plano aberto. <b>Texto:</b> nome do modelo + preço + "link pra comprar".</span></li>
+      </ol>
+      <div class="shotmeta">
+        <div class="m"><b>Áudio</b><span>Sem fala — só texto na tela</span></div>
+        <div class="m"><b>CTA</b><span>Sticker de link no card 4, com preço visível</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GURI ANGULOS -->
+  <section class="entry" id="guri-angulos">
+    <div class="ehead">
+      <h2>8 · Guri em todos os ângulos</h2>
+      <span class="status">Conceito — produto em aberto</span>
+    </div>
+    <p class="emeta">Vários takes curtos do Guri · Produto: a definir na gravação</p>
+
+    <div class="strategy">
+      <span class="pilbadge desejo">Pilar · Desejo</span>
+      <b class="lab">Estratégia</b>
+      <p>Sequência de takes soltos, sem roteiro de fala — o Guri gira a bota, mostra de cima, de lado,
+        de trás, o solado, em cortes rápidos. Funciona como "prova por inspeção": simula o gesto de
+        pegar a bota na loja e examinar de todo lado antes de decidir, o que reduz a insegurança de
+        comprar sem ver ao vivo. É conteúdo rápido de gravar em lote — dá pra fazer vários produtos na
+        mesma sessão.</p>
+    </div>
+
+    <div class="card" style="background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)">
+      <ol class="shotlist">
+        <li><span>Frente — bota de frente, na mão ou no pé.</span></li>
+        <li><span>Perfil — de lado, mostrando o corte e a silhueta.</span></li>
+        <li><span>Costas — cano e o fecho (cadarço/zíper) por trás.</span></li>
+        <li><span>Solado — vira a bota, mostra a sola de baixo.</span></li>
+        <li><span>Close no fecho — cadarço, zíper ou elástico, o detalhe que mais diferencia o modelo.</span></li>
+      </ol>
+      <div class="shotmeta">
+        <div class="m"><b>Áudio</b><span>Opcional: 1 frase curta do Guri no primeiro card ("Olha essa de todo lado")</span></div>
+        <div class="m"><b>CTA</b><span>Sticker de link no último card</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAMADA DE VENDA -->
+  <section class="entry" id="chamada-de-venda">
+    <div class="ehead">
+      <h2>9 · Chamada de venda</h2>
+      <span class="status">Conceito — 2 botas diferentes</span>
+    </div>
+    <p class="emeta">2 vídeos curtos do Guri, um por produto · Produto: a definir na gravação</p>
+
+    <div class="strategy">
+      <span class="pilbadge" style="background:#7a2f8f">Pilar · Conversão</span>
+      <b class="lab">Estratégia</b>
+      <p>Aqui o Guri fala direto de vendedor — o único lugar de todo o material onde isso é a intenção,
+        não o formato padrão. Preço na tela, sticker de link, sem rodeio. Faz sentido no story porque é
+        conteúdo de 24h: quem vê já tá acompanhando de perto, então pedir a venda direto não soa
+        invasivo — soa como continuação natural de quem já criou interesse pelos Reels.</p>
+    </div>
+
+    <div class="card" style="background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)">
+      <b class="lab" style="display:block;font:700 .7rem/1 Archivo;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:4px">Estrutura (repetir pra cada uma das 2 botas)</b>
+      <ol class="shotlist">
+        <li><span>Guri mostra o produto, fala o nome do modelo.</span></li>
+        <li><span>Fala o preço à vista e o parcelamento — sem rodeio.</span></li>
+        <li><span>Fecha apontando pro sticker de link: "Link aqui pra garantir a sua."</span></li>
+      </ol>
+      <div class="shotmeta">
+        <div class="m"><b>Áudio</b><span>Guri fala direto, tom de vendedor de loja — não de criador de conteúdo</span></div>
+        <div class="m"><b>CTA</b><span>Sticker de link obrigatório, preço visível em texto</span></div>
+        <div class="m"><b>Duração alvo</b><span>~10–15s por bota</span></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Roteiros — Guri · banco vivo, atualiza a cada roteiro aprovado · Sollu no Agro</span>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var tg=document.getElementById('tg');
+    var root=document.documentElement;
+    function cur(){var s=root.getAttribute('data-theme');if(s)return s;
+      return matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';}
+    try{var saved=localStorage.getItem('roteiros-theme');if(saved)root.setAttribute('data-theme',saved);}catch(e){}
+    function label(){tg.textContent=cur()==='dark'?'☀︎ Claro':'☾ Escuro';}
+    label();
+    tg.addEventListener('click',function(){
+      var next=cur()==='dark'?'light':'dark';
+      root.setAttribute('data-theme',next);
+      try{localStorage.setItem('roteiros-theme',next);}catch(e){}
+      label();
+    });
+  })();
+</script>

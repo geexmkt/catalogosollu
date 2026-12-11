@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sollu no Agro · Calendário de dezembro/2026</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#f7f3ec;--surface:#fff;--surface2:#fbf7f0;--ink:#1b1b32;--text:#22222f;--soft:#5b5b6b;--line:#e2d8c8;--teal:#1cb4b5;--accent:#0c6f70;--ember:#e2753b;
+  --p-aut:#2b2b5e;--p-con:#906c47;--p-ens:#0c8f90;--p-des:#d0602a;--p-cnv:#04413f;--p-mar:#6a5a8a;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#101019;--surface:#191922;--surface2:#1e1e29;--ink:#e9e9f2;--text:#e8e8f0;--soft:#a6a6b6;--line:#2b2b39;--teal:#33cccd;--accent:#8fe3e2;--ember:#f0894f;
+  --p-aut:#8c8cf0;--p-con:#c8a074;--p-ens:#33cccd;--p-des:#f0894f;--p-cnv:#6fd6a8;--p-mar:#b8a2e6;}}
+:root[data-theme="dark"]{
+  --bg:#101019;--surface:#191922;--surface2:#1e1e29;--ink:#e9e9f2;--text:#e8e8f0;--soft:#a6a6b6;--line:#2b2b39;--teal:#33cccd;--accent:#8fe3e2;--ember:#f0894f;
+  --p-aut:#8c8cf0;--p-con:#c8a074;--p-ens:#33cccd;--p-des:#f0894f;--p-cnv:#6fd6a8;--p-mar:#b8a2e6;}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 Inter,system-ui,sans-serif}
+.wrap{max-width:1120px;margin:0 auto;padding:20px 16px 48px}
+h1,h2,h3{font-family:Archivo,sans-serif;color:var(--ink);margin:0;text-wrap:balance}
+h1{font-size:clamp(26px,5vw,40px);font-weight:800;line-height:1.1}
+header p{color:var(--soft);margin:8px 0 0;max-width:62ch}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+button,select,input,textarea{font:inherit;color:var(--text)}
+button{cursor:pointer;border:1px solid var(--line);background:var(--surface);padding:8px 14px;border-radius:8px}
+button:hover{border-color:var(--teal)}
+button.primary{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);overflow-x:auto}
+.tabs button{border:0;border-bottom:3px solid transparent;border-radius:0;background:none;font-weight:600;color:var(--soft);white-space:nowrap}
+.tabs button[aria-selected="true"]{color:var(--ink);border-color:var(--teal)}
+.stats{display:flex;flex-wrap:wrap;gap:8px 20px;margin:18px 0;color:var(--soft);font-size:14px}
+.stats b{color:var(--ink);font-family:Archivo,sans-serif}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--soft);margin-bottom:12px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;background:var(--c)}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.dow{font-weight:600;font-size:13px;color:var(--soft);padding:4px 2px}
+.day{min-height:128px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:6px;text-align:left;display:flex;flex-direction:column;gap:4px;font-size:12px;line-height:1.35}
+.day.off{background:transparent;border-style:dashed;cursor:default}
+.day .n{font-family:Archivo,sans-serif;font-weight:800;font-size:15px;color:var(--ink)}
+.ev{color:var(--ember);font-weight:600}
+.post{border-left:4px solid var(--c);padding-left:6px;background:var(--surface2);border-radius:4px;padding-top:3px;padding-bottom:3px}
+.post b{display:block;color:var(--c)}
+.post .f{color:var(--soft)}
+.st{font-size:11px;color:var(--soft)}
+.wide{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:560px}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{font-family:Archivo,sans-serif;color:var(--ink);background:var(--surface2)}
+td textarea,.plan textarea{width:100%;min-height:64px;border:1px solid transparent;background:transparent;border-radius:6px;padding:6px;resize:vertical}
+td textarea:hover,.plan textarea:hover,textarea:focus{border-color:var(--line);background:var(--surface2)}
+.plan{display:grid;gap:14px}
+.plan section{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}
+.plan h3{font-size:16px;margin-bottom:6px}
+.plan textarea{min-height:110px}
+dialog{border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--text);padding:20px;width:min(520px,94vw)}
+dialog::backdrop{background:rgba(10,10,20,.55)}
+dialog h3{margin-bottom:12px}
+label{display:block;font-size:13px;color:var(--soft);margin-top:10px}
+dialog input,dialog select,dialog textarea{width:100%;border:1px solid var(--line);background:var(--surface2);border-radius:8px;padding:8px;margin-top:3px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.acts{display:flex;gap:8px;justify-content:flex-end;margin-top:16px;flex-wrap:wrap}
+.hint{color:var(--soft);font-size:13px;margin-top:10px}
+@media (max-width:720px){
+  .grid{grid-template-columns:1fr}.dow{display:none}.day{min-height:0}.day.off{display:none}
+  .day .n::after{content:attr(data-w);font:500 12px Inter;color:var(--soft);margin-left:6px}
+}
+@media print{.bar,.tabs,.hint,.acts{display:none}.day{min-height:100px}body{background:#fff}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Sollu no Agro · dezembro de 2026</h1>
+  <p>Tema do mês: “Bota pra durar mais que o ano”. Clique num dia para editar o post, o evento ou o status. Tudo fica salvo neste navegador.</p>
+</header>
+<div class="bar">
+  <button class="primary" id="exp">Exportar JSON</button>
+  <button id="imp">Importar JSON</button>
+  <button id="prt">Imprimir</button>
+  <button id="rst">Restaurar plano original</button>
+  <input type="file" id="file" accept="application/json" hidden>
+</div>
+<div class="tabs" role="tablist" id="tabs"></div>
+<main id="view"></main>
+<p class="hint">Dica: exporte o JSON para guardar uma cópia ou enviar à equipe. Os dados ficam só neste navegador, então a exportação é o jeito de compartilhar.</p>
+</div>
+
+<dialog id="dlg">
+  <h3 id="dt"></h3>
+  <div class="row">
+    <label>Formato<select id="f"></select></label>
+    <label>Pilar<select id="p"></select></label>
+  </div>
+  <div class="row">
+    <label>Público<select id="g"><option>Homem</option><option>Mulher</option></select></label>
+    <label>Status<select id="s"></select></label>
+  </div>
+  <label>Modelo em destaque<input id="m"></label>
+  <label>Pauta do post<textarea id="pa" rows="3"></textarea></label>
+  <label>Legenda e notas<textarea id="no" rows="3"></textarea></label>
+  <label>Evento ou data comemorativa do dia<input id="ev"></label>
+  <div class="acts">
+    <button id="del">Remover post</button>
+    <button id="cl">Cancelar</button>
+    <button class="primary" id="sv">Salvar</button>
+  </div>
+</dialog>
+
+<script>
+var KEY="sollu-dez26-v1";
+var FORM=["Reels talking-head","Reels de marca","Carrossel","Story em sequência","Outro"];
+var PIL=[["Autoridade","--p-aut"],["Conexão","--p-con"],["Ensino","--p-ens"],["Desejo","--p-des"],["Conversão","--p-cnv"],["Valor de Marca","--p-mar"]];
+var STAT=["Ideia","Roteiro pronto","Gravado","Agendado","Publicado"];
+var WD=["Seg","Ter","Qua","Qui","Sex","Sáb","Dom"];
+function P(f,p,g,m,pa){return{f:f,p:p,g:g,m:m,pa:pa,no:"",s:"Ideia"}}
+var D={
+ plan:{
+  obj:"Transformar o pico de presente e 13º em conversas no WhatsApp e vendas do Overland, e fechar o ano com prova social.\nMétricas: salvamentos, compartilhamentos, cliques no link e conversas no WhatsApp. Meta numérica: definir com a base de novembro.",
+  prod:"Herói: Overland 34291 (marrom e castor).\nApoio por prova: Absolut Flex (flexibilidade), Max Gel (amortecimento), Soft Flex (praticidade), Siena oliva (jovem), Cooper (campo↔cidade).\nFrente feminina (25%): Botas Feminina, cinto e carteira como presente de entrada.\nDiferencial-âncora: solado costurado, alma de madeira e primeira troca grátis.",
+  promo:"Rodízio diário nos stories: 6× no cartão · 10% no Pix · frete grátis acima de R$ 349,90 (Sul/Sudeste) · primeira troca grátis · atendimento por WhatsApp (16) 2103-0100.\nA validar com a Sollu: kit presente (cinto + carteira); data-limite de pedido para chegar antes do Natal; troca de presente estendida até janeiro.",
+  datas:"01–06/12 Pós-Black Friday e 13º · até 20/12 segunda parcela do 13º · 15–17/12 final da Liga João Palestino, em Goiânia (confirmar o ano) · 24–25/12 Natal (fé e família, sem apelo de venda) · 31/12 Réveillon e retrospectiva do top 10."
+ },
+ rotina:[
+  ["Seg","Reels talking-head (Guri)","Bota do dia + promo do site. Vídeo do Guri apresentando o modelo (12s)."],
+  ["Ter","Sem feed","Estática com modelo + promo. Sem vídeo."],
+  ["Qua","Carrossel de produto","Estática + promo. Detalhe da bota (macro na costura ou bota na estante)."],
+  ["Qui","Sem feed","Estática + promo. Sem vídeo."],
+  ["Sex","Reels curto de marca (sem fala)","Estática + promo. Guri responde uma objeção (numeração, prazo, preço, Pix)."],
+  ["Sáb","Sem feed","Frente feminina (25%): Botas Feminina, cinto, carteira. Clipes “semana no curral, sábado no rodeio”."],
+  ["Dom","Sem feed","Frase de fé ou família com bota discreta. Sem promo e sem CTA de venda."]
+ ],
+ days:{
+  "1":{ev:"Pós-Black Friday e 13º"},
+  "2":{post:P("Carrossel","Ensino","Homem","Max Gel","3 sinais de que a sua bota está acabando com o seu joelho")},
+  "4":{post:P("Reels de marca","Valor de Marca","Homem","Overland","Couro, costura e terra ao entardecer. Sem fala, tagline no fim.")},
+  "7":{post:P("Reels talking-head","Autoridade","Homem","Absolut Flex","Guri dobra o solado: “ele dobra e volta”.")},
+  "9":{post:P("Carrossel","Conexão","Mulher","Overland","Presente que dura: pro pai e pro marido, com cinto e carteira de entrada.")},
+  "11":{post:P("Reels de marca","Valor de Marca","Homem","Cooper","Macro do solado costurado + tagline.")},
+  "14":{post:P("Reels talking-head","Conversão","Homem","Overland","Pra quem é e pra quem não é. 6×, 10% no Pix, primeira troca grátis.")},
+  "15":{ev:"Liga João Palestino · Goiânia (confirmar)"},
+  "16":{ev:"Liga João Palestino · Goiânia (confirmar)",post:P("Carrossel","Desejo","Homem","Siena / Overland castor","Semana no curral, sábado no rodeio: o mesmo par.")},
+  "17":{ev:"Liga João Palestino · Goiânia (confirmar)"},
+  "18":{post:P("Reels de marca","Valor de Marca","Homem","Overland","“Feita pra terra”, sem fala.")},
+  "20":{ev:"Limite da 2ª parcela do 13º"},
+  "21":{post:P("Reels talking-head","Ensino","Homem","Soft Flex","Como não errar o número do presente. Primeira troca é por nossa conta.")},
+  "23":{post:P("Carrossel","Conversão","Mulher","Cinto, carteira, Botas Feminina","Última chamada de presente. Confirmar prazo de entrega antes de publicar.")},
+  "24":{ev:"Véspera de Natal"},
+  "25":{ev:"Natal",post:P("Reels de marca","Valor de Marca","Homem","Overland","Fé e família, bota discreta, sem CTA de venda.")},
+  "28":{post:P("Reels talking-head","Conexão","Mulher","Overland","“Ela deu a bota, ele não tira do pé”: depoimentos reais de presente.")},
+  "30":{post:P("Carrossel","Desejo","Homem","Top 10","Os 10 mais vendidos de 2026.")},
+  "31":{ev:"Réveillon · retrospectiva"}
+ }
+};
+var S;
+try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){S=null}
+if(!S||!S.plan||!S.days||!S.rotina)S=JSON.parse(JSON.stringify(D));
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function esc(t){return String(t==null?"":t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function pc(n){for(var i=0;i<PIL.length;i++)if(PIL[i][0]===n)return PIL[i][1];return"--soft"}
+var tab="cal",cur=null;
+var TABS=[["cal","Calendário"],["plan","Plano de ação"],["rot","Rotina da semana"],["lst","Lista de posts"]];
+function drawTabs(){
+  document.getElementById("tabs").innerHTML=TABS.map(function(t){return '<button role="tab" data-t="'+t[0]+'" aria-selected="'+(tab===t[0])+'">'+t[1]+'</button>'}).join("");
+}
+function posts(){
+  var a=[];Object.keys(S.days).forEach(function(k){if(S.days[k].post)a.push([+k,S.days[k].post])});
+  return a.sort(function(x,y){return x[0]-y[0]});
+}
+function stats(){
+  var a=posts(),w=a.filter(function(x){return x[1].g==="Mulher"}).length,pub=a.filter(function(x){return x[1].s==="Publicado"}).length;
+  return '<div class="stats"><span><b>'+a.length+'</b> posts no mês</span><span><b>'+(a.length?Math.round(100*w/a.length):0)+'%</b> falam com a mulher (meta 25%)</span><span><b>'+pub+'</b> publicados</span></div>';
+}
+function cal(){
+  var off=(new Date(2026,11,1).getDay()+6)%7,h='<div class="legend">'+PIL.map(function(p){return '<span><i class="dot" style="--c:var('+p[1]+')"></i>'+p[0]+'</span>'}).join("")+'</div><div class="grid">'+WD.map(function(d){return '<div class="dow">'+d+'</div>'}).join("");
+  for(var i=0;i<off;i++)h+='<div class="day off"></div>';
+  for(var d=1;d<=31;d++){
+    var o=S.days[d]||{},p=o.post,w=WD[(off+d-1)%7];
+    h+='<button class="day" data-d="'+d+'"><span class="n" data-w="'+w+'">'+d+'</span>'+(o.ev?'<span class="ev">'+esc(o.ev)+'</span>':'')+
+    (p?'<span class="post" style="--c:var('+pc(p.p)+')"><b>'+esc(p.p)+(p.g==="Mulher"?' · F':'')+'</b><span class="f">'+esc(p.f)+'</span>'+esc(p.pa)+'<span class="st">'+esc(p.m)+' · '+esc(p.s)+'</span></span>':'')+'</button>';
+  }
+  return stats()+h+'</div>';
+}
+function plan(){
+  var L=[["obj","1. Objetivo do mês"],["prod","2. Serviço e produto em destaque"],["promo","3. Promoções"],["datas","4. Eventos e datas comemorativas"]];
+  return '<div class="plan" style="margin-top:18px">'+L.map(function(l){return '<section><h3>'+l[1]+'</h3><textarea data-k="'+l[0]+'" rows="5">'+esc(S.plan[l[0]])+'</textarea></section>'}).join("")+'</div>';
+}
+function rot(){
+  return '<div class="wide" style="margin-top:18px"><table><tr><th>Dia</th><th>Feed</th><th>Stories</th></tr>'+S.rotina.map(function(r,i){
+    return '<tr><td><b>'+esc(r[0])+'</b></td><td><textarea data-r="'+i+'" data-c="1">'+esc(r[1])+'</textarea></td><td><textarea data-r="'+i+'" data-c="2">'+esc(r[2])+'</textarea></td></tr>'}).join("")+'</table></div>';
+}
+function lst(){
+  return stats()+'<div class="wide"><table><tr><th>Data</th><th>Formato</th><th>Pilar</th><th>Público</th><th>Modelo</th><th>Pauta</th><th>Status</th></tr>'+posts().map(function(x){var p=x[1];
+    return '<tr><td>'+x[0]+'/12</td><td>'+esc(p.f)+'</td><td style="color:var('+pc(p.p)+');font-weight:600">'+esc(p.p)+'</td><td>'+esc(p.g)+'</td><td>'+esc(p.m)+'</td><td>'+esc(p.pa)+'</td><td>'+esc(p.s)+'</td></tr>'}).join("")+'</table></div>';
+}
+function draw(){
+  drawTabs();
+  document.getElementById("view").innerHTML={cal:cal,plan:plan,rot:rot,lst:lst}[tab]();
+}
+function opts(id,arr){document.getElementById(id).innerHTML=arr.map(function(a){return '<option>'+esc(a)+'</option>'}).join("")}
+opts("f",FORM);opts("p",PIL.map(function(p){return p[0]}));opts("s",STAT);
+var $=function(i){return document.getElementById(i)};
+function openDay(d){
+  cur=d;var o=S.days[d]||{},p=o.post||{f:FORM[0],p:PIL[0][0],g:"Homem",m:"",pa:"",no:"",s:"Ideia"};
+  $("dt").textContent=d+" de dezembro de 2026";
+  $("f").value=p.f;$("p").value=p.p;$("g").value=p.g;$("s").value=p.s;$("m").value=p.m;$("pa").value=p.pa;$("no").value=p.no||"";$("ev").value=o.ev||"";
+  $("dlg").showModal();
+}
+document.addEventListener("click",function(e){
+  var t=e.target.closest("[data-t]");if(t){tab=t.dataset.t;draw();return}
+  var d=e.target.closest(".day[data-d]");if(d)openDay(d.dataset.d);
+});
+document.addEventListener("input",function(e){
+  var t=e.target;
+  if(t.dataset.k){S.plan[t.dataset.k]=t.value;save()}
+  if(t.dataset.r){S.rotina[+t.dataset.r][+t.dataset.c]=t.value;save()}
+});
+$("sv").onclick=function(){
+  var o=S.days[cur]||{};
+  if($("pa").value.trim()||$("m").value.trim()||$("no").value.trim()){o.post={f:$("f").value,p:$("p").value,g:$("g").value,s:$("s").value,m:$("m").value,pa:$("pa").value,no:$("no").value}}
+  o.ev=$("ev").value.trim();
+  if(!o.ev)delete o.ev;
+  if(o.post||o.ev)S.days[cur]=o;else delete S.days[cur];
+  save();$("dlg").close();draw();
+};
+$("del").onclick=function(){var o=S.days[cur];if(o){delete o.post;if(!o.ev)delete S.days[cur]}save();$("dlg").close();draw()};
+$("cl").onclick=function(){$("dlg").close()};
+$("exp").onclick=function(){
+  var a=document.createElement("a");a.href="data:application/json;charset=utf-8,"+encodeURIComponent(JSON.stringify(S,null,2));a.download="sollu-calendario-dez26.json";document.body.appendChild(a);a.click();a.remove();
+};
+$("imp").onclick=function(){$("file").click()};
+$("file").onchange=function(){
+  var f=this.files[0];if(!f)return;var r=new FileReader();
+  r.onload=function(){try{var j=JSON.parse(r.result);if(j.plan&&j.days&&j.rotina){S=j;save();draw()}else alert("Arquivo inválido: use um JSON exportado por esta página.")}catch(e){alert("Não foi possível ler o arquivo.")}};
+  r.readAsText(f);this.value="";
+};
+$("prt").onclick=function(){window.print()};
+$("rst").onclick=function(){if(confirm("Restaurar o plano original? Suas edições serão apagadas.")){S=JSON.parse(JSON.stringify(D));save();draw()}};
+draw();
+</script>
+</body>
+</html>
